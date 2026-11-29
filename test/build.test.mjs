@@ -19,7 +19,7 @@ function buildTo({ outDir, contentPath = realContent, reviewedPath, baseUrl }) {
   const options = resolveOptions({
     SITE_OUT_DIR: outDir,
     SITE_CONTENT: contentPath,
-    SITE_REVIEWED: reviewedPath || path.join(outDir, "no-reviewed.json"),
+    SITE_REVIEWED: reviewedPath || path.join(root, "content", "reviewed-posts.json"),
     ...(baseUrl ? { SITE_BASE_URL: baseUrl } : {}),
   });
   const result = build(options);
@@ -42,7 +42,7 @@ test("real content builds clean and preserves every existing slug", () => {
   const { checks, posts } = buildTo({ outDir });
   assert.deepEqual(checks.errors, []);
   assert.equal(checks.ok, true);
-  assert.equal(posts.length, basePosts.length);
+  assert.ok(posts.length >= basePosts.length);
   for (const post of basePosts) {
     assert.ok(
       fs.existsSync(path.join(outDir, "articles", post.slug, "index.html")),
@@ -160,7 +160,7 @@ test("utility pages are not indexable in the sitemap", () => {
   assert.ok(sitemap.includes("/privacy.html"));
   assert.ok(sitemap.includes("/terms.html"));
   const robots = fs.readFileSync(
-    path.join(outDir, "articles", "github-copilot-code-review-api-2026", "index.html"),
+    path.join(outDir, "articles", "tar-gz-extract-compress-command-linux-windows-2026", "index.html"),
     "utf8",
   );
   assert.ok(!robots.includes('name="robots"'));

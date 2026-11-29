@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"claude-mem 설치 방법: 클로드 코드 세션 기억 플러그인, 메모리 제공자 선택과 저장 위치","description":"클로드 코드가 지난 작업을 기억하게 해 주는 오픈소스 플러그인 claude-mem의 설치 명령과 설치 중 고르는 메모리 제공자, 기본 선택인 CMEM Pro 체험과 요금, 기억이 저장되는 위치와 남기지 않는 방법을 정리했습니다.","url":"https://bluebworks.com/articles/claude-mem-install-provider-guide-2026/","mainEntityOfPage":"https://bluebworks.com/articles/claude-mem-install-provider-guide-2026/","datePublished":"2026-11-02T01:05:00.000Z","dateModified":"2026-11-02T01:05:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발 도구","keywords":"claude-mem, 클로드 코드, Claude Code 플러그인, AI 코딩 메모리, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/claude-mem-install-provider-guide-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"claude-mem 설치 방법: 클로드 코드 세션 기억 플러그인, 메모리 제공자 선택과 저장 위치","description":"클로드 코드가 지난 작업을 기억하게 해 주는 오픈소스 플러그인 claude-mem의 설치 명령과 설치 중 고르는 메모리 제공자, 기본 선택인 CMEM Pro 체험과 요금, 기억이 저장되는 위치와 남기지 않는 방법을 정리했습니다.","url":"https://bluebworks.com/articles/claude-mem-install-provider-guide-2026/","mainEntityOfPage":"https://bluebworks.com/articles/claude-mem-install-provider-guide-2026/","datePublished":"2026-11-02T01:05:00.000Z","dateModified":"2026-11-02T01:05:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발 도구","keywords":"claude-mem, 클로드 코드, Claude Code 플러그인, AI 코딩 메모리, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/claude-mem-install-provider-guide-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"claude-mem 설치 방법: 클로드 코드 세션 기억 플러그인, 메모리 제공자 선택과 저장 위치","item":"https://bluebworks.com/articles/claude-mem-install-provider-guide-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="claude-mem 설치 방법: 클로드 코드 세션 기억 플러그인, 메모리 제공자 선택과 저장 위치">
             <meta itemprop="description" content="클로드 코드가 지난 작업을 기억하게 해 주는 오픈소스 플러그인 claude-mem의 설치 명령과 설치 중 고르는 메모리 제공자, 기본 선택인 CMEM Pro 체험과 요금, 기억이 저장되는 위치와 남기지 않는 방법을 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/claude-mem-install-provider-guide-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: claude-mem 설치, 기본값은 CMEM Pro 체험이고 내 Claude 플랜으로 돌리려면 --provider claude"><img src="https://bluebworks.com/assets/editorial/claude-mem-install-provider-guide-2026-thumb.png" alt="claude-mem 설치, 기본값은 CMEM Pro 체험이고 내 Claude 플랜으로 돌리려면 --provider claude" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>설치기의 메모리 제공자 목록</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>설치: npx claude-mem install 한 줄, 또는 클로드 코드 안에서 /plugin 명령 두 줄</li>
-        <li>제공자: 기본 선택은 CMEM Pro 30일 체험(이후 월 30달러), 내 Claude 플랜이나 Gemini, OpenRouter 키로도 돌릴 수 있음</li>
-        <li>저장: 기록은 내 컴퓨터 ~/.claude-mem에 쌓이고 private 태그로 감싼 내용은 남지 않음</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -244,6 +237,10 @@ User: admin
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

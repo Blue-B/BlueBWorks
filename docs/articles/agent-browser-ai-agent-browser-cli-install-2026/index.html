@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"agent-browser 사용법: AI 에이전트에게 브라우저를 붙이는 버셀 오픈소스 CLI, 윈도우 설치와 기본값 주의점","description":"클로드 코드나 코덱스 같은 AI 코딩 도구가 웹 페이지를 열고 읽고 누르게 해 주는 버셀 랩스의 오픈소스 agent-browser를 윈도우에 설치해 돌려 본 결과와, 기본값에서는 이동과 동작에 아무 제한이 없다는 점, 허용 도메인과 동작 정책을 켜는 방법, Playwright MCP와의 차이를 정리했습니다.","url":"https://bluebworks.com/articles/agent-browser-ai-agent-browser-cli-install-2026/","mainEntityOfPage":"https://bluebworks.com/articles/agent-browser-ai-agent-browser-cli-install-2026/","datePublished":"2026-11-10T06:37:00.000Z","dateModified":"2026-11-10T06:37:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"agent-browser, 에이전트 브라우저, 브라우저 자동화, 클로드 코드, Vercel Labs, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/agent-browser-ai-agent-browser-cli-install-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"agent-browser 사용법: AI 에이전트에게 브라우저를 붙이는 버셀 오픈소스 CLI, 윈도우 설치와 기본값 주의점","description":"클로드 코드나 코덱스 같은 AI 코딩 도구가 웹 페이지를 열고 읽고 누르게 해 주는 버셀 랩스의 오픈소스 agent-browser를 윈도우에 설치해 돌려 본 결과와, 기본값에서는 이동과 동작에 아무 제한이 없다는 점, 허용 도메인과 동작 정책을 켜는 방법, Playwright MCP와의 차이를 정리했습니다.","url":"https://bluebworks.com/articles/agent-browser-ai-agent-browser-cli-install-2026/","mainEntityOfPage":"https://bluebworks.com/articles/agent-browser-ai-agent-browser-cli-install-2026/","datePublished":"2026-11-10T06:37:00.000Z","dateModified":"2026-11-10T06:37:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"agent-browser, 에이전트 브라우저, 브라우저 자동화, 클로드 코드, Vercel Labs, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/agent-browser-ai-agent-browser-cli-install-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"agent-browser 사용법: AI 에이전트에게 브라우저를 붙이는 버셀 오픈소스 CLI, 윈도우 설치와 기본값 주의점","item":"https://bluebworks.com/articles/agent-browser-ai-agent-browser-cli-install-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -77,21 +77,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="agent-browser 사용법: AI 에이전트에게 브라우저를 붙이는 버셀 오픈소스 CLI, 윈도우 설치와 기본값 주의점">
             <meta itemprop="description" content="클로드 코드나 코덱스 같은 AI 코딩 도구가 웹 페이지를 열고 읽고 누르게 해 주는 버셀 랩스의 오픈소스 agent-browser를 윈도우에 설치해 돌려 본 결과와, 기본값에서는 이동과 동작에 아무 제한이 없다는 점, 허용 도메인과 동작 정책을 켜는 방법, Playwright MCP와의 차이를 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/agent-browser-ai-agent-browser-cli-install-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: agent-browser, AI 에이전트에게 브라우저를 쥐여 주는 명령줄 도구. 기본값은 이동과 동작 제한 없음. 오른쪽에 위키백과 문서 위로 번호 상자가 붙은 실행 화면"><img src="https://bluebworks.com/assets/editorial/agent-browser-ai-agent-browser-cli-install-2026-thumb.png" alt="agent-browser, AI 에이전트에게 브라우저를 쥐여 주는 명령줄 도구. 기본값은 이동과 동작 제한 없음. 오른쪽에 위키백과 문서 위로 번호 상자가 붙은 실행 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>agent-browser로 위키백과 문서를 열고 번호 붙은 화면을 저장한 결과</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>하는 일: AI 에이전트가 명령 한 줄씩으로 웹 페이지를 열고, 화면을 번호 붙은 글자 목록으로 읽고, 그 번호로 누르거나 입력하게 해 주는 러스트 명령줄 도구</li>
-        <li>설치: npm install -g agent-browser 다음 agent-browser install로 크롬 테스트용 버전을 받으면 끝, 윈도우에서 패키지 26초와 크롬 201MB 내려받기 58초가 걸림</li>
-        <li>주의: 기본값은 이동할 사이트, 실행할 동작, 출력 길이에 아무 제한이 없어서 에이전트에게 맡기기 전에 허용 도메인과 동작 정책을 직접 켜는 편이 안전함</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -243,6 +236,10 @@ agent-browser mcp</code></pre></figure>
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

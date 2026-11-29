@@ -100,6 +100,7 @@ export function normalizePost(raw) {
     reviewStatus: txt(raw.reviewStatus), reviewed: raw._reviewed === true,
     // searchIndex:false keeps the page readable and linked but out of search results and the sitemap.
     searchIndex: raw.searchIndex !== false,
+    summaryBox: raw.summaryBox !== false,
   };
 }
 
@@ -154,6 +155,13 @@ export function hasEvidence(post) {
 // Preserve older links while excluding explicitly unverified articles from discovery.
 export function isIndexable(post) {
   return post.reviewStatus !== "unverified" && hasEvidence(post);
+}
+
+// Command walkthroughs open straight into the steps; the summary box is only for
+// explainer posts, and any post can switch it off with summaryBox:false.
+export function showsKeyPoints(post) {
+  if (!post.keyPoints?.length || post.summaryBox === false) return false;
+  return (post.sections || []).filter((section) => section.code).length < 2;
 }
 
 // Pages that stay public but ask search engines not to index them.

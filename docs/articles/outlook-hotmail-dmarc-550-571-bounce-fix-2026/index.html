@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"DMARC 설정 방법: 아웃룩, 핫메일로 보낸 메일이 550 5.7.1로 튕길 때 TXT 레코드 한 줄","description":"11월 5일 무렵부터 outlook.com, hotmail.com 주소로 보낸 메일 일부가 'Message lacks SPF/DKIM/DMARC Auth Records'로 반송되고 있습니다. 마이크로소프트는 서비스 문제로 조사 중이고, 지금까지 가장 많이 통한 대처는 보내는 도메인에 DMARC 레코드를 넣는 것입니다. 확인 명령과 가비아 기준 추가 방법, 이것으로도 안 풀리는 경우를 정리했습니다.","url":"https://bluebworks.com/articles/outlook-hotmail-dmarc-550-571-bounce-fix-2026/","mainEntityOfPage":"https://bluebworks.com/articles/outlook-hotmail-dmarc-550-571-bounce-fix-2026/","datePublished":"2026-11-09T12:45:00.000Z","dateModified":"2026-11-09T12:45:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"트렌드","keywords":"DMARC, DMARC 설정, 아웃룩 메일 반송, 핫메일, 550 5.7.1, 이메일 인증","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/outlook-hotmail-dmarc-550-571-bounce-fix-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"DMARC 설정 방법: 아웃룩, 핫메일로 보낸 메일이 550 5.7.1로 튕길 때 TXT 레코드 한 줄","description":"11월 5일 무렵부터 outlook.com, hotmail.com 주소로 보낸 메일 일부가 'Message lacks SPF/DKIM/DMARC Auth Records'로 반송되고 있습니다. 마이크로소프트는 서비스 문제로 조사 중이고, 지금까지 가장 많이 통한 대처는 보내는 도메인에 DMARC 레코드를 넣는 것입니다. 확인 명령과 가비아 기준 추가 방법, 이것으로도 안 풀리는 경우를 정리했습니다.","url":"https://bluebworks.com/articles/outlook-hotmail-dmarc-550-571-bounce-fix-2026/","mainEntityOfPage":"https://bluebworks.com/articles/outlook-hotmail-dmarc-550-571-bounce-fix-2026/","datePublished":"2026-11-09T12:45:00.000Z","dateModified":"2026-11-09T12:45:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"트렌드","keywords":"DMARC, DMARC 설정, 아웃룩 메일 반송, 핫메일, 550 5.7.1, 이메일 인증","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/outlook-hotmail-dmarc-550-571-bounce-fix-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"DMARC 설정 방법: 아웃룩, 핫메일로 보낸 메일이 550 5.7.1로 튕길 때 TXT 레코드 한 줄","item":"https://bluebworks.com/articles/outlook-hotmail-dmarc-550-571-bounce-fix-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="DMARC 설정 방법: 아웃룩, 핫메일로 보낸 메일이 550 5.7.1로 튕길 때 TXT 레코드 한 줄">
             <meta itemprop="description" content="11월 5일 무렵부터 outlook.com, hotmail.com 주소로 보낸 메일 일부가 &#39;Message lacks SPF/DKIM/DMARC Auth Records&#39;로 반송되고 있습니다. 마이크로소프트는 서비스 문제로 조사 중이고, 지금까지 가장 많이 통한 대처는 보내는 도메인에 DMARC 레코드를 넣는 것입니다. 확인 명령과 가비아 기준 추가 방법, 이것으로도 안 풀리는 경우를 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/outlook-hotmail-dmarc-550-571-bounce-fix-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 핫메일 반송 DMARC, 550 5.7.1로 튕기는 메일과 TXT 레코드 한 줄. 오른쪽에 naver.com, gmail.com의 DMARC 레코드와 레코드가 없는 도메인의 nslookup 결과"><img src="https://bluebworks.com/assets/editorial/outlook-hotmail-dmarc-550-571-bounce-fix-2026-thumb.png" alt="핫메일 반송 DMARC, 550 5.7.1로 튕기는 메일과 TXT 레코드 한 줄. 오른쪽에 naver.com, gmail.com의 DMARC 레코드와 레코드가 없는 도메인의 nslookup 결과" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>DMARC 레코드를 nslookup으로 조회한 결과</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>증상: 11월 5일 무렵부터 outlook.com, hotmail.com, live.com, msn.com 주소로 보낸 메일 일부가 550 5.7.1 &#39;Message lacks SPF/DKIM/DMARC Auth Records&#39;로 반송되고, 같은 메일을 다시 보내면 들어가기도 함</li>
-        <li>대처: 보내는 도메인에 _dmarc TXT 레코드 v=DMARC1; p=none 을 넣는 것이 지금까지 가장 많이 통한 방법이고, SPF나 DKIM 중 하나가 보내는 사람 주소의 도메인으로 통과해야 의미가 있음</li>
-        <li>상태: 마이크로소프트 측 답변은 Exchange 서비스 문제로 조사 중이라는 것뿐이고 정책 변경 공지는 없음, DMARC를 이미 갖춘 도메인도 가끔 튕긴다는 보고가 있음</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -229,6 +222,10 @@ dig +short TXT _dmarc.example.com</code></pre></figure>
         </li>
       </ol>
     </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
+    </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>
       <ul class="related-list">
@@ -240,17 +237,17 @@ dig +short TXT _dmarc.example.com</code></pre></figure>
           </a>
         </li>
         <li>
-          <a href="/articles/notion-slack-open-source-alternatives-exitpath-2026/">
-            <span class="related-cat">트렌드</span>
-            <strong>노션 대체 오픈소스와 슬랙 대체, ExitPath로 고르는 법</strong>
-            <span>게시 2026년 11월 19일</span>
-          </a>
-        </li>
-        <li>
           <a href="/articles/quad9-dns-france-public-dns-speed-korea-2026/">
             <span class="related-cat">트렌드</span>
             <strong>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</strong>
             <span>게시 2026년 11월 18일</span>
+          </a>
+        </li>
+        <li>
+          <a href="/articles/ductus-handwriting-font-maker-2026/">
+            <span class="related-cat">트렌드</span>
+            <strong>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</strong>
+            <span>게시 2026년 11월 16일</span>
           </a>
         </li>
       </ul>

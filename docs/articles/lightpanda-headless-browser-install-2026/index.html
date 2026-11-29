@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lightpanda 설치와 사용법: AI 에이전트용 헤드리스 브라우저, 윈도우 WSL 실행과 MCP 연결","description":"크롬 대신 쓰는 오픈소스 헤드리스 브라우저 Lightpanda를 윈도우 WSL에 설치해 페이지를 마크다운으로 뽑고, PandaScript와 MCP로 에이전트에 붙이는 방법과 헤드리스 크롬과의 차이, 쓰기 전에 알아둘 텔레메트리와 라이선스를 정리했습니다.","url":"https://bluebworks.com/articles/lightpanda-headless-browser-install-2026/","mainEntityOfPage":"https://bluebworks.com/articles/lightpanda-headless-browser-install-2026/","datePublished":"2026-11-02T06:45:00.000Z","dateModified":"2026-11-02T06:45:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Lightpanda, 헤드리스 브라우저, 웹 크롤링, MCP, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/lightpanda-headless-browser-install-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lightpanda 설치와 사용법: AI 에이전트용 헤드리스 브라우저, 윈도우 WSL 실행과 MCP 연결","description":"크롬 대신 쓰는 오픈소스 헤드리스 브라우저 Lightpanda를 윈도우 WSL에 설치해 페이지를 마크다운으로 뽑고, PandaScript와 MCP로 에이전트에 붙이는 방법과 헤드리스 크롬과의 차이, 쓰기 전에 알아둘 텔레메트리와 라이선스를 정리했습니다.","url":"https://bluebworks.com/articles/lightpanda-headless-browser-install-2026/","mainEntityOfPage":"https://bluebworks.com/articles/lightpanda-headless-browser-install-2026/","datePublished":"2026-11-02T06:45:00.000Z","dateModified":"2026-11-02T06:45:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Lightpanda, 헤드리스 브라우저, 웹 크롤링, MCP, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/lightpanda-headless-browser-install-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"Lightpanda 설치와 사용법: AI 에이전트용 헤드리스 브라우저, 윈도우 WSL 실행과 MCP 연결","item":"https://bluebworks.com/articles/lightpanda-headless-browser-install-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="Lightpanda 설치와 사용법: AI 에이전트용 헤드리스 브라우저, 윈도우 WSL 실행과 MCP 연결">
             <meta itemprop="description" content="크롬 대신 쓰는 오픈소스 헤드리스 브라우저 Lightpanda를 윈도우 WSL에 설치해 페이지를 마크다운으로 뽑고, PandaScript와 MCP로 에이전트에 붙이는 방법과 헤드리스 크롬과의 차이, 쓰기 전에 알아둘 텔레메트리와 라이선스를 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/lightpanda-headless-browser-install-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: Lightpanda, AI 에이전트용 헤드리스 브라우저 설치와 첫 실행. 오른쪽에 fetch 실행 결과 터미널 화면"><img src="https://bluebworks.com/assets/editorial/lightpanda-headless-browser-install-2026-thumb.png" alt="Lightpanda, AI 에이전트용 헤드리스 브라우저 설치와 첫 실행. 오른쪽에 fetch 실행 결과 터미널 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>WSL에서 Lightpanda fetch를 실행한 화면</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>설치: 리눅스용 실행 파일 하나를 내려받으면 끝, 윈도우는 WSL 안에서 같은 명령으로 실행</li>
-        <li>사용: fetch로 페이지를 마크다운이나 HTML로 뽑고, CDP 서버나 MCP 서버로 Puppeteer와 에이전트에 연결</li>
-        <li>주의: 늦게 불러오는 내용은 --wait-until networkidle이 필요하고, 텔레메트리는 기본으로 켜져 있음</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -255,6 +248,10 @@ return { count: data.titles.length, top3: data.titles.slice(0, 3) };</code></pre
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

@@ -351,8 +351,8 @@ test("real content keeps every known slug and the two separated dates", () => {
     assert.match(post.announcedAt, /^\d{4}-\d{2}-\d{2}$/, `announcedAt needs date-only: ${post.slug}`);
   }
   const expected = {
-    "git-2-56-2026": { announcedAt: "2026-09-28", publishedAt: "2026-10-04T14:06:28+09:00" },
-    "cloudflare-ohttp-gateway-2026": { announcedAt: "2026-10-02", publishedAt: "2026-10-04T14:06:28+09:00" },
+    "chatgpt-business-hub-claim-korea-2026": { announcedAt: "2026-11-10", publishedAt: "2026-11-12T09:50:00+09:00" },
+    "a4-mini-book-zine-maker-fanzines-app-2026": { announcedAt: "2026-11-19", publishedAt: "2026-11-20T21:44:30+09:00" },
   };
   for (const [slug, dates] of Object.entries(expected)) {
     const post = posts.find((item) => item.slug === slug);
@@ -373,10 +373,10 @@ test("built real content shows both dates and the feed uses the publish day", ()
     for (let i = 1; i < keys.length; i += 1) {
       assert.ok(keys[i - 1] >= keys[i], "posts are not sorted by publish instant");
     }
-    const git = posts.find((post) => post.slug === "git-2-56-2026");
-    const html = fs.readFileSync(path.join(outDir, "articles", "git-2-56-2026", "index.html"), "utf8");
-    assert.match(html, /<span>블로그 게시 2026년 10월 4일<\/span>/);
-    assert.match(html, /<span>소식 발표 2026년 9월 28일<\/span>/);
+    const git = posts.find((post) => post.slug === "chatgpt-business-hub-claim-korea-2026");
+    const html = fs.readFileSync(path.join(outDir, "articles", "chatgpt-business-hub-claim-korea-2026", "index.html"), "utf8");
+    assert.match(html, /<span>블로그 게시 2026년 11월 12일<\/span>/);
+    assert.match(html, /<span>소식 발표 2026년 11월 10일<\/span>/);
     const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
     assert.ok(feed.includes(`<pubDate>${toRfc822(git.publishedAt)}</pubDate>`));
     assert.ok(fs.readFileSync(path.join(outDir, "index.html"), "utf8").includes(`articles/${posts[0].slug}/`));

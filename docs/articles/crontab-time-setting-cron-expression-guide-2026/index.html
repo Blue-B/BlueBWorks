@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"크론탭 시간 설정, 크론 표현식 읽는 법과 자주 틀리는 곳","description":"크론탭 시간 설정은 분, 시, 일, 월, 요일 다섯 칸만 알면 읽힙니다. 다만 */35 가 35분마다가 아니라는 점, 날짜와 요일을 같이 적으면 둘 중 하나만 맞아도 돈다는 점, 서버 시간대와 GitHub Actions 의 UTC 기준처럼 표현식만 봐서는 모르는 함정이 있습니다. 자주 쓰는 예시와 함께 정리했습니다.","url":"https://bluebworks.com/articles/crontab-time-setting-cron-expression-guide-2026/","mainEntityOfPage":"https://bluebworks.com/articles/crontab-time-setting-cron-expression-guide-2026/","datePublished":"2026-11-26T01:27:00.000Z","dateModified":"2026-11-26T01:27:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"크론탭 시간 설정, 크론 표현식, crontab 설정, cron 5분마다, 크론 표현식 해석, GitHub Actions cron, 크론 표현식 6자리","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/crontab-time-setting-cron-expression-guide-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"크론탭 시간 설정, 크론 표현식 읽는 법과 자주 틀리는 곳","description":"크론탭 시간 설정은 분, 시, 일, 월, 요일 다섯 칸만 알면 읽힙니다. 다만 */35 가 35분마다가 아니라는 점, 날짜와 요일을 같이 적으면 둘 중 하나만 맞아도 돈다는 점, 서버 시간대와 GitHub Actions 의 UTC 기준처럼 표현식만 봐서는 모르는 함정이 있습니다. 자주 쓰는 예시와 함께 정리했습니다.","url":"https://bluebworks.com/articles/crontab-time-setting-cron-expression-guide-2026/","mainEntityOfPage":"https://bluebworks.com/articles/crontab-time-setting-cron-expression-guide-2026/","datePublished":"2026-11-26T01:27:00.000Z","dateModified":"2026-11-26T01:27:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"크론탭 시간 설정, 크론 표현식, crontab 설정, cron 5분마다, 크론 표현식 해석, GitHub Actions cron, 크론 표현식 6자리","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/crontab-time-setting-cron-expression-guide-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"크론탭 시간 설정, 크론 표현식 읽는 법과 자주 틀리는 곳","item":"https://bluebworks.com/articles/crontab-time-setting-cron-expression-guide-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -79,23 +79,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="크론탭 시간 설정, 크론 표현식 읽는 법과 자주 틀리는 곳">
             <meta itemprop="description" content="크론탭 시간 설정은 분, 시, 일, 월, 요일 다섯 칸만 알면 읽힙니다. 다만 */35 가 35분마다가 아니라는 점, 날짜와 요일을 같이 적으면 둘 중 하나만 맞아도 돈다는 점, 서버 시간대와 GitHub Actions 의 UTC 기준처럼 표현식만 봐서는 모르는 함정이 있습니다. 자주 쓰는 예시와 함께 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/crontab-time-setting-cron-expression-guide-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 크론탭 시간 설정. */35 는 35분마다가 아닙니다. 오른쪽에 */35 표현식의 다음 실행 시각 목록 화면"><img src="https://bluebworks.com/assets/editorial/crontab-time-setting-cron-expression-guide-2026-thumb.png" alt="크론탭 시간 설정. */35 는 35분마다가 아닙니다. 오른쪽에 */35 표현식의 다음 실행 시각 목록 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>*/35 는 정각과 35분, 한 시간에 두 번 돈다.</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>요약</summary>
-      <ul>
-        <li>다섯 칸은 왼쪽부터 분, 시, 일, 월, 요일입니다. 5분마다는 */5 * * * *, 매일 새벽 3시는 0 3 * * *, 평일 오전 9시는 0 9 * * 1-5 입니다.</li>
-        <li>*/35 는 35분 간격이 아니라 매시 0분과 35분에 돕니다. 나누기는 그 칸 안에서만 계산됩니다.</li>
-        <li>일 칸과 요일 칸을 둘 다 숫자로 채우면 둘 중 하나만 맞아도 실행됩니다. 0 9 1 * 1 은 매달 1일과 매주 월요일 두 경우에 모두 돕니다.</li>
-        <li>Ubuntu 기본 cron 은 사용자별 시간대를 지원하지 않습니다. GitHub Actions 는 기본이 UTC 라 한국 시간 자정은 0 15 * * * 로 적습니다.</li>
-        <li>crontab -n 파일이름 으로 설치 전에 문법만 볼 수 있습니다. 여섯 칸짜리 표현식이나 마지막 줄바꿈 누락도 여기서 걸립니다.</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -302,6 +293,10 @@ on:
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

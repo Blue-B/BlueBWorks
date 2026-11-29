@@ -47,14 +47,14 @@ test('home and archive expose all article links without JavaScript and share lab
     assert.match(html, /data-filter="all"/);
     assert.match(html, /data-post-card/);
     assert.match(html, /data-search="[^"]+"/);
-    assert.match(html, /href="[^"]*articles\/git-2-56-2026\/"/);
+    assert.match(html, /href="[^"]*articles\/tar-gz-extract-compress-command-linux-windows-2026\/"/);
   }
   assert.match(read('index.html'), /<label[^>]*for="post-search"/);
   assert.match(read('articles/index.html'), /id="archive-search"/);
 }));
 
 test('article has one visible title and summary, with content, sources and both dates intact', () => withBuild(read => {
-  const html = read('articles/github-copilot-code-review-api-2026/index.html');
+  const html = read('articles/chatgpt-business-hub-claim-korea-2026/index.html');
   assert.equal((html.match(/<h1[\s>]/g) || []).length, 1);
   assert.match(html, /id="article-title"/);
   assert.equal((html.match(/class="cover-dek"/g) || []).length, 1);
@@ -66,7 +66,7 @@ test('article has one visible title and summary, with content, sources and both 
 }));
 
 test('all public pages use one theme and omit the rejected interface copy', () => withBuild((read, out) => {
-  const files = ['index.html', 'articles/index.html', 'about.html', 'contact.html', 'privacy.html', 'articles/git-2-56-2026/index.html'];
+  const files = ['index.html', 'articles/index.html', 'about.html', 'contact.html', 'privacy.html', 'articles/tar-gz-extract-compress-command-linux-windows-2026/index.html'];
   for (const file of files) {
     const html = read(file);
     assert.match(html, /journal\.css\?v=edition7/);

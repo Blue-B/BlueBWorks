@@ -20,6 +20,7 @@ test("모든 글에 검색 설명과 독립 대표 주소가 있다", () => {
   for (const entry of fs.readdirSync(path.join(root, "docs/articles"), { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
     const html = read("docs/articles/" + entry.name + "/index.html");
+    if (html.includes('http-equiv="refresh"')) continue;
     assert.ok(meta(html) && meta(html).length <= 180, entry.name);
     assert.ok(html.includes('content="' + meta(html) + '">'), entry.name);
     assert.ok(html.includes('/articles/' + entry.name + '/'), entry.name);

@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"OmniDiff 설치와 사용법: 코드 구조를 읽는 diff, WSL 실행과 Git 연결","description":"줄 단위 비교에서 놓치기 쉬운 코드 이동과 문자열 안의 코드를 구분하는 OmniDiff 0.3.0을 살펴봅니다. 윈도우 WSL에서 실행 파일을 받아 Python 파일을 비교하고, JSON 출력과 종료 코드, Git difftool 연결 방법을 다룹니다.","url":"https://bluebworks.com/articles/omnidiff-install-structural-git-diff-2026/","mainEntityOfPage":"https://bluebworks.com/articles/omnidiff-install-structural-git-diff-2026/","datePublished":"2026-11-03T06:20:24.056Z","dateModified":"2026-11-03T06:20:24.056Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"OmniDiff, diff, Git, 코드 리뷰, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/omnidiff-install-structural-git-diff-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"OmniDiff 설치와 사용법: 코드 구조를 읽는 diff, WSL 실행과 Git 연결","description":"줄 단위 비교에서 놓치기 쉬운 코드 이동과 문자열 안의 코드를 구분하는 OmniDiff 0.3.0을 살펴봅니다. 윈도우 WSL에서 실행 파일을 받아 Python 파일을 비교하고, JSON 출력과 종료 코드, Git difftool 연결 방법을 다룹니다.","url":"https://bluebworks.com/articles/omnidiff-install-structural-git-diff-2026/","mainEntityOfPage":"https://bluebworks.com/articles/omnidiff-install-structural-git-diff-2026/","datePublished":"2026-11-03T06:20:24.056Z","dateModified":"2026-11-03T06:20:24.056Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"OmniDiff, diff, Git, 코드 리뷰, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/omnidiff-install-structural-git-diff-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"OmniDiff 설치와 사용법: 코드 구조를 읽는 diff, WSL 실행과 Git 연결","item":"https://bluebworks.com/articles/omnidiff-install-structural-git-diff-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="OmniDiff 설치와 사용법: 코드 구조를 읽는 diff, WSL 실행과 Git 연결">
             <meta itemprop="description" content="줄 단위 비교에서 놓치기 쉬운 코드 이동과 문자열 안의 코드를 구분하는 OmniDiff 0.3.0을 살펴봅니다. 윈도우 WSL에서 실행 파일을 받아 Python 파일을 비교하고, JSON 출력과 종료 코드, Git difftool 연결 방법을 다룹니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/omnidiff-install-structural-git-diff-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: OmniDiff 설치와 사용법, 코드 이동을 읽는 diff와 실제 제품 화면"><img src="https://bluebworks.com/assets/editorial/omnidiff-install-structural-git-diff-2026-thumb.png" alt="OmniDiff 설치와 사용법, 코드 이동을 읽는 diff와 실제 제품 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>코드 구조를 읽는 OmniDiff 설치와 첫 비교</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>비교: 줄 단위 차이뿐 아니라 25개 언어의 구문 구조와 코드 이동을 읽는다</li>
-        <li>설치: Windows, Linux, macOS 실행 파일을 제공하며 WSL에서는 Linux 파일을 쓴다</li>
-        <li>자동화: 기본 종료 코드는 성공 시 0이며 차이 유무를 조건으로 쓸 때 --exit-code가 필요하다</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -199,6 +192,10 @@ printf &quot;def add(left, right):\n    return left + right\n&quot; &gt; after.p
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

@@ -6,7 +6,7 @@
   "category": "모델",
   "announcedAt": "2026-11-12",
   "publishedAt": "2026-11-13T09:33:00+09:00",
-  "verifiedAt": "2026-11-13T09:33:00+09:00",
+  "verifiedAt": "2026-11-29T20:00:00+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -18,7 +18,13 @@
     "구글 AI 스튜디오 사용법",
     "제미나이 자동 모드",
     "제미나이 API 가격",
-    "제미나이 4"
+    "제미나이 4",
+    "제미나이 4 네온",
+    "Gemini 4 Neon",
+    "제미나이 네온 무료",
+    "구글 AI 프로 가격",
+    "제미나이 4 카본",
+    "구글 AI 스튜디오"
   ],
   "keyPoints": [
     "무료 계정 제미나이 앱의 모델 메뉴에는 자동 모드와 잠긴 4 아르곤만 있고, 하이드로젠은 자동 모드가 질문에 맞다고 판단할 때 붙습니다",
@@ -79,6 +85,27 @@
         "sourceUrl": "https://x.com/GoogleDeepMind/status/2120940338869055788",
         "decision": "excluded",
         "reason": "첨부 이미지는 복사하지 않고 X 임베드로 인용함."
+      },
+      {
+        "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-models.webp",
+        "decision": "included",
+        "rightsBasis": "Own account screen of Google AI Studio, no personal data",
+        "reason": "모델 목록의 Paid 표시와 가격이 보이는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-locked.webp",
+        "decision": "included",
+        "rightsBasis": "Own account screen of Google AI Studio, no personal data",
+        "reason": "무료 계정에서 네온이 잠긴 안내가 보이는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://one.google.com/about/google-ai-plans/?hl=ko&gl=KR",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-kr-pro.webp",
+        "decision": "included",
+        "rightsBasis": "Limited screenshot of the official Google One plans page for commentary",
+        "reason": "한국 프로 요금과 네온 포함 표시가 보이는 공식 화면이라 포함."
       }
     ]
   },
@@ -257,6 +284,112 @@
       ]
     },
     {
+      "title": "무료 계정으로 고른 제미나이 4 네온은 잠겨 있다",
+      "paragraphs": [
+        "하이드로젠이 나왔을 때는 무료 계정으로도 구글 AI 스튜디오에서 이름을 골라 쓸 수 있었습니다. 네온도 그런지 보려고 같은 무료 계정으로 AI 스튜디오를 열었습니다.",
+        "오른쪽 Run settings 칸의 모델 카드를 누르면 모델 목록이 열립니다. 맨 위에 Gemini 4 Neon이 New 표시와 함께 있고, 그 옆에 파란 점이 붙은 Paid 표시가 따로 붙어 있습니다. Featured 탭에서는 제미나이 4 모델 네 개가 위아래로 나란히 보입니다.",
+        "바로 아래 Gemini 4 Hydrogen에는 New 표시만 있고 Paid 표시가 없습니다. 카본과 아르곤에는 Paid가 붙어 있었습니다. 이 목록만 봐도 무료로 고를 수 있는 제미나이 4는 하이드로젠 하나라는 걸 알 수 있습니다.",
+        "네온을 골라 새 대화를 열면 가운데에 Unlock Gemini 4 Neon 안내가 뜹니다. 네온은 구글 AI 요금제가 있거나, API 키로 요청마다 돈을 낼 때만 쓸 수 있다는 문장과 Upgrade 버튼이 함께 나옵니다.",
+        "구글 발표 글에도 같은 내용이 적혀 있습니다. AI 스튜디오에서는 구글 AI 프로와 울트라 구독자가 네온을 써 볼 수 있고, 개발자는 Gemini API 유료 등급으로 쓰는 구조입니다. 무료 API 등급은 없습니다."
+      ],
+      "sourceRefs": [
+        6,
+        7,
+        8
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-models.webp",
+          "alt": "구글 AI 스튜디오 모델 선택 목록. Gemini 4 Neon에는 New와 Paid 표시, 입력 3달러 출력 15달러. Gemini 4 Hydrogen에는 New 표시만, 입력 1.5달러 출력 7.5달러",
+          "caption": "네온에는 Paid 표시가 있고 하이드로젠에는 없다.",
+          "credit": "Google AI Studio",
+          "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+          "width": 780,
+          "height": 634
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-locked.webp",
+          "alt": "구글 AI 스튜디오에서 네온을 고른 무료 계정 화면. Unlock Gemini 4 Neon 제목과 구글 AI 요금제나 API 키 결제가 필요하다는 안내, Upgrade 버튼",
+          "caption": "무료 계정에서 네온을 고르면 나오는 안내.",
+          "credit": "Google AI Studio",
+          "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+          "width": 820,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "title": "한국 요금제별로 네온을 쓸 수 있는 곳",
+      "paragraphs": [
+        "일반 사용자가 가장 많이 쓰는 곳은 제미나이 앱입니다. 구글 발표 글은 프로와 울트라 구독자가 앱의 모델 메뉴에서 네온을 고를 수 있다고 적었습니다. 무료와 플러스 요금제는 대상에서 빠져 있습니다.",
+        "한국 구글 원 요금 페이지에도 네온이 반영돼 있습니다. 요금제 카드마다 대표 모델이 적혀 있는데 플러스는 하이드로젠 포함, 프로는 네온 포함, 울트라는 카본 포함으로 나옵니다.",
+        "가격은 한국 페이지에 원화로 적힌 금액 그대로입니다. 네온을 앱에서 쓰려면 지금은 월 2만 9천 원짜리 구글 AI 프로가 가장 싼 선택지입니다. 울트라는 최저 금액 기준이고, 사용량이 더 큰 상위 단계가 따로 있습니다.",
+        "구독을 했는데 앱 모델 메뉴에 네온이 없다면 지금 로그인한 계정부터 보면 됩니다. 구글 도움말은 회사나 학교 계정이면 워크스페이스 라이선스에 따라 쓸 수 있는 모델이 달라진다고 안내합니다."
+      ],
+      "table": {
+        "headers": [
+          "요금제",
+          "한국 월 요금",
+          "대표 제미나이 4"
+        ],
+        "rows": [
+          [
+            "무료",
+            "0원",
+            "자동 모드"
+          ],
+          [
+            "구글 AI 플러스",
+            "7,500원",
+            "하이드로젠"
+          ],
+          [
+            "구글 AI 프로",
+            "29,000원",
+            "네온"
+          ],
+          [
+            "구글 AI 울트라",
+            "119,000원부터",
+            "카본"
+          ]
+        ],
+        "caption": "구글 원 한국 요금 페이지의 카드 표시 기준. 무료는 자동 모드가 질문에 맞을 때 하이드로젠을 붙인다."
+      },
+      "sourceRefs": [
+        7,
+        9,
+        1,
+        10
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-neon-free-price-korea-2026-kr-pro.webp",
+          "alt": "구글 원 한국 요금 페이지의 구글 AI 프로 카드. Gemini 4 Neon 포함 표시와 월 29,000원, 5TB 스토리지",
+          "caption": "한국 프로 요금제 카드에 네온 포함이 붙었다.",
+          "credit": "Google One",
+          "sourceUrl": "https://one.google.com/about/google-ai-plans/?hl=ko&gl=KR",
+          "width": 820,
+          "height": 330
+        }
+      ]
+    },
+    {
+      "title": "네온 API 가격, 하이드로젠 카본과 비교",
+      "paragraphs": [
+        "개발자라면 API 단가를 먼저 보게 됩니다. 네온은 100만 토큰당 입력 3달러, 출력 15달러입니다. 같은 입력을 다시 쓰는 캐시 입력은 0.15달러로, 구글은 95% 할인이라고 적었습니다.",
+        "AI 스튜디오 모델 목록에 같이 보이는 값과 나란히 놓으면 위치가 잡힙니다. 하이드로젠은 입력 1.5달러, 출력 7.5달러라 네온의 딱 절반입니다. 토큰 수가 같다면 네온 쪽 청구액이 두 배가 됩니다.",
+        "카본은 목록에 입력 2달러, 출력 10달러로 나오는데 옆에 2026년 11월 30일까지라는 조건이 붙어 있습니다. 지금 숫자만 보면 네온이 카본보다 비싸 보이지만, 이 값은 기한이 붙은 가격입니다.",
+        "맥락 창은 100만 토큰이고, 생각 수준은 Low, Medium, High, xhigh 네 단계입니다. 기본값은 High입니다. 출력 단가에는 생각하는 데 쓴 토큰도 들어가니 xhigh로 올리면 그만큼 비용이 늘어납니다.",
+        "무료 등급이 없다는 점은 하이드로젠과 가장 크게 다른 부분입니다. 하이드로젠은 무료 등급이 있지만, 네온은 API 키에 결제 정보가 연결된 유료 등급부터 호출됩니다."
+      ],
+      "sourceRefs": [
+        11,
+        6,
+        8
+      ]
+    },
+    {
       "title": "검색과 안티그래비티, 시트에서는",
       "paragraphs": [
         "구글 검색에는 모든 사용자에게 전 세계적으로 하이드로젠이 들어간다고 발표됐습니다. 여러 조건을 한 문장에 섞어 묻거나 오타가 있어도 의도를 더 잘 알아듣고, 답에 더 다양한 링크를 붙여 준다는 설명입니다. 따로 켤 설정은 없습니다.",
@@ -293,6 +426,36 @@
       "name": "Google Gemini 앱",
       "url": "https://gemini.google.com/app",
       "description": "무료 계정 모드 메뉴(자동 모드, 4 Argon, 사고 수준)."
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon",
+      "description": "모델 목록의 Paid 표시와 가격, 무료 계정 잠금 안내."
+    },
+    {
+      "name": "Introducing Gemini 4 Neon (Google 블로그)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "description": "공개 범위, 앱과 AI 스튜디오, 안티그래비티 대상, API 가격과 캐시 할인, 카본 대비 작업당 비용, 작업 기능."
+    },
+    {
+      "name": "What's new in Gemini 4 Neon (Google AI Studio 문서)",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon",
+      "description": "무료 등급 없음, 생각 수준 네 단계, 하이드로젠 기본 권장."
+    },
+    {
+      "name": "Google AI 요금제 (Google One 한국)",
+      "url": "https://one.google.com/about/google-ai-plans/?hl=ko&gl=KR",
+      "description": "플러스, 프로, 울트라 한국 월 요금과 요금제별 대표 모델, 프로 혜택의 네온 항목."
+    },
+    {
+      "name": "About Gemini models (Gemini 앱 도움말)",
+      "url": "https://support.google.com/gemini/answer/18648722",
+      "description": "개인 계정과 회사, 학교 계정의 모델 제공 차이."
+    },
+    {
+      "name": "Google DeepMind 공식 X 게시물",
+      "url": "https://x.com/GoogleDeepMind/status/2123167884411077030",
+      "description": "제미나이 4 네온 공개 발표."
     }
   ],
   "resources": [

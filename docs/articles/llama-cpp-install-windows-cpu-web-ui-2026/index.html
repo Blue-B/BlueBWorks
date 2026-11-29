@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"llama.cpp 설치 방법, 윈도우 CPU로 1.0 웹 채팅 띄우기","description":"llama.cpp 1.0이 나온 김에 윈도우용 CPU 빌드를 받아 0.8B GGUF 모델을 올리고 웹 채팅 화면과 API까지 띄웠습니다. 압축 파일은 25MB, 그래픽카드 없이 초당 3.6~3.8토큰이 나왔습니다.","url":"https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/","mainEntityOfPage":"https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/","datePublished":"2026-11-14T12:42:00.000Z","dateModified":"2026-11-14T12:42:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"llama.cpp 설치, llama.cpp 윈도우, llama.cpp 1.0, 로컬 LLM, GGUF, llama-server, Qwen3.5, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/llama-cpp-install-windows-cpu-web-ui-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"llama.cpp 설치 방법, 윈도우 CPU로 1.0 웹 채팅 띄우기","description":"llama.cpp 1.0이 나온 김에 윈도우용 CPU 빌드를 받아 0.8B GGUF 모델을 올리고 웹 채팅 화면과 API까지 띄웠습니다. 압축 파일은 25MB, 그래픽카드 없이 초당 3.6~3.8토큰이 나왔습니다.","url":"https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/","mainEntityOfPage":"https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/","datePublished":"2026-11-14T12:42:00.000Z","dateModified":"2026-11-14T12:42:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"llama.cpp 설치, llama.cpp 윈도우, llama.cpp 1.0, 로컬 LLM, GGUF, llama-server, Qwen3.5, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/llama-cpp-install-windows-cpu-web-ui-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"llama.cpp 설치 방법, 윈도우 CPU로 1.0 웹 채팅 띄우기","item":"https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -78,21 +78,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="llama.cpp 설치 방법, 윈도우 CPU로 1.0 웹 채팅 띄우기">
             <meta itemprop="description" content="llama.cpp 1.0이 나온 김에 윈도우용 CPU 빌드를 받아 0.8B GGUF 모델을 올리고 웹 채팅 화면과 API까지 띄웠습니다. 압축 파일은 25MB, 그래픽카드 없이 초당 3.6~3.8토큰이 나왔습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/llama-cpp-install-windows-cpu-web-ui-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: llama.cpp 설치 방법. 1.0 윈도우 CPU용 받아서 웹 채팅 화면까지. 그래픽카드 없이 초당 3.8토큰, 0.8B 모델, 4코어 CPU에서 잰 값. 오른쪽에 퇴근 후 30분 운동 루틴을 물은 llama.cpp 웹 채팅 화면"><img src="https://bluebworks.com/assets/editorial/llama-cpp-install-windows-cpu-web-ui-2026-thumb.png" alt="llama.cpp 설치 방법. 1.0 윈도우 CPU용 받아서 웹 채팅 화면까지. 그래픽카드 없이 초당 3.8토큰, 0.8B 모델, 4코어 CPU에서 잰 값. 오른쪽에 퇴근 후 30분 운동 루틴을 물은 llama.cpp 웹 채팅 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>llama-server 웹 채팅 화면에서 0.8B 모델에게 질문한 모습</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>설치: 윈도우는 릴리스 페이지의 win-cpu-x64 압축 파일(25MB)을 풀면 끝이고, 설치 프로그램이나 파이썬이 필요 없다</li>
-        <li>속도: 그래픽카드 없는 4코어 CPU에서 Qwen3.5 0.8B Q4_0 모델이 질문 읽기 초당 66토큰, 답 쓰기 초당 3.6~3.8토큰이었다</li>
-        <li>주의: 생각 단계가 켜진 모델은 답 전에 토큰을 많이 써서 느리니 --reasoning off로 끄고, 서버는 기본으로 API 키가 없으니 내 컴퓨터 주소로만 연다</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -268,6 +261,10 @@ Invoke-RestMethod -Uri http://127.0.0.1:8088/v1/chat/completions -Method Post -C
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

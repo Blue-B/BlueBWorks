@@ -14,7 +14,7 @@ import {
   formatKoreanDate,
   unique,
 } from "./util.mjs";
-import { isIndexable, isSearchIndexed, relatedPosts, sortPosts } from "./data.mjs";
+import { isIndexable, isSearchIndexed, relatedPosts, sortPosts, showsKeyPoints } from "./data.mjs";
 import { articleCover, articleExtras, hasEmbeds } from "./rich.mjs";
 
 export const X_WIDGETS_SRC = "https://platform.twitter.com/widgets.js";
@@ -349,9 +349,43 @@ function renderSources(post) {
     </section>`;
 }
 
+function authorOf(config) {
+  return config.author || { name: config.byline, path: "/about.html", sameAs: [], bio: "" };
+}
+
+function authorJsonLd(config) {
+  const author = authorOf(config);
+  return { "@type": "Person", name: author.name, url: joinUrl(config.baseUrl, author.path || "/about.html"), ...(author.sameAs?.length ? { sameAs: author.sameAs } : {}) };
+}
+
+function renderAuthorBox(config, base) {
+  const author = authorOf(config);
+  if (!author.bio) return "";
+  return `<section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="${pageHref(base, "about.html")}" rel="author">${esc(author.name)}</a></p>
+      <p>${esc(author.bio)}</p>
+    </section>`;
+}
+
+export function renderRedirect({ config, to }) {
+  const target = /^https?:/.test(to) ? to : joinUrl(config.baseUrl, to);
+  return `<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>옮긴 글 | ${esc(config.siteName)}</title>
+<link rel="canonical" href="${esc(target)}">
+<meta http-equiv="refresh" content="0; url=${esc(target)}">
+<script>location.replace(${JSON.stringify(target)});</script>
+</head>
+<body><p><a href="${esc(target)}">이 글은 옮겼습니다. 새 주소로 이동합니다.</a></p></body>
+</html>
+`;
+}
+
 function renderKeyPoints(post) {
-  if (!post.keyPoints.length) return "";
-  const label = post.keyPoints.length === 3 ? "3줄 요약" : "요약";
+  if (!showsKeyPoints(post)) return "";
+  const label = "요약";
   return `<details class="key-points" open>
       <summary>${label}</summary>
       <ul>
@@ -481,7 +515,7 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
     mainEntityOfPage: canonical,
     datePublished: toIso(post.publishedAt),
     dateModified: toIso(laterDate(post.publishedAt, post.verifiedAt)),
-    author: { "@type": "Organization", name: config.byline },
+    author: authorJsonLd(config),
     publisher: { "@type": "Organization", name: config.shortName },
     inLanguage: "ko-KR",
     articleSection: post.category,
@@ -508,7 +542,7 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
           <header class="article-head">
             <meta itemprop="headline" content="${esc(post.title)}">
             <meta itemprop="description" content="${esc(post.summary)}">
-            <p class="article-byline">글 작성: <span>${esc(config.byline)}</span></p>
+            <p class="article-byline">글 작성: <a href="${pageHref(base, "about.html")}" rel="author"><span>${esc(authorOf(config).name)}</span></a></p>
             ${indexable ? "" : `<p class="review-flag">검토 중인 글입니다. 근거와 표현을 다시 확인하고 있으며 검색 노출에서 제외했습니다.</p>`}
           </header>
           ${post.image && !/mshots|favicon|apple-touch-icon/.test(post.image) ? mediaFigure(post, base, { className: "source-media", eager: true }) : ''}
@@ -524,6 +558,7 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
           ${renderCorrections(post)}
           ${renderVideos(post)}
           ${renderSources(post)}
+          ${renderAuthorBox(config, base)}
           ${renderRelated(post, posts, base)}
           <p class="article-back"><a href="${pageHref(base, "articles/")}">글 목록으로</a></p>
         </article>
@@ -665,7 +700,7 @@ export function renderAbout({ config, base, generatedAt }) {
       </section>
       <section>
         <h2>운영자</h2>
-        <p>BlueBWorks는 개발자 Blue-B가 운영하는 개인 사이트입니다. 사이트 코드와 글 원본은 <a href="${esc(config.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>에 공개되어 있습니다. 연락은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일이나 GitHub 이슈로 받습니다.</p>
+        <p id="author">BlueBWorks는 개발자 Blue-B가 운영하는 개인 사이트입니다. 사이트 코드와 글 원본은 <a href="${esc(config.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>에 공개되어 있습니다. 연락은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일이나 GitHub 이슈로 받습니다.</p>
       </section>
       <section>
         <h2>운영 원칙</h2>
@@ -693,6 +728,7 @@ export function renderAbout({ config, base, generatedAt }) {
     heading: "소개",
     lead: "개발 도구와 AI 서비스를 직접 써 보고, 공식 문서로 확인한 사용법과 조건, 한계를 적는 사이트입니다.",
     body,
+    jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", url: joinUrl(config.baseUrl, "/about.html"), mainEntity: authorJsonLd(config) }],
   });
 }
 

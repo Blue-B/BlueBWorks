@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"chmod 755 644 뜻, 리눅스 권한 숫자 읽는 법","description":"chmod 755, 644, 600 같은 숫자는 읽기 4, 쓰기 2, 실행 1을 더한 값을 소유자, 그룹, 나머지 순서로 적은 것입니다. 숫자 읽는 법과 ls -l로 확인하는 법, chmod -R 644로 폴더가 통째로 잠기는 경우와 푸는 명령까지 Ubuntu에서 실제로 돌린 결과로 정리했습니다.","url":"https://bluebworks.com/articles/chmod-755-644-linux-permission-numbers-2026/","mainEntityOfPage":"https://bluebworks.com/articles/chmod-755-644-linux-permission-numbers-2026/","datePublished":"2026-11-27T00:27:00.000Z","dateModified":"2026-11-27T00:27:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"chmod 755, chmod 644, 리눅스 권한, chmod 명령어, 리눅스 권한 숫자, chmod 하위폴더, chmod 777, chmod 600","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/chmod-755-644-linux-permission-numbers-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"chmod 755 644 뜻, 리눅스 권한 숫자 읽는 법","description":"chmod 755, 644, 600 같은 숫자는 읽기 4, 쓰기 2, 실행 1을 더한 값을 소유자, 그룹, 나머지 순서로 적은 것입니다. 숫자 읽는 법과 ls -l로 확인하는 법, chmod -R 644로 폴더가 통째로 잠기는 경우와 푸는 명령까지 Ubuntu에서 실제로 돌린 결과로 정리했습니다.","url":"https://bluebworks.com/articles/chmod-755-644-linux-permission-numbers-2026/","mainEntityOfPage":"https://bluebworks.com/articles/chmod-755-644-linux-permission-numbers-2026/","datePublished":"2026-11-27T00:27:00.000Z","dateModified":"2026-11-27T00:27:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"chmod 755, chmod 644, 리눅스 권한, chmod 명령어, 리눅스 권한 숫자, chmod 하위폴더, chmod 777, chmod 600","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/chmod-755-644-linux-permission-numbers-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"chmod 755 644 뜻, 리눅스 권한 숫자 읽는 법","item":"https://bluebworks.com/articles/chmod-755-644-linux-permission-numbers-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -81,22 +81,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="chmod 755 644 뜻, 리눅스 권한 숫자 읽는 법">
             <meta itemprop="description" content="chmod 755, 644, 600 같은 숫자는 읽기 4, 쓰기 2, 실행 1을 더한 값을 소유자, 그룹, 나머지 순서로 적은 것입니다. 숫자 읽는 법과 ls -l로 확인하는 법, chmod -R 644로 폴더가 통째로 잠기는 경우와 푸는 명령까지 Ubuntu에서 실제로 돌린 결과로 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/chmod-755-644-linux-permission-numbers-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: chmod 755와 644, 권한 숫자 읽는 법. 오른쪽에 GNU coreutils 설명서의 숫자 모드 표에서 소유자 400 200 100, 그룹 40 20 10, 나머지 4 2 1 부분"><img src="https://bluebworks.com/assets/editorial/chmod-755-644-linux-permission-numbers-2026-thumb.png" alt="chmod 755와 644, 권한 숫자 읽는 법. 오른쪽에 GNU coreutils 설명서의 숫자 모드 표에서 소유자 400 200 100, 그룹 40 20 10, 나머지 4 2 1 부분" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>소유자, 그룹, 나머지 자리마다 4, 2, 1을 더한다.</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>요약</summary>
-      <ul>
-        <li>세 자리 숫자는 왼쪽부터 소유자, 그룹, 나머지 사람의 권한입니다. 읽기 4, 쓰기 2, 실행 1을 더해서 7(rwx), 6(rw-), 5(r-x), 4(r--)가 됩니다.</li>
-        <li>보통 파일은 644, 폴더와 실행할 스크립트는 755, 나만 봐야 하는 파일은 600 입니다.</li>
-        <li>chmod -R 644를 폴더에 쓰면 폴더 자체의 실행 권한까지 빠져 안으로 들어갈 수 없게 됩니다. find로 폴더와 파일을 나눠 바꾸거나 대문자 X를 씁니다.</li>
-        <li>SSH 개인 키가 644 면 ssh가 그 키를 쓰지 않고 넘어갑니다. chmod 600으로 고칩니다.</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -326,6 +318,10 @@ $ (umask 077; touch secret.txt; mkdir priv; stat -c &quot;%a %A %n&quot; secret.
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

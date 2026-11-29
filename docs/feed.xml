@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>AI 모델과 개발 도구, 오픈소스 소식을 공식 자료로 확인하고 사용 방법, 비용, 지원 환경과 제한 사항을 한국어로 정리합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:00:00 GMT</lastBuildDate>
     <item>
       <title>tar 압축 풀기 명령어, tar.gz 압축과 경로 지정</title>
       <link>https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/</link>
@@ -71,28 +71,12 @@
       <description>챗GPT Work는 결과물을 끝까지 만들어 주는 모드입니다. 같은 장보기 요청을 두 모드에 보내 차이를 봤습니다.</description>
     </item>
     <item>
-      <title>노션 대체 오픈소스와 슬랙 대체, ExitPath로 고르는 법</title>
-      <link>https://bluebworks.com/articles/notion-slack-open-source-alternatives-exitpath-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/notion-slack-open-source-alternatives-exitpath-2026/</guid>
-      <pubDate>Thu, 19 Nov 2026 12:56:47 GMT</pubDate>
-      <category>트렌드</category>
-      <description>노션과 슬랙을 떠날 때 어떤 오픈소스로 옮길지, 무엇이 따라오고 무엇이 남는지 ExitPath 점수와 공식 내보내기 범위로 정리했습니다.</description>
-    </item>
-    <item>
       <title>jQuery 4.1.0과 3.8.0, 버전 확인과 업그레이드 방법</title>
       <link>https://bluebworks.com/articles/jquery-4-1-0-3-8-0-upgrade-version-check-2026/</link>
       <guid isPermaLink="true">https://bluebworks.com/articles/jquery-4-1-0-3-8-0-upgrade-version-check-2026/</guid>
       <pubDate>Thu, 19 Nov 2026 10:36:43 GMT</pubDate>
       <category>오픈소스</category>
       <description>jQuery 4.1.0과 3.8.0이 함께 나왔습니다. 3.x는 이제 중요한 수정만 받으니, 버전 확인부터 4.x로 옮기는 순서까지 다룹니다.</description>
-    </item>
-    <item>
-      <title>제미나이 4 네온 무료 여부와 가격, 하이드로젠 카본 차이</title>
-      <link>https://bluebworks.com/articles/gemini-4-neon-free-price-korea-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-neon-free-price-korea-2026/</guid>
-      <pubDate>Thu, 19 Nov 2026 01:11:00 GMT</pubDate>
-      <category>모델</category>
-      <description>제미나이 4 네온은 무료 계정에서 잠겨 있습니다. 한국에서는 월 2만 9천 원 프로부터 앱에서 고를 수 있습니다.</description>
     </item>
     <item>
       <title>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</title>
@@ -119,28 +103,12 @@
       <description>GPT-6.2 아스트라는 어려운 일, 솔은 매일 하는 일에 맞춘 모델입니다. 같은 일정 메모를 맡기니 아스트라는 애매한 시간을 따로 짚었습니다.</description>
     </item>
     <item>
-      <title>카네기멜론 무료 강의, CS 수업 유튜브 공개와 한국어 자막</title>
-      <link>https://bluebworks.com/articles/cmu-cs-learn-free-lectures-youtube-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cmu-cs-learn-free-lectures-youtube-2026/</guid>
-      <pubDate>Tue, 17 Nov 2026 12:24:00 GMT</pubDate>
-      <category>트렌드</category>
-      <description>카네기멜론대 컴퓨터과학대학이 실제 학기 수업을 유튜브에 무료로 올리기 시작했습니다. 공개 과목과 한국어 자막 켜는 법을 정리했습니다.</description>
-    </item>
-    <item>
       <title>Qwen Code 사용법: 설치와 무료 인증 방식, 로컬 모델 연결 결과</title>
       <link>https://bluebworks.com/articles/qwen-code-install-free-local-model-2026/</link>
       <guid isPermaLink="true">https://bluebworks.com/articles/qwen-code-install-free-local-model-2026/</guid>
       <pubDate>Tue, 17 Nov 2026 07:29:07 GMT</pubDate>
       <category>오픈소스</category>
       <description>알리바바 Qwen 팀의 오픈소스 코딩 에이전트 Qwen Code를 npm으로 설치하고, 지금 인증 메뉴에서 무료로 쓸 수 있는 길이 어디까지인지, llama.cpp로 Qwen3 1.7B 로컬 모델을 붙여 4코어 CPU 서버에서 돌려 본 결과를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>클로드 워터마크 확인 방법, 글과 파일은 다르다</title>
-      <link>https://bluebworks.com/articles/claude-watermark-check-c2pa-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/claude-watermark-check-c2pa-2026/</guid>
-      <pubDate>Tue, 17 Nov 2026 00:48:00 GMT</pubDate>
-      <category>AI 서비스</category>
-      <description>클로드 워터마크는 글자 사이에 숨긴 문자가 아니라 단어 고르는 방식에 남는 표시라서 복사한 답에서 이상한 문자가 나오지 않습니다. 글 판별 도구는 아직 일부 기관만 쓰고, 클로드가 만든 파일은 C2PA 서명으로 볼 수 있습니다.</description>
     </item>
     <item>
       <title>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</title>
@@ -631,204 +599,12 @@
       <description>ChatGPT Pro와 Business 구독자가 받을 수 있는 API 크레딧의 플랜별 금액과 7일 조건, 신청 경로를 공식 문서로 다시 확인하고, 챗지피티 결제 설정과 API 플랫폼 Billing 화면에 직접 들어가 본 결과를 정리했다.</description>
     </item>
     <item>
-      <title>Vercel AI Gateway Virtual Models 출시: 모델 교체·요금·설정 방법</title>
-      <link>https://bluebworks.com/articles/vercel-ai-gateway-virtual-models-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/vercel-ai-gateway-virtual-models-2026/</guid>
-      <pubDate>Thu, 29 Oct 2026 11:58:36 GMT</pubDate>
-      <category>개발도구</category>
-      <description>Vercel AI Gateway가 Virtual Models를 공개했다. 앱과 코딩 에이전트는 vmc/ 이름만 사용하고 실제 모델·대체 경로·보안 설정은 중앙에서 바꿀 수 있다. 설정 명령, 무료 크레딧, 과금과 운영 시 주의점을 정리했다.</description>
-    </item>
-    <item>
       <title>제미나이 4 카본 출시일·성능·가격 정리: 지금 무료로 쓸 수 있을까</title>
       <link>https://bluebworks.com/articles/gemini-4-carbon-2026/</link>
       <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-carbon-2026/</guid>
       <pubDate>Thu, 29 Oct 2026 08:36:43 GMT</pubDate>
       <category>모델</category>
       <description>제미나이 4 카본(Gemini 4 Carbon)은 AA 종합 지수 59점으로 1위지만 10월 29일 기준 일반 공개 전이다. 출시일, 무료 여부, 요금, 아르곤과 차이를 공식 자료로 정리했다.</description>
-    </item>
-    <item>
-      <title>Vercel CI 베타 공개: 변경된 코드의 테스트만 실행하는 방법</title>
-      <link>https://bluebworks.com/articles/vercel-ci-beta-turborepo-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/vercel-ci-beta-turborepo-2026/</guid>
-      <pubDate>Thu, 29 Oct 2026 08:06:54 GMT</pubDate>
-      <category>개발도구</category>
-      <description>Vercel CI가 2026년 10월 28일 베타로 공개됐다. Turborepo의 작업 그래프와 캐시를 활용해 변경 영향이 있는 테스트만 실행한다. 설정 절차, GitHub 연동 조건, CPU 분당 과금과 제약을 정리했다.</description>
-    </item>
-    <item>
-      <title>GitHub Agentic Workflows 정식 출시: Markdown으로 저장소 작업 자동화하기</title>
-      <link>https://bluebworks.com/articles/github-agentic-workflows-ga-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-agentic-workflows-ga-2026/</guid>
-      <pubDate>Thu, 29 Oct 2026 04:11:50 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub가 10월 28일 Agentic Workflows를 정식 제공했다. Markdown으로 CI 실패 조사나 이슈 요약 같은 판단 작업을 정의하고 GitHub Actions에서 실행한다. 설치 흐름, 안전한 출력, 엔진 인증과 비용을 공식 문서 기준으로 정리했다.</description>
-    </item>
-    <item>
-      <title>GitHub Copilot SDK, 이제 사람 로그인 없이 조직의 AI 에이전트를 실행한다</title>
-      <link>https://bluebworks.com/articles/github-copilot-server-to-server-auth-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-server-to-server-auth-2026/</guid>
-      <pubDate>Wed, 28 Oct 2026 10:32:00 GMT</pubDate>
-      <category>AI·개발도구</category>
-      <description>2026년 10월 27일 GitHub가 Copilot SDK의 서버 간 인증을 공개 프리뷰로 발표했다. GitHub App 설치 토큰을 이용해 백그라운드 에이전트를 조직 명의로 실행하는 방식과 필요한 권한, 비용 귀속, 토큰 갱신, GitHub Actions와의 차이를 정리한다.</description>
-    </item>
-    <item>
-      <title>GitHub Stacked Pull Requests 정식 제공: 큰 변경을 작은 PR 체인으로 나눠 합친다</title>
-      <link>https://bluebworks.com/articles/github-stacked-pull-requests-ga-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-stacked-pull-requests-ga-2026/</guid>
-      <pubDate>Thu, 08 Oct 2026 16:20:00 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub가 Stacked Pull Requests를 2026년 10월 6일 정식 제공으로 전환했다. 큰 기능을 서로 의존하는 작은 PR 여러 개로 나누고 각 층을 따로 리뷰하면서, 리베이스·부분 병합·머지 큐·규칙 적용은 GitHub가 스택 단위로 처리한다. GitHub CLI의 `gh stack`과 웹, API·웹훅까지 연결되는 실제 사용 흐름과 아직 남은 제약을 정리했다.</description>
-    </item>
-    <item>
-      <title>GitHub가 Lovable·Supabase 키 유출 탐지를 확대했다</title>
-      <link>https://bluebworks.com/articles/github-secret-scanning-lovable-supabase-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-secret-scanning-lovable-supabase-2026/</guid>
-      <pubDate>Tue, 06 Oct 2026 06:09:52 GMT</pubDate>
-      <category>보안·인프라</category>
-      <description>10월 공지에 나온 인증정보 다섯 유형을 살펴보고, 경고 확인부터 키 교체·폐기와 푸시 차단까지 연결해 설명한다. 탐지됐다는 사실과 자동 폐기는 다르며, Lovable의 최초 지원 시점은 앞선 공식 공지와 구분해야 한다.</description>
-    </item>
-    <item>
-      <title>Chrome 154의 반응형 iframe, postMessage 없이 콘텐츠 높이에 맞춘다</title>
-      <link>https://bluebworks.com/articles/chrome-154-responsive-iframes-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/chrome-154-responsive-iframes-2026/</guid>
-      <pubDate>Tue, 06 Oct 2026 05:30:52 GMT</pubDate>
-      <category>브라우저</category>
-      <description>Chrome 154가 iframe의 높이·너비를 임베드된 문서의 실제 콘텐츠 크기에 맞춰 계산하는 `frame-sizing`을 정식 채널에 넣었다. 부모 페이지가 자식 문서의 높이를 재서 `postMessage()`로 전달하던 코드를 줄일 수 있지만, 임베드 문서의 명시적 opt-in과 동적 변경 시 `requestResize()` 호출, 기존 브라우저용 fallback은 여전히 필요하다.</description>
-    </item>
-    <item>
-      <title>mold 3.0: C++을 버리고 Rust로 다시 쓴 초고속 링커</title>
-      <link>https://bluebworks.com/articles/mold-3-0-rust-rewrite-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/mold-3-0-rust-rewrite-2026/</guid>
-      <pubDate>Tue, 06 Oct 2026 00:10:45 GMT</pubDate>
-      <category>개발도구</category>
-      <description>고속 링커 mold가 3.0에서 구현 언어를 C++에서 Rust로 전면 교체했다. 사용자 입장에서는 2.42.1과 같은 명령행 옵션·지원 아키텍처·출력을 유지하는 드롭인 교체를 목표로 하지만, 직접 빌드하는 사람에게는 CMake에서 Cargo로 바뀌고 Rust 1.95 이상이 필요해졌다.</description>
-    </item>
-    <item>
-      <title>Cloudflare Traces로 WAF부터 원본 서버까지 한 요청을 이어서 본다</title>
-      <link>https://bluebworks.com/articles/cloudflare-traces-request-path-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-traces-request-path-2026/</guid>
-      <pubDate>Mon, 05 Oct 2026 11:37:39 GMT</pubDate>
-      <category>개발도구</category>
-      <description>Cloudflare가 실제 운영 요청이 보안 규칙, 변환, 캐시, Workers, 원본 서버를 어떻게 지나갔는지 한 타임라인에서 보여 주는 Cloudflare Traces를 오픈 베타로 공개했다. 별도 계측 없이 Cloudflare 구간을 자동으로 기록하고, 필요한 요청만 더 촘촘하게 수집하거나 OpenTelemetry로 외부 도구와 연결할 수 있다.</description>
-    </item>
-    <item>
-      <title>Cloudflare OHTTP Gateway 공개: IP 주소와 요청 내용을 한 사업자가 동시에 보지 않게 만든다</title>
-      <link>https://bluebworks.com/articles/cloudflare-ohttp-gateway-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-ohttp-gateway-2026/</guid>
-      <pubDate>Sun, 04 Oct 2026 05:06:28 GMT</pubDate>
-      <category>보안·인프라</category>
-      <description>Cloudflare가 OHTTP의 암복호화 지점을 직접 운영하는 OHTTP Gateway를 closed beta로 공개했다. 기존 Relay와 역할을 나누면서, Cloudflare 뒤에 있는 앱도 제3자 Relay를 통해 OHTTP를 받을 수 있게 하는 제품이다. 다만 프라이버시는 구조만으로 완성되지 않고, 요청 본문에 식별자를 넣지 않는 애플리케이션 설계와 독립된 Relay 운영이 여전히 필요하다.</description>
-    </item>
-    <item>
-      <title>Git 2.56: 충돌 해결만 안전하게 스테이징하고, 큰 저장소 병목도 줄였다</title>
-      <link>https://bluebworks.com/articles/git-2-56-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/git-2-56-2026/</guid>
-      <pubDate>Sun, 04 Oct 2026 05:06:28 GMT</pubDate>
-      <category>오픈소스·개발도구</category>
-      <description>Git 2.56은 merge conflict 처리에 특화된 git add --resolved를 추가하고, merge-base 탐색·reftable·working-tree diff 등 큰 저장소에서 눈에 띄던 병목을 줄였다. 브랜치 정리, bisect 종료, partial clone 공간 회수처럼 일상 작업에 직접 닿는 기능도 함께 들어갔다.</description>
-    </item>
-    <item>
-      <title>로컬 앱 공유 링크에 이메일 잠금이 생겼다: Protected Quick Tunnels</title>
-      <link>https://bluebworks.com/articles/cloudflare-protected-quick-tunnels-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-protected-quick-tunnels-2026/</guid>
-      <pubDate>Sat, 03 Oct 2026 18:09:44 GMT</pubDate>
-      <category>개발도구</category>
-      <description>Cloudflare Quick Tunnels에 이메일 인증이 추가됐다. 계정이나 도메인 없이 개발 중인 앱을 공유하되, 지정한 사람만 접속하게 할 수 있다. 다만 임시 링크라는 성격과 스트리밍·자동 호출의 제약까지 달라진 것은 아니다.</description>
-    </item>
-    <item>
-      <title>Copilot 코드 리뷰를 API로 부를 때 달라지는 설정과 비용</title>
-      <link>https://bluebworks.com/articles/github-copilot-code-review-api-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-code-review-api-2026/</guid>
-      <pubDate>Sat, 03 Oct 2026 11:43:12 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub가 Copilot 코드 리뷰의 REST·GraphQL 호출을 정식 제공했다. 리뷰를 시작할 지점은 넓어졌지만, 분석 수준·재실행·과금·병합 승인까지 같은 설정으로 묶이는 것은 아니다. 기본값이 바뀐 날짜와 실제 적용 순서부터 살펴본다.</description>
-    </item>
-    <item>
-      <title>Microsoft 음성 AI, Vercel에서 어디까지 쓸 수 있나</title>
-      <link>https://bluebworks.com/articles/microsoft-mai-audio-vercel-ai-gateway-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/microsoft-mai-audio-vercel-ai-gateway-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 09:06:51 GMT</pubDate>
-      <category>모델</category>
-      <description>MAI-Voice-2.1, Flash, 실시간 전사가 Vercel AI Gateway에 들어왔다. 세 모델의 역할과 가격, 한국어를 시험할 때의 기준, API 연결 방법을 나눠 살펴봤다. 음성을 만드는 기능과 대화를 처리하는 기능은 서로 다르다.</description>
-    </item>
-    <item>
-      <title>Cloudflare K2 사용법·요금·한도 정리: 분석 서버가 멈춰도 이벤트를 이어 받는 방법</title>
-      <link>https://bluebworks.com/articles/cloudflare-k2-serverless-event-streams-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-k2-serverless-event-streams-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 09:06:51 GMT</pubDate>
-      <category>개발도구</category>
-      <description>주문·클릭 기록을 여러 시스템에 전달하다 한쪽이 멈추면 어떻게 될까. Cloudflare K2는 기록을 먼저 보관하고 각 시스템이 자기 속도로 읽게 한다. 구독을 나누는 방식부터 중복 처리, 보관 기간, 베타 요금까지 살펴본다.</description>
-    </item>
-    <item>
-      <title>Claude Code Mods로 바꿀 수 있는 것: 상태 표시부터 명령 확인 화면까지</title>
-      <link>https://bluebworks.com/articles/claude-code-mods-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/claude-code-mods-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 06:05:13 GMT</pubDate>
-      <category>개발도구</category>
-      <description>Claude Code의 모드는 테마나 프롬프트 모음이 아니다. 세션의 이벤트를 받아 동작을 바꾸고 화면도 그리는 플러그인 코드다. 공식 튜토리얼의 영상과 실제 화면을 따라, 기존 설정으로 충분한 일과 모드가 필요한 일을 나눠 봤다.</description>
-    </item>
-    <item>
-      <title>GitHub Copilot Dynamic Workflows 사용법: 멀티에이전트 절차를 코드로 고정하는 법과 /fleet 차이</title>
-      <link>https://bluebworks.com/articles/github-copilot-dynamic-workflows-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-dynamic-workflows-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 06:05:13 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub Copilot Dynamic Workflows는 에이전트 작업 절차를 코드로 정의해 순차·병렬 실행, 결과 전달, 체크포인트를 반복 가능하게 만든다. 켜는 법, /fleet·Autopilot과 차이, 권한, 비용 제한 설정을 정리했다.</description>
-    </item>
-    <item>
-      <title>GitHub Copilot 컴퓨터 사용 켜는 법: API 없는 데스크톱 앱 자동화와 권한·한계</title>
-      <link>https://bluebworks.com/articles/github-copilot-computer-use-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-computer-use-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 03:07:48 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub Copilot CLI와 Copilot 앱(macOS·Windows)에 컴퓨터 사용이 공개 프리뷰로 들어왔다. /computer on으로 켜는 법, 앱별 승인과 Always allow, macOS 권한, 멈추는 법, 알려진 실패 유형을 정리했다.</description>
-    </item>
-    <item>
-      <title>Cloudflare Clef 결정 모델 사용법·가격: 에이전트의 분류·라우팅을 LLM에서 떼어내기</title>
-      <link>https://bluebworks.com/articles/cloudflare-clef-decision-models-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-clef-decision-models-2026/</guid>
-      <pubDate>Fri, 02 Oct 2026 03:07:48 GMT</pubDate>
-      <category>오픈소스</category>
-      <description>Cloudflare Clef와 Clef-flash는 글 대신 선택지별 확률을 돌려주는 결정 모델로, Workers AI에서 쓰고 Apache 2.0 가중치도 공개됐다. 요청 형식, 입력 100만 토큰당 0.24달러, 지연·정확도 수치와 한계를 정리했다.</description>
-    </item>
-    <item>
-      <title>Ai2 Olmo-core 3 정리: 오픈소스 MoE 학습 스택이 처리량을 2.7배 높인 방법</title>
-      <link>https://bluebworks.com/articles/olmo-core-3-moe-training-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/olmo-core-3-moe-training-2026/</guid>
-      <pubDate>Thu, 01 Oct 2026 18:00:09 GMT</pubDate>
-      <category>오픈소스</category>
-      <description>Ai2 Olmo-core 3는 전문가를 GPU에 상주시키고 데이터를 보내는 DDP 기반 MoE 학습 스택이다. 2.7배 처리량, 조 단위 파라미터 시험, MXFP8, 설치 방법과 수치의 측정 조건을 정리했다.</description>
-    </item>
-    <item>
-      <title>제미나이 4 아르곤 100만 토큰 출력·가격·사용법 정리: 64K 한도에서 무엇이 달라졌나</title>
-      <link>https://bluebworks.com/articles/gemini-4-argon-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-argon-2026/</guid>
-      <pubDate>Thu, 01 Oct 2026 18:00:09 GMT</pubDate>
-      <category>모델</category>
-      <description>제미나이 4 아르곤(Gemini 4 Argon)의 100만 토큰은 이전 64K에서 늘어난 출력 한도다. 9월 30일 발표, 10월 13일 유료 API 공개, 11월 30일까지 도입가와 long decode 사용법을 정리했다.</description>
-    </item>
-    <item>
-      <title>Copilot HydraFusion VS Code 사용법: 여러 모델을 조합하는 방식과 Auto와의 차이</title>
-      <link>https://bluebworks.com/articles/github-copilot-hydrafusion-vscode-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-hydrafusion-vscode-2026/</guid>
-      <pubDate>Thu, 01 Oct 2026 18:00:09 GMT</pubDate>
-      <category>개발도구</category>
-      <description>GitHub Copilot HydraFusion이 VS Code와 Copilot 앱에서 연구 프리뷰로 열렸다. Single·Cascade·Critique 세 실행 방식, 켜는 방법, 쓸 수 있는 요금제, Auto와의 차이, Opus 5 대비 벤치마크를 정리했다.</description>
-    </item>
-    <item>
-      <title>OpenAI dots 사용법·요금제·안전장치 정리: 상시 작동 에이전트에 무엇을 맡길까</title>
-      <link>https://bluebworks.com/articles/openai-dots-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/openai-dots-2026/</guid>
-      <pubDate>Thu, 01 Oct 2026 15:09:15 GMT</pubDate>
-      <category>에이전트</category>
-      <description>OpenAI dots는 GPT-6 Astra 기반으로 자체 클라우드 컴퓨터에서 계속 일하는 에이전트다. 쓸 수 있는 요금제, 시작 방법, 자동 검토와 승인 규칙, 데이터 학습 설정을 공식 자료로 정리했다.</description>
-    </item>
-    <item>
-      <title>GPT-6.1 Sol 가격·성능·사용처 정리: Astra 5분의 1 가격에 무엇을 맡길까</title>
-      <link>https://bluebworks.com/articles/gpt-6-1-sol-2026/</link>
-      <guid isPermaLink="true">https://bluebworks.com/articles/gpt-6-1-sol-2026/</guid>
-      <pubDate>Thu, 01 Oct 2026 15:09:15 GMT</pubDate>
-      <category>모델</category>
-      <description>GPT-6.1 Sol은 100만 토큰당 입력 2달러·출력 10달러로 GPT-6 Astra의 5분의 1 가격이다. 코딩·컴퓨터 사용 성능, 105만 컨텍스트와 272K 초과 요금, ChatGPT Work·Codex 제공 범위를 정리했다.</description>
     </item>
   </channel>
 </rss>

@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"코딩 AI 기억 유지하는 법: 대화 압축과 새 세션에도 지난 결정을 찾는 오픈소스 Memnest","description":"AI 코딩 에이전트는 대화가 길어지면 압축하거나 새 세션을 열어야 하는데, 그때 말로 했던 지시와 지난 결정이 흐려집니다. 대화 원문을 내 컴퓨터에 저장하고 Claude Code, Codex, Cursor, pi가 함께 찾아 쓰게 하는 오픈소스 Memnest를 pi 일주일 사용 기록과 함께 정리했습니다.","url":"https://bluebworks.com/articles/memnest-coding-agent-memory-compaction-2026/","mainEntityOfPage":"https://bluebworks.com/articles/memnest-coding-agent-memory-compaction-2026/","datePublished":"2026-11-06T09:59:00.000Z","dateModified":"2026-11-06T09:59:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Memnest, AI 코딩 에이전트 기억, Claude Code, Codex, pi, MCP, 컨텍스트 압축, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/memnest-coding-agent-memory-compaction-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"코딩 AI 기억 유지하는 법: 대화 압축과 새 세션에도 지난 결정을 찾는 오픈소스 Memnest","description":"AI 코딩 에이전트는 대화가 길어지면 압축하거나 새 세션을 열어야 하는데, 그때 말로 했던 지시와 지난 결정이 흐려집니다. 대화 원문을 내 컴퓨터에 저장하고 Claude Code, Codex, Cursor, pi가 함께 찾아 쓰게 하는 오픈소스 Memnest를 pi 일주일 사용 기록과 함께 정리했습니다.","url":"https://bluebworks.com/articles/memnest-coding-agent-memory-compaction-2026/","mainEntityOfPage":"https://bluebworks.com/articles/memnest-coding-agent-memory-compaction-2026/","datePublished":"2026-11-06T09:59:00.000Z","dateModified":"2026-11-06T09:59:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Memnest, AI 코딩 에이전트 기억, Claude Code, Codex, pi, MCP, 컨텍스트 압축, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/memnest-coding-agent-memory-compaction-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"코딩 AI 기억 유지하는 법: 대화 압축과 새 세션에도 지난 결정을 찾는 오픈소스 Memnest","item":"https://bluebworks.com/articles/memnest-coding-agent-memory-compaction-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="코딩 AI 기억 유지하는 법: 대화 압축과 새 세션에도 지난 결정을 찾는 오픈소스 Memnest">
             <meta itemprop="description" content="AI 코딩 에이전트는 대화가 길어지면 압축하거나 새 세션을 열어야 하는데, 그때 말로 했던 지시와 지난 결정이 흐려집니다. 대화 원문을 내 컴퓨터에 저장하고 Claude Code, Codex, Cursor, pi가 함께 찾아 쓰게 하는 오픈소스 Memnest를 pi 일주일 사용 기록과 함께 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/memnest-coding-agent-memory-compaction-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 압축해도 남는 기억, 오픈소스 Memnest. 오른쪽에 memory_remember로 저장한 결정을 memory_search로 찾은 예시 화면"><img src="https://bluebworks.com/assets/editorial/memnest-coding-agent-memory-compaction-2026-thumb.png" alt="압축해도 남는 기억, 오픈소스 Memnest. 오른쪽에 memory_remember로 저장한 결정을 memory_search로 찾은 예시 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>Memnest로 저장한 결정을 다른 클라이언트가 같은 ID로 찾는 예시</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>대화가 길어질 때 더 아까운 건 속도보다 사용량: pi에서 Claude를 일주일 동안 7,711번 부른 기록을 API 요금 비율로 나누면 73%가 쌓인 대화를 다시 읽는 데 들어갔다</li>
-        <li>압축이나 새 세션으로 대화를 줄이면 말로 한 지시와 정확한 오류 문구가 흐려진다. Claude Code 자동 메모는 세션 시작 때 앞 200줄(또는 25KB)만 읽고, Codex 기억 기능은 기본으로 꺼져 있다</li>
-        <li>Memnest는 대화 원문을 요약 없이 내 컴퓨터에 저장하고 모델 API 없이 검색해, Claude Code, Codex, Cursor, pi가 같은 기억을 찾게 한다. 그래서 압축을 일찍 하고 새 세션을 자주 열어도 지난 결정을 다시 찾을 수 있다</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -248,6 +241,10 @@ pi install npm:pi-memnest@0.4.0
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

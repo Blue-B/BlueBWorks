@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","description":"아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.","url":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","mainEntityOfPage":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","datePublished":"2026-11-03T12:43:17.000Z","dateModified":"2026-11-03T12:43:17.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"트렌드","keywords":"웹페이지 저장, 웹 아카이브, WARC, WACZ, wget, ReplayWeb.page, ArchiveWeb.page","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","description":"아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.","url":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","mainEntityOfPage":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","datePublished":"2026-11-03T12:43:17.000Z","dateModified":"2026-11-03T12:43:17.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"트렌드","keywords":"웹페이지 저장, 웹 아카이브, WARC, WACZ, wget, ReplayWeb.page, ArchiveWeb.page","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","item":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,21 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기">
             <meta itemprop="description" content="아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 좋아하는 사이트 통째로 백업, wget으로 WARC를 만들고 ReplayWeb.page로 다시 열기. 오른쪽에 아카이브에서 다시 연 BlueBWorks 홈 화면"><img src="https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png" alt="좋아하는 사이트 통째로 백업, wget으로 WARC를 만들고 ReplayWeb.page로 다시 열기. 오른쪽에 아카이브에서 다시 연 BlueBWorks 홈 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>아카이브 파일에서 다시 연 BlueBWorks 홈</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>WARC: 화면을 찍어 두는 게 아니라 서버와 주고받은 요청과 응답을 헤더까지 남기는 표준 형식이고, WACZ는 여기에 색인과 페이지 목록을 붙인 ZIP 파일 하나다</li>
-        <li>직접 해 본 결과: wget 명령 한 줄로 블로그 홈과 연결된 페이지의 파일 185개를 18.6MB WARC로 받았고, wacz로 37페이지짜리 WACZ를 3.7초 만에 만들어 링크를 눌러 가며 다시 열 수 있었다</li>
-        <li>도구 고르기: 정적인 블로그와 문서는 무료 wget으로 충분하지만, X처럼 사진과 스크립트를 다른 주소에서 불러오고 자바스크립트로 글을 이어 붙이는 페이지는 파일 2개만 남아 브라우저 기반 ArchiveWeb.page나 Browsertrix가 맞다</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -263,6 +256,10 @@ npx http-server -p 8765
         </li>
       </ol>
     </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
+    </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>
       <ul class="related-list">
@@ -274,17 +271,17 @@ npx http-server -p 8765
           </a>
         </li>
         <li>
-          <a href="/articles/notion-slack-open-source-alternatives-exitpath-2026/">
-            <span class="related-cat">트렌드</span>
-            <strong>노션 대체 오픈소스와 슬랙 대체, ExitPath로 고르는 법</strong>
-            <span>게시 2026년 11월 19일</span>
-          </a>
-        </li>
-        <li>
           <a href="/articles/quad9-dns-france-public-dns-speed-korea-2026/">
             <span class="related-cat">트렌드</span>
             <strong>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</strong>
             <span>게시 2026년 11월 18일</span>
+          </a>
+        </li>
+        <li>
+          <a href="/articles/ductus-handwriting-font-maker-2026/">
+            <span class="related-cat">트렌드</span>
+            <strong>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</strong>
+            <span>게시 2026년 11월 16일</span>
           </a>
         </li>
       </ul>

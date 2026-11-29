@@ -42,7 +42,7 @@ test('FAQ answers count toward the explanatory body', () => {
   const article = JSON.parse(fs.readFileSync(path.join(root, 'content/articles/gemini-4-carbon-2026.json'), 'utf8'));
   assert.deepEqual(inspectPublication(article), []);
   const faqSection = article.sections.find(section => Array.isArray(section.faq) && section.faq.length);
-  assert.ok(faqSection, 'gemini article keeps its FAQ section');
+  assert.equal(faqSection, undefined, 'articles no longer carry FAQ blocks');
 });
 
 test('widgets.js loads once only on pages with X embeds; share image tags match the cover', () => {
@@ -53,12 +53,13 @@ test('widgets.js loads once only on pages with X embeds; share image tags match 
     const withEmbed = read('articles/gemini-4-carbon-2026/index.html');
     assert.equal((withEmbed.match(/platform\.twitter\.com\/widgets\.js/g) || []).length, 1);
     assert.match(withEmbed, /<script async src="https:\/\/platform\.twitter\.com\/widgets\.js"/);
-    assert.match(withEmbed, /"@type":"FAQPage"/);
+    assert.doesNotMatch(withEmbed, /"@type":"FAQPage"/);
+    assert.match(withEmbed, /"author":\{"@type":"Person","name":"Blue-B"/);
     const og = withEmbed.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
     const tw = withEmbed.match(/<meta name="twitter:image" content="([^"]+)">/)?.[1];
     assert.ok(og && og.endsWith('.png'), 'cover share image must be a raster PNG');
     assert.equal(tw, og);
-    for (const page of ['index.html', 'articles/index.html', 'articles/git-2-56-2026/index.html']) {
+    for (const page of ['index.html', 'articles/index.html', 'articles/tar-gz-extract-compress-command-linux-windows-2026/index.html']) {
       assert.doesNotMatch(read(page), /platform\.twitter\.com\/widgets\.js/, page);
     }
   } finally { fs.rmSync(out, { recursive: true, force: true }); }

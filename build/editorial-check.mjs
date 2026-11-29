@@ -57,7 +57,8 @@ export function inspectArticle(article, filename = '') {
   const resources = Array.isArray(article.resources) ? article.resources : [];
   if (resources.length < 3) fail('at least three directly useful resources required');
   for (const resource of resources) if (!resource.name || !resource.description || !httpsUrl(resource.url)) fail('incomplete resource');
-  if (!Array.isArray(article.keyPoints) || article.keyPoints.length < 2) fail('key points missing');
+  if (article.keyPoints !== undefined && (!Array.isArray(article.keyPoints) || article.keyPoints.length < 2)) fail('key points need at least two items when present');
+  if (sections.some(section => Array.isArray(section.faq) && section.faq.length)) fail('FAQ blocks are not used on this site');
   if (article.image && (!httpsUrl(article.image) || !article.imageAlt || !article.imageCredit)) fail('cover image needs HTTPS URL, alt and credit');
   const repeated = paragraphs.filter((paragraph, index) => paragraph && paragraphs.indexOf(paragraph) !== index);
   if (repeated.length) fail('duplicated paragraphs cannot be used to fill length');

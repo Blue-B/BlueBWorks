@@ -17,6 +17,7 @@ import {
   renderHome,
   renderPostCompat,
   renderPrivacy,
+  renderRedirect,
   renderSitemap,
   renderTerms,
 } from "./lib/templates.mjs";
@@ -132,6 +133,13 @@ export function build(options = resolveOptions()) {
       `articles/${post.slug}/index.html`,
       renderArticle({ config, base, post, posts, heroImageUrl }),
     );
+  }
+  // Removed articles keep their old address as a redirect to the closest live page.
+  const redirectsFile = path.join(root, "content", "redirects.json");
+  const redirects = fs.existsSync(redirectsFile) ? JSON.parse(fs.readFileSync(redirectsFile, "utf8")) : [];
+  for (const { from, to } of redirects) {
+    if (!from || !to || posts.some((post) => post.slug === from)) continue;
+    emit(`articles/${from}/index.html`, renderRedirect({ config, to }));
   }
   emit("post.html", renderPostCompat({ config, base, posts }));
   emit("about.html", renderAbout({ config, base }));

@@ -8,7 +8,7 @@ import { loadPosts, normalizePost } from '../build/lib/data.mjs';
 import { articleExtras } from '../build/lib/rich.mjs';
 
 const dir = new URL('../content/articles/', import.meta.url);
-const sample = JSON.parse(fs.readFileSync(new URL('cloudflare-protected-quick-tunnels-2026.json', dir), 'utf8'));
+const sample = JSON.parse(fs.readFileSync(new URL('tar-gz-extract-compress-command-linux-windows-2026.json', dir), 'utf8'));
 
 test('authored articles meet structural publication requirements', () => {
   assert.deepEqual(checkAuthoredArticles().errors, []);

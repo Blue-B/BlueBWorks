@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"git 커밋 메시지 수정, 마지막 커밋과 이전 커밋 그리고 push 한 뒤","description":"git 커밋 메시지를 고치는 세 가지 경우를 연습 저장소에서 직접 해 보고 정리했습니다. 마지막 커밋은 commit --amend, 이전 커밋은 rebase -i 의 reword, 이미 push 했다면 --force-with-lease 와 --force-if-includes 를 함께 씁니다.","url":"https://bluebworks.com/articles/git-commit-message-amend-rebase-force-push-2026/","mainEntityOfPage":"https://bluebworks.com/articles/git-commit-message-amend-rebase-force-push-2026/","datePublished":"2026-11-23T05:30:00.000Z","dateModified":"2026-11-23T05:30:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"git 커밋 메시지 수정, git commit amend, git rebase reword, git push 후 커밋 메시지 수정, force-with-lease, git 이전 커밋 메시지 수정","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/git-commit-message-amend-rebase-force-push-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"git 커밋 메시지 수정, 마지막 커밋과 이전 커밋 그리고 push 한 뒤","description":"git 커밋 메시지를 고치는 세 가지 경우를 연습 저장소에서 직접 해 보고 정리했습니다. 마지막 커밋은 commit --amend, 이전 커밋은 rebase -i 의 reword, 이미 push 했다면 --force-with-lease 와 --force-if-includes 를 함께 씁니다.","url":"https://bluebworks.com/articles/git-commit-message-amend-rebase-force-push-2026/","mainEntityOfPage":"https://bluebworks.com/articles/git-commit-message-amend-rebase-force-push-2026/","datePublished":"2026-11-23T05:30:00.000Z","dateModified":"2026-11-23T05:30:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"git 커밋 메시지 수정, git commit amend, git rebase reword, git push 후 커밋 메시지 수정, force-with-lease, git 이전 커밋 메시지 수정","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/git-commit-message-amend-rebase-force-push-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"git 커밋 메시지 수정, 마지막 커밋과 이전 커밋 그리고 push 한 뒤","item":"https://bluebworks.com/articles/git-commit-message-amend-rebase-force-push-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,20 +76,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="git 커밋 메시지 수정, 마지막 커밋과 이전 커밋 그리고 push 한 뒤">
             <meta itemprop="description" content="git 커밋 메시지를 고치는 세 가지 경우를 연습 저장소에서 직접 해 보고 정리했습니다. 마지막 커밋은 commit --amend, 이전 커밋은 rebase -i 의 reword, 이미 push 했다면 --force-with-lease 와 --force-if-includes 를 함께 씁니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/git-commit-message-amend-rebase-force-push-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 커밋 메시지 수정, 마지막 커밋과 이전 커밋, push 한 뒤까지. 오른쪽에 GitHub 문서의 대화형 리베이스로 커밋 메시지를 바꾸는 단계 화면"><img src="https://bluebworks.com/assets/editorial/git-commit-message-amend-rebase-force-push-2026-thumb.png" alt="커밋 메시지 수정, 마지막 커밋과 이전 커밋, push 한 뒤까지. 오른쪽에 GitHub 문서의 대화형 리베이스로 커밋 메시지를 바꾸는 단계 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>이전 커밋 메시지는 rebase -i 목록에서 pick 을 reword 로 바꿔 고친다.</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>요약</summary>
-      <ul>
-        <li>아직 push 하지 않았다면 마지막 커밋은 git commit --amend, 그보다 앞의 커밋은 git rebase -i 에서 pick 을 reword 로 바꾸면 됩니다. 어느 쪽이든 커밋 해시가 새로 만들어집니다.</li>
-        <li>이미 push 한 커밋을 고쳤다면 일반 push 는 거절됩니다. --force 대신 --force-with-lease --force-if-includes 를 함께 써야 그사이 올라온 동료 커밋을 덮어쓰지 않습니다.</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -252,6 +246,10 @@ Everything up-to-date</code></pre></figure>
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

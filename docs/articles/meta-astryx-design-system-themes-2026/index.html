@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리","description":"메타가 사내에서 8년 동안 쓰던 디자인 시스템 Astryx를 MIT 라이선스 오픈소스로 공개했고, 11월 들어 깃허브 트렌딩에 다시 올라왔습니다. 컴포넌트 150개 이상과 테마 7종, AI 코딩 도구가 읽도록 만든 CLI가 한 묶음입니다. 테마를 바꾸면 화면이 어떻게 달라지는지, 설치에 필요한 React와 Node 버전, 아직 베타인 부분을 정리했습니다.","url":"https://bluebworks.com/articles/meta-astryx-design-system-themes-2026/","mainEntityOfPage":"https://bluebworks.com/articles/meta-astryx-design-system-themes-2026/","datePublished":"2026-11-08T06:35:00.000Z","dateModified":"2026-11-08T06:35:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Astryx, 메타 오픈소스, 디자인 시스템, React 컴포넌트, AI 코딩 도구","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리","description":"메타가 사내에서 8년 동안 쓰던 디자인 시스템 Astryx를 MIT 라이선스 오픈소스로 공개했고, 11월 들어 깃허브 트렌딩에 다시 올라왔습니다. 컴포넌트 150개 이상과 테마 7종, AI 코딩 도구가 읽도록 만든 CLI가 한 묶음입니다. 테마를 바꾸면 화면이 어떻게 달라지는지, 설치에 필요한 React와 Node 버전, 아직 베타인 부분을 정리했습니다.","url":"https://bluebworks.com/articles/meta-astryx-design-system-themes-2026/","mainEntityOfPage":"https://bluebworks.com/articles/meta-astryx-design-system-themes-2026/","datePublished":"2026-11-08T06:35:00.000Z","dateModified":"2026-11-08T06:35:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Astryx, 메타 오픈소스, 디자인 시스템, React 컴포넌트, AI 코딩 도구","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리","item":"https://bluebworks.com/articles/meta-astryx-design-system-themes-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -76,7 +76,7 @@
           <header class="article-head">
             <meta itemprop="headline" content="메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리">
             <meta itemprop="description" content="메타가 사내에서 8년 동안 쓰던 디자인 시스템 Astryx를 MIT 라이선스 오픈소스로 공개했고, 11월 들어 깃허브 트렌딩에 다시 올라왔습니다. 컴포넌트 150개 이상과 테마 7종, AI 코딩 도구가 읽도록 만든 CLI가 한 묶음입니다. 테마를 바꾸면 화면이 어떻게 달라지는지, 설치에 필요한 React와 Node 버전, 아직 베타인 부분을 정리했습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
@@ -84,7 +84,7 @@
         <figcaption><span>Astryx 테마 미리보기 화면을 넣은 썸네일</span></figcaption>
       </figure>
           <details class="key-points" open>
-      <summary>3줄 요약</summary>
+      <summary>요약</summary>
       <ul>
         <li>무엇: 메타 사내 앱 1만 3천 개 이상에 쓰였다는 React 디자인 시스템. 컴포넌트 150개 이상, 다크 모드, 템플릿, CLI를 MIT 라이선스로 공개했고 아직 베타</li>
         <li>테마: 같은 쇼핑 화면이 Stone, Gothic, matcha, Y2K 테마에 따라 글꼴과 색, 모서리, 사진 분위기까지 바뀐다. 테마는 CSS 변수 덮어쓰기라 컴포넌트 코드를 고치지 않는다</li>
@@ -229,6 +229,10 @@ npm i -g @astryxdesign/cli</code></pre></figure>
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

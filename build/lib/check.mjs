@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { isIndexable, isSearchIndexed } from "./data.mjs";
+import { isIndexable, isSearchIndexed, showsKeyPoints } from "./data.mjs";
 import { escapeHtml, joinUrl, sectionParagraphs } from "./util.mjs";
 
 const PENDING_ASSETS = new Set(["assets/mascot.webp", "assets/space-hero.webp"]);
@@ -86,6 +86,7 @@ export function runChecks({ outDir, config, base, posts, assetsDir }) {
     const file = path.join(outDir, relative);
     const html = read(file);
     const label = relative.split(path.sep).join("/");
+    if (html.includes('http-equiv="refresh"')) continue;
 
     if (!/^<!doctype html>/i.test(html)) errors.push(`${label}: missing <!doctype html>`);
     if (!/<html lang="ko"/.test(html)) errors.push(`${label}: missing lang="ko"`);
@@ -169,7 +170,7 @@ export function runChecks({ outDir, config, base, posts, assetsDir }) {
       continue;
     }
     const html = read(file);
-    const required = [post.title, post.summary, post.editorNote, ...post.keyPoints];
+    const required = [post.title, post.summary, post.editorNote, ...(showsKeyPoints(post) ? post.keyPoints : [])];
     for (const section of post.sections) {
       const paragraphs = sectionParagraphs(section);
       required.push(section.title, ...paragraphs);

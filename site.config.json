@@ -56,5 +56,13 @@
   ],
   "homeTitle": "AI·개발 도구·오픈소스 기술 해설 | BlueBWorks",
   "adsensePublisherId": "pub-3336895189172465",
-  "indexNowKey": "a7e036995772ae3ba881c9078b1c2a88"
+  "indexNowKey": "a7e036995772ae3ba881c9078b1c2a88",
+  "author": {
+    "name": "Blue-B",
+    "path": "/about.html",
+    "sameAs": [
+      "https://github.com/Blue-B"
+    ],
+    "bio": "BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다."
+  }
 }

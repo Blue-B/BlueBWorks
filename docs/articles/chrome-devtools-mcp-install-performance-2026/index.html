@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"크롬 MCP 설치, Chrome DevTools MCP로 속도 측정","description":"Chrome DevTools MCP 1.13.0을 윈도우에 설치해 사이트 속도와 접근성을 재 봤습니다. 크롬이 없어도 테스트용 크롬으로 됩니다.","url":"https://bluebworks.com/articles/chrome-devtools-mcp-install-performance-2026/","mainEntityOfPage":"https://bluebworks.com/articles/chrome-devtools-mcp-install-performance-2026/","datePublished":"2026-11-15T06:42:23.000Z","dateModified":"2026-11-15T06:42:23.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Chrome DevTools MCP, 크롬 MCP, 크롬 MCP 설치, 클로드 코드 MCP, 코덱스 MCP, 라이트하우스, LCP, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/chrome-devtools-mcp-install-performance-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"크롬 MCP 설치, Chrome DevTools MCP로 속도 측정","description":"Chrome DevTools MCP 1.13.0을 윈도우에 설치해 사이트 속도와 접근성을 재 봤습니다. 크롬이 없어도 테스트용 크롬으로 됩니다.","url":"https://bluebworks.com/articles/chrome-devtools-mcp-install-performance-2026/","mainEntityOfPage":"https://bluebworks.com/articles/chrome-devtools-mcp-install-performance-2026/","datePublished":"2026-11-15T06:42:23.000Z","dateModified":"2026-11-15T06:42:23.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"오픈소스","keywords":"Chrome DevTools MCP, 크롬 MCP, 크롬 MCP 설치, 클로드 코드 MCP, 코덱스 MCP, 라이트하우스, LCP, 오픈소스","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/chrome-devtools-mcp-install-performance-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"크롬 MCP 설치, Chrome DevTools MCP로 속도 측정","item":"https://bluebworks.com/articles/chrome-devtools-mcp-install-performance-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -80,21 +80,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="크롬 MCP 설치, Chrome DevTools MCP로 속도 측정">
             <meta itemprop="description" content="Chrome DevTools MCP 1.13.0을 윈도우에 설치해 사이트 속도와 접근성을 재 봤습니다. 크롬이 없어도 테스트용 크롬으로 됩니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/chrome-devtools-mcp-install-performance-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: Chrome DevTools MCP, 오픈소스. 크롬 MCP 설치. AI 에이전트용 크롬 도구로 사이트 속도와 접근성 재기. LCP 1.4초, 접근성 91점. 오른쪽에 performance_start_trace 실행 결과 LCP 1442 ms, CLS 0.00이 찍힌 터미널 화면"><img src="https://bluebworks.com/assets/editorial/chrome-devtools-mcp-install-performance-2026-thumb.png" alt="Chrome DevTools MCP, 오픈소스. 크롬 MCP 설치. AI 에이전트용 크롬 도구로 사이트 속도와 접근성 재기. LCP 1.4초, 접근성 91점. 오른쪽에 performance_start_trace 실행 결과 LCP 1442 ms, CLS 0.00이 찍힌 터미널 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>성능 기록 결과에 LCP와 그 구성이 한 번에 나온다</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>3줄 요약</summary>
-      <ul>
-        <li>설치: Node.js와 크롬 정식판이 있으면 MCP 설정에 npx chrome-devtools-mcp@latest 한 줄이고, 크롬이 없는 윈도우에서는 Chrome for Testing을 34.6초 만에 받아 --executablePath로 지정해 돌렸다</li>
-        <li>측정: 성능 기록 한 번에 LCP가 1,442ms로 나오고 응답, 로딩, 렌더링 지연으로 나눠 보여 주며, 느린 4G와 CPU 4배 감속을 걸면 2,460ms까지 늘었다</li>
-        <li>주의: 사용 통계 수집이 기본으로 켜져 있고 성능 도구는 주소를 구글 CrUX API로 보낼 수 있어 --no-usage-statistics와 --no-performance-crux로 끌 수 있다</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -319,6 +312,10 @@ chrome-devtools emulate 2</code></pre></figure>
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

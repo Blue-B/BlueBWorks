@@ -25,9 +25,8 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cloudflare Agents SDK 내부 미리보기: 공개 URL 없이 AI가 개발 서버 확인하는 방법","description":"Cloudflare Agents SDK 0.31.0부터 Browser Run에서 preview.internal 같은 내부 주소로 개발 서버를 열 수 있다. 연결 구조와 설정 순서, WebSocket·HTTPS 제한, 보안·요금을 공식 문서로 확인했다.","url":"https://bluebworks.com/articles/cloudflare-agents-browser-internal-hostnames-2026/","mainEntityOfPage":"https://bluebworks.com/articles/cloudflare-agents-browser-internal-hostnames-2026/","datePublished":"2026-10-30T12:01:27.000Z","dateModified":"2026-10-30T12:01:27.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"Cloudflare, Agents SDK, Browser Run, AI 에이전트, 개발 서버, 내부 호스트, 브라우저 자동화","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/cloudflare-agents-browser-internal-hostnames-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cloudflare Agents SDK 내부 미리보기: 공개 URL 없이 AI가 개발 서버 확인하는 방법","description":"Cloudflare Agents SDK 0.31.0부터 Browser Run에서 preview.internal 같은 내부 주소로 개발 서버를 열 수 있다. 연결 구조와 설정 순서, WebSocket·HTTPS 제한, 보안·요금을 공식 문서로 확인했다.","url":"https://bluebworks.com/articles/cloudflare-agents-browser-internal-hostnames-2026/","mainEntityOfPage":"https://bluebworks.com/articles/cloudflare-agents-browser-internal-hostnames-2026/","datePublished":"2026-10-30T12:01:27.000Z","dateModified":"2026-10-30T12:01:27.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"Cloudflare, Agents SDK, Browser Run, AI 에이전트, 개발 서버, 내부 호스트, 브라우저 자동화","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/cloudflare-agents-browser-internal-hostnames-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"Cloudflare Agents SDK 내부 미리보기: 공개 URL 없이 AI가 개발 서버 확인하는 방법","item":"https://bluebworks.com/articles/cloudflare-agents-browser-internal-hostnames-2026/"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 PC의 localhost:5173을 바로 연결할 수 있나?","acceptedAnswer":{"@type":"Answer","text":"아니다. 내부 호스트는 Cloudflare의 Browser Run과 배포된 Worker를 통해 에이전트가 제공하는 응답에 연결한다. 로컬 PC 포트가 자동으로 공개되거나 연결되는 기능은 아니다."}},{"@type":"Question","name":"내부 호스트에 HTTPS나 WebSocket을 사용할 수 있나?","acceptedAnswer":{"@type":"Answer","text":"2026년 10월 29일 기준 공식 문서는 HTTP만 지원하고 HTTPS와 WebSocket은 지원하지 않는다고 안내한다."}},{"@type":"Question","name":"무료 플랜에서 사용할 수 있나?","acceptedAnswer":{"@type":"Answer","text":"Browser Run 공식 요금표에는 Workers Free의 하루 10분과 동시 브라우저 3개가 안내돼 있다. 다른 서비스의 이용 조건과 실제 계정 사용 가능 여부는 별도로 확인해야 한다."}}]}</script>
   </head>
   <body class="page-article">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -78,7 +77,7 @@
           <header class="article-head">
             <meta itemprop="headline" content="Cloudflare Agents SDK 내부 미리보기: 공개 URL 없이 AI가 개발 서버 확인하는 방법">
             <meta itemprop="description" content="Cloudflare Agents SDK 0.31.0부터 Browser Run에서 preview.internal 같은 내부 주소로 개발 서버를 열 수 있다. 연결 구조와 설정 순서, WebSocket·HTTPS 제한, 보안·요금을 공식 문서로 확인했다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
@@ -86,7 +85,7 @@
         <figcaption><span>Cloudflare Agents SDK 0.31.0+: 공개 주소 없이 내부 브라우저에서 개발 서버를 확인하는 경로</span></figcaption>
       </figure>
           <details class="key-points" open>
-      <summary>3줄 요약</summary>
+      <summary>요약</summary>
       <ul>
         <li>출시일: 2026년 10월 28일 발표, Agents SDK 0.31.0 이상에서 내부 호스트 지원.</li>
         <li>설정: preview.internal을 Durable Object의 fetch 함수에 연결해 공개 인터넷 없이 개발 서버 미리보기.</li>
@@ -177,7 +176,7 @@ const browser = new Browser({
         <p>이 기능이 특히 유용한 곳은 에이전트가 코드를 고친 직후 브라우저로 결과를 확인하는 반복 작업이다. 같은 Cloudflare Agents 환경 안에서 개발 서버와 브라우저를 관리한다면 공개 URL을 발급하고 폐기하는 과정을 줄일 수 있다. 여러 프런트엔드 미리보기와 내부 API를 에이전트가 선택적으로 살펴보는 경우에도 내부 호스트가 편리하다.</p>
         <p>반면 사람에게 링크를 공유해 직접 검수받는 상황이라면 내부 호스트가 공개 미리보기 URL을 대신하지 못한다. 이 이름은 해당 Browser Run 브라우저에서만 접근하도록 설계됐기 때문이다. 외부 테스터가 로그인해 동작을 확인하거나, HTTPS·WebSocket이 반드시 필요한 경우에도 기존 프리뷰 배포나 접근 제어된 터널을 계속 사용하는 편이 낫다.</p>
         <p>도입을 판단할 때는 네 가지를 확인하면 된다. 에이전트가 이미 Cloudflare Agents SDK와 Browser Run을 쓰는지, 개발 서버 응답을 Worker의 fetch 함수로 안전하게 연결할 수 있는지, 테스트가 HTTP 화면 확인으로 충분한지, 브라우저와 샌드박스 비용을 감당할 수 있는지다. 해당 조건이 맞으면 0.31.0 이상에서 작은 미리보기 하나부터 검증하고, 그렇지 않다면 기존 도구를 굳이 바꿀 이유는 없다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-4" aria-label="출처 4">4</a></sup></p>
-        <div class="faq-list"><div class="faq-item"><h3>내 PC의 localhost:5173을 바로 연결할 수 있나?</h3><p>아니다. 내부 호스트는 Cloudflare의 Browser Run과 배포된 Worker를 통해 에이전트가 제공하는 응답에 연결한다. 로컬 PC 포트가 자동으로 공개되거나 연결되는 기능은 아니다.</p></div><div class="faq-item"><h3>내부 호스트에 HTTPS나 WebSocket을 사용할 수 있나?</h3><p>2026년 10월 29일 기준 공식 문서는 HTTP만 지원하고 HTTPS와 WebSocket은 지원하지 않는다고 안내한다.</p></div><div class="faq-item"><h3>무료 플랜에서 사용할 수 있나?</h3><p>Browser Run 공식 요금표에는 Workers Free의 하루 10분과 동시 브라우저 3개가 안내돼 있다. 다른 서비스의 이용 조건과 실제 계정 사용 가능 여부는 별도로 확인해야 한다.</p></div></div><div class="section-links"><a href="https://developers.cloudflare.com/changelog/post/2026-10-28-browser-internal-hostnames/" target="_blank" rel="noopener noreferrer">Cloudflare 기능 발표 <span aria-hidden="true">↗</span></a><a href="https://developers.cloudflare.com/agents/tools/browser/" target="_blank" rel="noopener noreferrer">전체 Browser 문서 <span aria-hidden="true">↗</span></a></div>
+        <div class="section-links"><a href="https://developers.cloudflare.com/changelog/post/2026-10-28-browser-internal-hostnames/" target="_blank" rel="noopener noreferrer">Cloudflare 기능 발표 <span aria-hidden="true">↗</span></a><a href="https://developers.cloudflare.com/agents/tools/browser/" target="_blank" rel="noopener noreferrer">전체 Browser 문서 <span aria-hidden="true">↗</span></a></div>
 
       </section>
           </div>
@@ -212,6 +211,10 @@ const browser = new Browser({
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>

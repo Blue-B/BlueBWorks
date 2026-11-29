@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"윈도우 포트 확인과 포트 죽이기, netstat 과 taskkill","description":"윈도우에서 3000번이나 8080번 포트가 이미 사용 중이라고 나올 때 어떤 프로그램이 잡고 있는지 찾아 끄는 방법입니다. cmd 에서는 netstat -ano 와 taskkill, PowerShell 에서는 Get-NetTCPConnection 과 Stop-Process 를 쓰는데, PowerShell 쪽은 PID 를 넘기는 방식을 잘못 쓰면 오류만 나고 포트가 그대로 남습니다.","url":"https://bluebworks.com/articles/windows-port-check-kill-netstat-taskkill-2026/","mainEntityOfPage":"https://bluebworks.com/articles/windows-port-check-kill-netstat-taskkill-2026/","datePublished":"2026-11-24T00:18:00.000Z","dateModified":"2026-11-24T00:18:00.000Z","author":{"@type":"Organization","name":"BlueBWorks"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"윈도우 포트 확인, 포트 죽이기, netstat 포트 확인, 사용중인 포트 죽이기, taskkill, Get-NetTCPConnection, 8080 포트 kill","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/windows-port-check-kill-netstat-taskkill-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"윈도우 포트 확인과 포트 죽이기, netstat 과 taskkill","description":"윈도우에서 3000번이나 8080번 포트가 이미 사용 중이라고 나올 때 어떤 프로그램이 잡고 있는지 찾아 끄는 방법입니다. cmd 에서는 netstat -ano 와 taskkill, PowerShell 에서는 Get-NetTCPConnection 과 Stop-Process 를 쓰는데, PowerShell 쪽은 PID 를 넘기는 방식을 잘못 쓰면 오류만 나고 포트가 그대로 남습니다.","url":"https://bluebworks.com/articles/windows-port-check-kill-netstat-taskkill-2026/","mainEntityOfPage":"https://bluebworks.com/articles/windows-port-check-kill-netstat-taskkill-2026/","datePublished":"2026-11-24T00:18:00.000Z","dateModified":"2026-11-24T00:18:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"윈도우 포트 확인, 포트 죽이기, netstat 포트 확인, 사용중인 포트 죽이기, taskkill, Get-NetTCPConnection, 8080 포트 kill","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/windows-port-check-kill-netstat-taskkill-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"윈도우 포트 확인과 포트 죽이기, netstat 과 taskkill","item":"https://bluebworks.com/articles/windows-port-check-kill-netstat-taskkill-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -78,22 +78,14 @@
           <header class="article-head">
             <meta itemprop="headline" content="윈도우 포트 확인과 포트 죽이기, netstat 과 taskkill">
             <meta itemprop="description" content="윈도우에서 3000번이나 8080번 포트가 이미 사용 중이라고 나올 때 어떤 프로그램이 잡고 있는지 찾아 끄는 방법입니다. cmd 에서는 netstat -ano 와 taskkill, PowerShell 에서는 Get-NetTCPConnection 과 Stop-Process 를 쓰는데, PowerShell 쪽은 PID 를 넘기는 방식을 잘못 쓰면 오류만 나고 포트가 그대로 남습니다.">
-            <p class="article-byline">글 작성: <span>BlueBWorks</span></p>
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
 
           </header>
           <figure class="source-media">
         <a href="https://bluebworks.com/assets/editorial/windows-port-check-kill-netstat-taskkill-2026-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 윈도우 포트 확인과 포트 죽이기. netstat 으로 찾고 taskkill 로 끄기. 오른쪽에 netstat 문서의 -n, -o 옵션 설명 화면"><img src="https://bluebworks.com/assets/editorial/windows-port-check-kill-netstat-taskkill-2026-thumb.png" alt="윈도우 포트 확인과 포트 죽이기. netstat 으로 찾고 taskkill 로 끄기. 오른쪽에 netstat 문서의 -n, -o 옵션 설명 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
         <figcaption><span>netstat 의 -o 옵션이 연결마다 PID 를 붙여 준다.</span></figcaption>
       </figure>
-          <details class="key-points" open>
-      <summary>요약</summary>
-      <ul>
-        <li>netstat -ano | findstr :3000 으로 포트를 잡은 PID 를 찾고, tasklist 로 어떤 프로그램인지 본 다음 taskkill /PID 번호 /F 로 끕니다.</li>
-        <li>findstr :3000 은 30001번 같은 다른 포트도 함께 걸러 냅니다. LISTENING 줄만 남기고 포트 번호 뒤 공백까지 붙여 찾아야 정확합니다.</li>
-        <li>PowerShell 에서 OwningProcess 숫자를 Stop-Process 로 바로 파이프하면 바인딩 오류가 나고 포트는 그대로입니다. Stop-Process -Id 뒤에 괄호로 넘기거나 Get-Process 를 거칩니다.</li>
-        <li>PID 가 4 로 나오면 Windows 의 System 프로세스입니다. 끄는 대상이 아니니 내 서버의 포트 번호를 바꾸는 편이 빠릅니다.</li>
-      </ul>
-    </details>
+
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
@@ -273,6 +265,10 @@ Stop-Process -Id ((Get-NetTCPConnection -LocalPort 3000 -State Listen).OwningPro
           </a>
         </li>
       </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
     </section>
           <section class="related" aria-labelledby="related-title">
       <h2 id="related-title">관련 글</h2>
