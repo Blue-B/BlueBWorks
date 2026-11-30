@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>AI 모델과 개발 도구, 오픈소스 소식을 공식 자료로 확인하고 사용 방법, 비용, 지원 환경과 제한 사항을 한국어로 정리합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:18:00 GMT</lastBuildDate>
+    <item>
+      <title>리눅스 용량 확인 명령어, df -h와 du -sh 차이</title>
+      <link>https://bluebworks.com/articles/linux-disk-usage-df-du-command-2026/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/linux-disk-usage-df-du-command-2026/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:18:00 GMT</pubDate>
+      <category>개발도구</category>
+      <description>디스크가 얼마나 찼는지는 df -h, 어느 폴더가 큰지는 du -sh로 봅니다. 큰 순서 정렬, 한 단계만 보기, 큰 파일 찾기까지 실제 출력으로 정리했습니다.</description>
+    </item>
     <item>
       <title>tar 압축 풀기 명령어, tar.gz 압축과 경로 지정</title>
       <link>https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/</link>
