@@ -110,7 +110,7 @@ $ df -h --output=size,used,avail,pcent /
         <p>Size는 전체 크기, Used는 쓴 양, Avail은 지금 더 쓸 수 있는 양, Use%는 사용률입니다. Mounted on은 그 디스크가 붙어 있는 경로입니다.</p>
         <p>-h를 빼면 숫자가 1024바이트 단위로 길게 나옵니다. -h는 1024 단위로 K, M, G를 붙여 읽기 쉽게 바꿔 주고, 1000 단위가 필요하면 --si를 씁니다.</p>
         <p>인자 없이 df -h만 치면 붙어 있는 파일 시스템이 모두 나옵니다. 이 WSL에서는 10줄이 나왔는데, 줄이 많으면 head로 앞부분만 봐도 되고 경로를 하나 주면 그 경로가 들어 있는 디스크만 나옵니다.</p>
-        <p>-T를 더하면 Type 열에 파일 시스템 종류가 붙습니다. 일반 리눅스 서버라면 ext4나 xfs가 보이는 자리인데, 이 WSL1 환경에서는 wslfs로 나왔습니다.</p>
+        <p>-T를 더하거나 --output에 fstype을 넣으면 Type 열에 파일 시스템 종류가 붙습니다. 일반 리눅스 서버라면 ext4나 xfs가 보이는 자리인데, 이 WSL1 환경에서는 wslfs로 나왔습니다.</p>
         <p>WSL1에서는 /와 윈도우 C 드라이브(/mnt/c)의 Size가 똑같이 110G로 나왔습니다. WSL1의 리눅스 파일이 C 드라이브 위에 있어서 같은 디스크를 보고 있는 셈이라, 리눅스 쪽 공간을 늘리려면 C 드라이브를 비워야 합니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
         <figure class="code-example"><figcaption>text · 목록 앞부분, C 드라이브, 파일 시스템 종류</figcaption><pre tabindex="0"><code>$ df -h --output=source,size,target | head -3
 Filesystem      Size Mounted on
@@ -119,9 +119,9 @@ none            110G /dev
 $ df -h --output=source,size,target /mnt/c
 Filesystem      Size Mounted on
 C:\             110G /mnt/c
-$ df -hT /tmp
-Filesystem     Type   Size  Used Avail Use% Mounted on
-rootfs         wslfs  110G   46G   65G  42% /</code></pre></figure>
+$ df -h --output=source,fstype,target /tmp
+Filesystem     Type  Mounted on
+rootfs         wslfs /</code></pre></figure>
 
       </section>
       <section class="prose-section" id="sec-3">
@@ -143,7 +143,7 @@ $ du -sh myapp/* | sort -h
         <h2>용량 순서로 정렬할 때 sort -n을 쓰면 틀립니다</h2>
         <p>du 결과를 큰 순서로 보려고 sort -n을 붙이면 순서가 어긋납니다. myapp 안에서 du -sh * | sort -n을 돌려 보니 12K인 src가 5.0M인 node_modules보다 뒤에 섰습니다.</p>
         <p>sort -n은 앞의 숫자만 비교해서 12를 5.0보다 큰 수로 봅니다. K와 M 같은 단위는 보지 않습니다.</p>
-        <p>단위까지 읽으려면 sort -h를 씁니다. sort --help에도 2K, 1G 같은 사람이 읽는 숫자를 비교한다고 적혀 있습니다. 큰 것부터 보려면 r을 더해 sort -rh로 씁니다.</p>
+        <p>단위까지 읽으려면 sort -h를 씁니다. sort --help를 쳐 보면 -h 줄에 compare human readable numbers (e.g., 2K 1G)라고 적혀 있습니다. 큰 것부터 보려면 r을 더해 sort -rh로 씁니다.</p>
         <p>거꾸로 du -sh에서 h를 빼고 sort -n을 쓰는 방법도 있습니다. 숫자가 모두 같은 단위(1024바이트)로 나오니 순서는 맞지만, 5080 같은 숫자를 다시 메가바이트로 셈해야 해서 눈으로 보기엔 sort -h 쪽이 편했습니다.<sup class="fn-refs"><a href="#source-3" aria-label="출처 3">3</a></sup></p>
         <figure class="code-example"><figcaption>text · sort -n과 sort -h 결과 비교</figcaption><pre tabindex="0"><code>$ du -sh * | sort -n
 0	package.json
@@ -156,9 +156,7 @@ $ du -sh * | sort -h
 12K	src
 1.5M	cache
 3.7M	logs
-5.0M	node_modules
-$ sort --help | grep human-numeric-sort
-  -h, --human-numeric-sort    compare human readable numbers (e.g., 2K 1G)</code></pre></figure>
+5.0M	node_modules</code></pre></figure>
 
       </section>
       <section class="prose-section" id="sec-5">
@@ -188,7 +186,8 @@ $ du -h --max-depth=0 myapp
         <p>지우기 전에는 그 폴더를 어떤 프로그램이 쓰는지 먼저 확인합니다. 크다고 바로 지우면 설치한 도구가 깨질 수 있습니다.<sup class="fn-refs"><a href="#source-2" aria-label="출처 2">2</a></sup></p>
         <figure class="code-example"><figcaption>text · 홈 폴더 한 단계, 그다음 한 단계</figcaption><pre tabindex="0"><code>$ du -sh ~
 450M	/home/me
-$ du -h -d 1 ~ 2&gt;/dev/null | sort -rh | head -4
+$ du -h -d 1 ~ 2&gt;/dev/null \
+    | sort -rh | head -4
 450M	/home/me
 325M	/home/me/.local
 59M	/home/me/.fonts

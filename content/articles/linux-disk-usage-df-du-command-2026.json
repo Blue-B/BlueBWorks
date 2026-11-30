@@ -53,13 +53,13 @@
     "Size는 전체 크기, Used는 쓴 양, Avail은 지금 더 쓸 수 있는 양, Use%는 사용률입니다. Mounted on은 그 디스크가 붙어 있는 경로입니다.",
     "-h를 빼면 숫자가 1024바이트 단위로 길게 나옵니다. -h는 1024 단위로 K, M, G를 붙여 읽기 쉽게 바꿔 주고, 1000 단위가 필요하면 --si를 씁니다.",
     "인자 없이 df -h만 치면 붙어 있는 파일 시스템이 모두 나옵니다. 이 WSL에서는 10줄이 나왔는데, 줄이 많으면 head로 앞부분만 봐도 되고 경로를 하나 주면 그 경로가 들어 있는 디스크만 나옵니다.",
-    "-T를 더하면 Type 열에 파일 시스템 종류가 붙습니다. 일반 리눅스 서버라면 ext4나 xfs가 보이는 자리인데, 이 WSL1 환경에서는 wslfs로 나왔습니다.",
+    "-T를 더하거나 --output에 fstype을 넣으면 Type 열에 파일 시스템 종류가 붙습니다. 일반 리눅스 서버라면 ext4나 xfs가 보이는 자리인데, 이 WSL1 환경에서는 wslfs로 나왔습니다.",
     "WSL1에서는 /와 윈도우 C 드라이브(/mnt/c)의 Size가 똑같이 110G로 나왔습니다. WSL1의 리눅스 파일이 C 드라이브 위에 있어서 같은 디스크를 보고 있는 셈이라, 리눅스 쪽 공간을 늘리려면 C 드라이브를 비워야 합니다."
    ],
    "code": {
     "language": "text",
     "caption": "목록 앞부분, C 드라이브, 파일 시스템 종류",
-    "text": "$ df -h --output=source,size,target | head -3\nFilesystem      Size Mounted on\nrootfs          110G /\nnone            110G /dev\n$ df -h --output=source,size,target /mnt/c\nFilesystem      Size Mounted on\nC:\\             110G /mnt/c\n$ df -hT /tmp\nFilesystem     Type   Size  Used Avail Use% Mounted on\nrootfs         wslfs  110G   46G   65G  42% /"
+    "text": "$ df -h --output=source,size,target | head -3\nFilesystem      Size Mounted on\nrootfs          110G /\nnone            110G /dev\n$ df -h --output=source,size,target /mnt/c\nFilesystem      Size Mounted on\nC:\\             110G /mnt/c\n$ df -h --output=source,fstype,target /tmp\nFilesystem     Type  Mounted on\nrootfs         wslfs /"
    },
    "sourceRefs": [
     1
@@ -86,13 +86,13 @@
    "paragraphs": [
     "du 결과를 큰 순서로 보려고 sort -n을 붙이면 순서가 어긋납니다. myapp 안에서 du -sh * | sort -n을 돌려 보니 12K인 src가 5.0M인 node_modules보다 뒤에 섰습니다.",
     "sort -n은 앞의 숫자만 비교해서 12를 5.0보다 큰 수로 봅니다. K와 M 같은 단위는 보지 않습니다.",
-    "단위까지 읽으려면 sort -h를 씁니다. sort --help에도 2K, 1G 같은 사람이 읽는 숫자를 비교한다고 적혀 있습니다. 큰 것부터 보려면 r을 더해 sort -rh로 씁니다.",
+    "단위까지 읽으려면 sort -h를 씁니다. sort --help를 쳐 보면 -h 줄에 compare human readable numbers (e.g., 2K 1G)라고 적혀 있습니다. 큰 것부터 보려면 r을 더해 sort -rh로 씁니다.",
     "거꾸로 du -sh에서 h를 빼고 sort -n을 쓰는 방법도 있습니다. 숫자가 모두 같은 단위(1024바이트)로 나오니 순서는 맞지만, 5080 같은 숫자를 다시 메가바이트로 셈해야 해서 눈으로 보기엔 sort -h 쪽이 편했습니다."
    ],
    "code": {
     "language": "text",
     "caption": "sort -n과 sort -h 결과 비교",
-    "text": "$ du -sh * | sort -n\n0\tpackage.json\n1.5M\tcache\n3.7M\tlogs\n5.0M\tnode_modules\n12K\tsrc\n$ du -sh * | sort -h\n0\tpackage.json\n12K\tsrc\n1.5M\tcache\n3.7M\tlogs\n5.0M\tnode_modules\n$ sort --help | grep human-numeric-sort\n  -h, --human-numeric-sort    compare human readable numbers (e.g., 2K 1G)"
+    "text": "$ du -sh * | sort -n\n0\tpackage.json\n1.5M\tcache\n3.7M\tlogs\n5.0M\tnode_modules\n12K\tsrc\n$ du -sh * | sort -h\n0\tpackage.json\n12K\tsrc\n1.5M\tcache\n3.7M\tlogs\n5.0M\tnode_modules"
    },
    "sourceRefs": [
     3
@@ -136,7 +136,7 @@
    "code": {
     "language": "text",
     "caption": "홈 폴더 한 단계, 그다음 한 단계",
-    "text": "$ du -sh ~\n450M\t/home/me\n$ du -h -d 1 ~ 2>/dev/null | sort -rh | head -4\n450M\t/home/me\n325M\t/home/me/.local\n59M\t/home/me/.fonts\n57M\t/home/me/projects\n$ du -sh ~/.local/* 2>/dev/null \\\n    | sort -rh | head -3\n187M\t/home/me/.local/lib\n102M\t/home/me/.local/share\n37M\t/home/me/.local/bin"
+    "text": "$ du -sh ~\n450M\t/home/me\n$ du -h -d 1 ~ 2>/dev/null \\\n    | sort -rh | head -4\n450M\t/home/me\n325M\t/home/me/.local\n59M\t/home/me/.fonts\n57M\t/home/me/projects\n$ du -sh ~/.local/* 2>/dev/null \\\n    | sort -rh | head -3\n187M\t/home/me/.local/lib\n102M\t/home/me/.local/share\n37M\t/home/me/.local/bin"
    },
    "sourceRefs": [
     2
