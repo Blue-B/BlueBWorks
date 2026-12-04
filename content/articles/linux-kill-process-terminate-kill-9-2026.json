@@ -161,13 +161,13 @@
       "title": "끄지 않고 살아 있는지만 보기, kill -0",
       "paragraphs": [
         "kill -0은 신호를 보내지 않고 그 PID에 신호를 보낼 수 있는지만 확인합니다. 살아 있으면 종료 코드 0, 없으면 'No such process'와 함께 1이 나옵니다. 끈 뒤에 정말 끝났는지 기다리는 스크립트에서 자주 씁니다.",
-        "68번 sleep을 띄우고 kill -0을 보내니 0이 나왔습니다. 그 프로세스를 끈 다음 같은 명령을 보내자 'No such process'가 찍히고 1로 바뀌었습니다.",
+        "10번 sleep을 띄우고 kill -0을 보내니 0이 나왔습니다. 그 프로세스를 끈 다음 같은 명령을 보내자 1로 바뀌었습니다. 이때 'No such process' 에러 줄이 같이 찍히는데, 스크립트에서는 2>/dev/null로 그 줄을 숨기고 종료 코드만 봅니다.",
         "스크립트에서는 kill로 TERM을 보낸 뒤 1초 간격으로 kill -0을 몇 번 돌려 보고, 그때까지 0이 나오면 kill -9로 넘어가는 식으로 씁니다. 신호 0은 실제로 아무것도 보내지 않으니 확인용으로 여러 번 써도 프로세스에 영향이 없습니다."
       ],
       "code": {
         "language": "text",
         "caption": "kill -0으로 생존 확인",
-        "text": "$ kill -0 68\n$ echo $?\n0\n$ kill 68\n$ kill -0 68\nklab3.sh: line 59: kill: (68) - No such process\n$ echo $?\n1"
+        "text": "$ kill -0 10\n$ echo $?\n0\n$ kill 10\n$ kill -0 10 2>/dev/null\n$ echo $?\n1"
       },
       "sourceRefs": [
         1
