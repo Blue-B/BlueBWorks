@@ -1,0 +1,290 @@
+{
+  "slug": "linux-kill-process-terminate-kill-9-2026",
+  "title": "리눅스 프로세스 종료, kill과 kill -9 차이",
+  "seoTitle": "리눅스 프로세스 종료 명령어, kill -9와 pkill, 안 될 때",
+  "summary": "실행 중인 프로세스를 찾아 끄는 법을 실제 출력으로 정리했습니다. kill이 안 먹힐 때와 -9를 아껴야 하는 이유도 다룹니다.",
+  "category": "개발도구",
+  "announcedAt": "2026-12-04",
+  "publishedAt": "2026-12-04T09:23:31+09:00",
+  "verifiedAt": "2026-12-04T09:23:31+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "리눅스 프로세스 종료",
+    "kill 명령어",
+    "kill -9",
+    "리눅스 kill",
+    "pkill",
+    "pgrep",
+    "프로세스 강제 종료",
+    "백그라운드 프로세스 종료",
+    "timeout 명령어"
+  ],
+  "image": "https://bluebworks.com/assets/editorial/linux-kill-process-terminate-kill-9-2026-thumb.png",
+  "imageSourceUrl": "https://man7.org/linux/man-pages/man1/kill.1.html",
+  "imageAlt": "리눅스 kill 명령어 표지. 프로세스 종료와 kill -9, 오른쪽에 실제로 돌린 명령 세 줄",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "번호를 찾고, kill을 보내고, 남았을 때만 -9를 쓴다.",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "sections": [
+    {
+      "title": "끄는 순서는 찾기, kill, 확인, 그다음 -9",
+      "paragraphs": [
+        "리눅스에서 멈춘 프로그램을 끌 때는 순서가 있습니다. 먼저 프로세스 번호(PID)를 찾고, kill로 끝내 달라고 보내고, 정말 사라졌는지 확인한 다음, 그래도 남아 있을 때만 kill -9로 강제로 끝냅니다.",
+        "Ubuntu 24.04(WSL)에 들어 있는 procps-ng 4.0.4와 bash 5.2로 일부러 말을 안 듣는 스크립트를 만들어 돌려 봤습니다. 그냥 kill을 보내니 'TERM 무시함'만 찍고 계속 살아 있었고, kill -9를 보내자 그제야 사라졌습니다.",
+        "반대로 처음부터 -9를 쓰면 프로그램이 뒷정리를 못 합니다. 끝날 때 잠금 파일을 지우도록 만든 스크립트는 kill에서는 파일을 지우고 끝났지만, kill -9에서는 j.lock 파일이 그대로 남았습니다.",
+        "아래 예시는 모두 /tmp/klab 폴더에서 실제로 돌린 명령과 출력입니다. PID 숫자는 돌릴 때마다 달라지니 자기 화면에 나온 번호로 바꿔 넣으면 됩니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "끌 프로세스 번호 찾기, ps와 pgrep",
+      "paragraphs": [
+        "가장 많이 쓰는 방법은 ps 목록을 grep으로 거르는 것입니다. 다만 이렇게 하면 방금 친 grep sleep 자신도 목록에 같이 나옵니다. 19번 줄이 그 grep이고, 이 번호에 kill을 보내 봐야 의미가 없습니다.",
+        "pgrep -a는 그 줄 없이 번호와 명령을 바로 보여 줍니다. sleep 1이 같이 나온 건 테스트 스크립트 안에서 1초마다 도는 sleep이라서입니다. 이름이 겹치는 프로세스가 생각보다 많다는 점을 여기서 알 수 있습니다.",
+        "pgrep은 기본으로 프로세스 이름만 보고 찾습니다. -f를 붙이면 명령줄 전체에서 찾기 때문에 bash로 실행된 스크립트 파일 이름이나 python3 뒤에 붙은 인자로도 찾을 수 있습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "ps와 pgrep으로 번호 찾기",
+        "text": "$ ps -eo pid,cmd | grep sleep\n   13 sleep 600\n   17 sleep 1\n   19 grep sleep\n$ pgrep -a sleep\n13 sleep 600\n17 sleep 1\n$ pgrep -af w.sh\n14 /bin/bash ./w.sh"
+      },
+      "sourceRefs": [
+        3
+      ]
+    },
+    {
+      "title": "kill PID는 TERM을 보냅니다",
+      "paragraphs": [
+        "kill 뒤에 신호를 적지 않으면 TERM이 갑니다. 번호로는 15번이고, kill -9의 9번은 KILL입니다. kill -l 뒤에 숫자를 넣으면 그 번호의 신호 이름을 알려 줘서 헷갈릴 때 바로 확인할 수 있습니다.",
+        "TERM은 끝내 달라는 요청에 가깝습니다. 받은 프로그램이 하던 일을 저장하거나 임시 파일을 지우고 끝낼 수 있습니다. kill 설명서도 프로세스가 TERM을 받아 정리할 수 있으니 KILL보다 TERM을 먼저 쓰라고 적어 두었습니다.",
+        "kill -15, kill -TERM, kill -SIGTERM은 모두 같은 뜻입니다. 스크립트에 쓸 때는 숫자보다 이름이 읽기 쉽습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "신호 번호와 이름",
+        "text": "$ kill -l 9\nKILL\n$ kill -l 15\nTERM"
+      },
+      "sourceRefs": [
+        1,
+        4
+      ]
+    },
+    {
+      "title": "kill이 안 먹힐 때 kill -9",
+      "paragraphs": [
+        "테스트용 w.sh는 세 줄짜리입니다. trap으로 TERM을 받으면 'TERM 무시함'만 찍고 계속 돌도록 했습니다. 실제 서비스에서도 정리 작업이 길거나 멈춰 버린 프로그램은 TERM에 반응하지 않을 때가 있습니다.",
+        "kill 14를 보내도 화면에는 아무것도 안 나옵니다. 에러가 없다고 끝난 게 아니라는 점이 중요합니다. 로그에는 'TERM 무시함'이 남았고, ps로 보니 14번은 STAT S 상태로 그대로 살아 있었습니다.",
+        "여기서 kill -9를 보내자 ps에는 머리줄만 남고 14번이 사라졌습니다. 셸은 '14 Killed ./w.sh' 한 줄을 남겼습니다. signal 설명서에 적힌 대로 KILL과 STOP은 프로그램이 잡거나 막거나 무시할 수 없는 신호입니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "TERM을 무시하는 프로세스와 kill -9",
+        "text": "$ kill 14\n$ cat w.log\nTERM 무시함\n$ ps -o pid,stat,cmd -p 14\n  PID STAT CMD\n   14 S    /bin/bash ./w.sh\n$ kill -9 14\n$ ps -o pid,stat,cmd -p 14\n  PID STAT CMD"
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "-9를 먼저 쓰면 뒷정리가 빠집니다",
+      "paragraphs": [
+        "j.sh는 시작할 때 자기 PID를 j.lock 파일에 적고, TERM을 받으면 그 파일을 지운 뒤 '정리 후 종료'를 찍고 끝나도록 만들었습니다. 실제 프로그램이 잠금 파일이나 임시 파일을 다루는 방식을 줄인 것입니다.",
+        "그냥 kill 31을 보내니 로그에 '정리 후 종료'가 남았고 ls로 찾은 j.lock은 없었습니다. 같은 스크립트를 다시 띄워 kill -9 39를 보내니 로그는 비어 있었고 j.lock이 39라는 번호를 담은 채 남았습니다.",
+        "이렇게 남은 잠금 파일 때문에 다음 실행이 '이미 실행 중'이라며 거부하는 일이 생깁니다. 그래서 kill -9는 TERM을 보내고 몇 초 기다려도 남아 있을 때 쓰는 마지막 수단으로 두는 편이 안전합니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "TERM과 KILL의 차이",
+        "text": "$ cat j.lock\n31\n$ kill 31\n$ cat j1.log\n정리 후 종료\n$ ls j.lock\nls: cannot access 'j.lock': No such file or directory\n$ kill -9 39\n$ cat j2.log\n$ cat j.lock\n39"
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "이름으로 한꺼번에 끄기, pkill",
+      "paragraphs": [
+        "번호를 하나씩 찾기 귀찮으면 pkill에 이름을 줍니다. sleep 세 개를 띄워 두고 pkill sleep을 보내니 한 번에 모두 사라졌고 pgrep -c sleep이 0을 돌려줬습니다.",
+        "종료 코드도 쓸모가 있습니다. 끈 프로세스가 있으면 0, 맞는 프로세스가 없으면 1입니다. 같은 pkill sleep을 한 번 더 보내니 1이 나왔습니다. 스크립트에서 끌 게 있었는지 판단할 때 이 값을 봅니다.",
+        "주의할 점은 이름이 넓다는 것입니다. pkill python3은 지금 도는 파이썬 프로그램을 모두 끕니다. 하나만 끄고 싶으면 -f로 명령줄 전체에서 찾게 하고, 먼저 같은 패턴으로 pgrep -af를 돌려 어떤 게 걸리는지 보고 나서 pkill을 보냅니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "pkill과 종료 코드",
+        "text": "$ pgrep -c sleep\n3\n$ pkill sleep\n$ echo $?\n0\n$ pgrep -c sleep\n0\n$ pkill sleep\n$ echo $?\n1"
+      },
+      "sourceRefs": [
+        3
+      ]
+    },
+    {
+      "title": "명령줄로 하나만 골라 끄기, pkill -f",
+      "paragraphs": [
+        "python3 -m http.server 8765로 띄운 웹 서버 하나만 끄는 예입니다. pgrep -af로 먼저 확인하니 28번 한 줄만 걸렸습니다. 같은 패턴을 pkill -f에 넘기자 서버가 꺼졌고, 다시 찾으니 아무것도 안 나오고 종료 코드 1이 돌아왔습니다.",
+        "패턴에 포트 번호처럼 그 프로세스에만 있는 글자를 넣으면 엉뚱한 프로세스를 끌 일이 줄어듭니다. 따옴표로 감싸야 공백이 든 패턴이 한 덩어리로 넘어갑니다.",
+        "pgrep과 pkill은 같은 규칙으로 고르기 때문에, pgrep에서 원하는 줄만 나왔다면 같은 패턴의 pkill도 그 프로세스만 끕니다. 확인 없이 pkill부터 치는 것보다 한 단계가 늘지만 실수를 막는 데는 이게 가장 쉽습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "pkill -f로 웹 서버 하나만 끄기",
+        "text": "$ pgrep -af http.server\n28 python3 -m http.server 8765\n$ pkill -f \"http.server 8765\"\n$ pgrep -af http.server\n$ echo $?\n1"
+      },
+      "sourceRefs": [
+        3
+      ]
+    },
+    {
+      "title": "백그라운드로 띄운 작업은 %번호로",
+      "paragraphs": [
+        "명령 뒤에 &를 붙여 백그라운드로 띄운 작업은 jobs -l로 볼 수 있습니다. 대괄호 안이 작업 번호이고 그 뒤 숫자가 PID입니다. kill %1처럼 퍼센트 기호와 작업 번호를 쓰면 PID를 몰라도 끌 수 있습니다.",
+        "kill %1 뒤에 다시 jobs -l을 보니 1번 sleep 600은 빠지고 2번만 남았습니다. jobs에는 지금 이 셸에서 띄운 작업만 나오기 때문에, 다른 터미널이나 nohup으로 띄워 둔 프로그램은 pgrep으로 찾아야 합니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "작업 번호로 끄기",
+        "text": "$ jobs -l\n[1]-    13 Running                 sleep 600 &\n[2]+    14 Running                 ./w.sh > w.log &\n$ kill %1\n$ jobs -l\n[2]+    14 Running                 ./w.sh > w.log &"
+      },
+      "sourceRefs": [
+        4
+      ]
+    },
+    {
+      "title": "끄지 않고 살아 있는지만 보기, kill -0",
+      "paragraphs": [
+        "kill -0은 신호를 보내지 않고 그 PID에 신호를 보낼 수 있는지만 확인합니다. 살아 있으면 종료 코드 0, 없으면 'No such process'와 함께 1이 나옵니다. 끈 뒤에 정말 끝났는지 기다리는 스크립트에서 자주 씁니다.",
+        "68번 sleep을 띄우고 kill -0을 보내니 0이 나왔습니다. 그 프로세스를 끈 다음 같은 명령을 보내자 'No such process'가 찍히고 1로 바뀌었습니다.",
+        "스크립트에서는 kill로 TERM을 보낸 뒤 1초 간격으로 kill -0을 몇 번 돌려 보고, 그때까지 0이 나오면 kill -9로 넘어가는 식으로 씁니다. 신호 0은 실제로 아무것도 보내지 않으니 확인용으로 여러 번 써도 프로세스에 영향이 없습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "kill -0으로 생존 확인",
+        "text": "$ kill -0 68\n$ echo $?\n0\n$ kill 68\n$ kill -0 68\nklab3.sh: line 59: kill: (68) - No such process\n$ echo $?\n1"
+      },
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "Operation not permitted와 No such process",
+      "paragraphs": [
+        "kill이 실패할 때 가장 흔한 메시지 두 가지입니다. 'Operation not permitted'는 내 권한으로 그 프로세스에 신호를 보낼 수 없다는 뜻입니다. 다른 사용자나 root가 띄운 프로세스가 그렇습니다. 예시의 1번은 시스템이 처음 띄운 프로세스라 일부러 골랐고, 실제로 끄면 안 됩니다.",
+        "정말 꺼야 하는 다른 사용자 프로세스라면 sudo kill PID로 보냅니다. 'No such process'는 이미 끝났거나 번호를 잘못 넣은 경우입니다. 두 경우 모두 종료 코드는 1이었습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "kill이 실패할 때 나오는 메시지",
+        "text": "$ kill 1\nbash: line 1: kill: (1) - Operation not permitted\n$ kill 99999\nbash: line 1: kill: (99999) - No such process"
+      },
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "끈 다음에는 꼭 다시 찾아봅니다",
+      "paragraphs": [
+        "kill은 신호를 보냈다는 것만 알려 주고, 프로세스가 끝났는지는 알려 주지 않습니다. 위 w.sh처럼 kill 뒤에 아무 메시지가 없어도 살아 있는 경우가 있으니 끈 다음에는 한 번 더 찾아봐야 합니다.",
+        "확인 방법은 세 가지 중 편한 것을 쓰면 됩니다. ps -o pid,stat,cmd -p 번호를 쳤을 때 머리줄만 나오면 없는 것입니다. pgrep -af 패턴이 아무것도 안 찍고 1을 돌려주거나, kill -0 번호가 No such process를 내도 같은 뜻입니다.",
+        "ps 결과의 STAT 칸에서 S는 잠깐 쉬며 기다리는 상태, R은 실행 중인 상태입니다. 이 글의 테스트 스크립트는 1초씩 sleep하며 돌기 때문에 대부분 S로 보였습니다.",
+        "정리하면 평소에는 pgrep -af로 대상을 확인하고, kill로 TERM을 보낸 뒤 몇 초 기다렸다가 다시 찾아봅니다. 그래도 남아 있을 때만 kill -9를 보내면 뒷정리 문제와 엉뚱한 프로세스를 끄는 실수를 둘 다 줄일 수 있습니다."
+      ],
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "title": "정해진 시간이 지나면 자동으로 끄기, timeout",
+      "paragraphs": [
+        "오래 걸릴 수 있는 명령은 처음부터 timeout으로 감싸면 따로 kill할 일이 줄어듭니다. timeout 3 sleep 10은 3초 뒤에 TERM을 보내 sleep을 끝냈고 종료 코드 124를 돌려줬습니다. 124는 시간이 다 돼서 끊겼다는 뜻입니다.",
+        "TERM을 무시하는 w.sh를 timeout 2로만 감싸 보니 2초가 지나도 끝나지 않고 계속 돌았습니다. timeout도 기본으로는 TERM을 보내기 때문입니다. 이럴 때는 -k 3을 붙여 TERM 뒤 3초가 지나도 남아 있으면 KILL까지 보내게 합니다.",
+        "-k를 붙인 쪽은 'TERM 무시함'을 찍은 뒤 KILL로 끝났고 종료 코드는 137이었습니다. 128에 KILL 번호 9를 더한 값입니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "timeout과 -k",
+        "text": "$ timeout 3 sleep 10\n$ echo $?\n124\n$ timeout -k 3 2 ./w.sh\nTERM 무시함\nTerminated\n$ echo $?\n137"
+      },
+      "sourceRefs": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "kill(1) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/kill.1.html",
+      "description": "기본 신호 TERM, KILL보다 TERM을 먼저 쓰는 이유, 신호 0"
+    },
+    {
+      "name": "signal(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+      "description": "SIGKILL과 SIGSTOP은 잡거나 막거나 무시할 수 없음"
+    },
+    {
+      "name": "pgrep(1) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/pgrep.1.html",
+      "description": "pgrep, pkill의 -a, -f, -c 옵션과 종료 상태"
+    },
+    {
+      "name": "GNU Bash manual: Job Control Builtins",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Job-Control-Builtins.html",
+      "description": "bash 내장 kill, 신호를 안 적으면 SIGTERM, -l 옵션, jobs"
+    },
+    {
+      "name": "GNU Coreutils manual: timeout invocation",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/timeout-invocation.html",
+      "description": "-k(--kill-after), 종료 상태 124와 137"
+    }
+  ],
+  "resources": [
+    {
+      "name": "GNU Bash manual: Job Control Basics",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Job-Control-Basics.html",
+      "type": "공식 문서",
+      "description": "%1 같은 작업 번호 쓰는 법"
+    },
+    {
+      "name": "ps(1) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/ps.1.html",
+      "type": "공식 문서",
+      "description": "-o로 보고 싶은 칸만 고르기, STAT 글자 뜻"
+    },
+    {
+      "name": "GNU Bash manual: Signals",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Signals.html",
+      "type": "공식 문서",
+      "description": "셸이 받는 신호와 trap으로 신호를 잡아 정리 작업을 하는 방식"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "mediaReview": {
+    "checkedAt": "2026-12-04T09:23:31+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://man7.org/linux/man-pages/man1/kill.1.html",
+        "assetUrl": "https://bluebworks.com/assets/editorial/linux-kill-process-terminate-kill-9-2026-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with commands run by BlueBWorks",
+        "reason": "글에서 다루는 kill 명령이 보이는 표지라 포함."
+      },
+      {
+        "sourceUrl": "https://man7.org/linux/man-pages/man7/signal.7.html",
+        "decision": "excluded",
+        "reason": "영어 설명서 표가 길게 이어지는 화면이라 넣지 않고, 필요한 한 문장은 본문에 풀어 씀."
+      }
+    ]
+  }
+}
