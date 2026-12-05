@@ -1,12 +1,12 @@
 {
   "slug": "linux-symbolic-link-ln-s-create-check-2026",
-  "title": "리눅스 심볼릭 링크 만들기, ln -s 확인과 수정",
+  "title": "리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지",
   "seoTitle": "리눅스 심볼릭 링크 생성과 확인, ln -s 수정과 폴더 연결",
   "summary": "파일과 폴더에 심볼릭 링크를 걸고 확인하고 바꾸고 지우는 과정을 실제 출력으로 정리했습니다. 상대 경로와 -n 함정도 다룹니다.",
   "category": "개발도구",
   "announcedAt": "2026-12-05",
   "publishedAt": "2026-12-05T15:30:26+09:00",
-  "verifiedAt": "2026-12-05T15:30:26+09:00",
+  "verifiedAt": "2026-12-05T15:35:43+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -297,7 +297,7 @@
     "notes": "공식 출처와 원문을 확인함."
   },
   "mediaReview": {
-    "checkedAt": "2026-12-05T15:30:26+09:00",
+    "checkedAt": "2026-12-05T15:35:43+09:00",
     "status": "included",
     "candidates": [
       {
