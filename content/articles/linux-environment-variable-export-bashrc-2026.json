@@ -1,0 +1,329 @@
+{
+  "slug": "linux-environment-variable-export-bashrc-2026",
+  "title": "리눅스 환경변수 설정, export부터 영구 적용까지",
+  "seoTitle": "리눅스 환경변수 확인과 설정, export 영구 적용과 삭제",
+  "summary": "echo와 printenv로 값을 보고, export로 넘기고, ~/.bashrc와 ~/.profile에 남기고, PATH를 늘리고 지우는 과정을 bash 실제 출력으로 정리했습니다.",
+  "category": "개발도구",
+  "announcedAt": "2026-12-07",
+  "publishedAt": "2026-12-07T09:22:50+09:00",
+  "verifiedAt": "2026-12-07T09:22:50+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "리눅스 환경변수",
+    "리눅스 환경변수 설정",
+    "리눅스 환경변수 확인",
+    "export 명령어",
+    "export 영구 적용",
+    "bashrc",
+    "profile",
+    "PATH 추가",
+    "unset"
+  ],
+  "image": "https://bluebworks.com/assets/editorial/linux-environment-variable-export-bashrc-2026-thumb.png",
+  "imageSourceUrl": "https://www.gnu.org/software/bash/manual/html_node/Environment.html",
+  "imageAlt": "리눅스 환경변수 표지. export 설정과 영구 적용, 오른쪽에 실제로 친 명령 세 줄",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "넘길 때는 export, 남길 때는 ~/.bashrc, 지울 때는 unset.",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "sections": [
+    {
+      "title": "환경변수는 프로그램에 같이 넘어가는 설정값입니다",
+      "paragraphs": [
+        "환경변수는 이름=값 꼴로 프로그램에 함께 넘어가는 설정입니다. 홈 폴더 위치를 담은 HOME, 명령을 찾을 폴더 목록인 PATH처럼 셸이 처음부터 들고 있는 값도 있고, 필요하면 직접 만들어 넣을 수도 있습니다.",
+        "Ubuntu 24.04(WSL)의 bash 5.2.21에서 처음부터 끝까지 직접 쳐 본 순서대로 적었습니다. 개인 설정이 섞이지 않게 /tmp/e/h를 홈 폴더로 잡은 빈 셸에서 돌려서, 출력에 나오는 홈 경로가 모두 /tmp/e/h입니다.",
+        "해 보니 막히는 곳은 세 군데였습니다. export를 빼먹어 다른 프로그램에 값이 안 넘어가는 경우, ~/.bashrc에 적었는데 어떤 셸에서는 안 읽히는 경우, PATH를 덮어써서 ls까지 안 되는 경우입니다. 아래에서 차례로 봅니다."
+      ],
+      "sourceRefs": [
+        1,
+        5
+      ]
+    },
+    {
+      "title": "값 보기, echo와 printenv",
+      "paragraphs": [
+        "변수 하나를 볼 때는 echo $HOME처럼 이름 앞에 $를 붙여 찍거나, printenv HOME처럼 이름만 넘깁니다. 둘 다 같은 경로를 보여 줬습니다.",
+        "차이는 범위입니다. echo는 지금 셸 안에만 있는 변수도 찍어 주지만, printenv는 환경으로 넘어간 값만 보여 줍니다. 다른 프로그램이 정말 그 값을 받는지 볼 때는 printenv 쪽이 정확합니다.",
+        "전체 목록은 printenv나 env를 아무 인자 없이 치면 나옵니다. 보통 줄이 수십 개라서 printenv | grep PATH처럼 걸러 보는 편이 편합니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "값 하나 보기",
+        "text": "$ echo $HOME\n/tmp/e/h\n$ printenv HOME\n/tmp/e/h"
+      },
+      "sourceRefs": [
+        7
+      ]
+    },
+    {
+      "title": "A=1만 치면 다른 프로그램은 못 받습니다",
+      "paragraphs": [
+        "A=1만 치면 지금 셸 안에서만 쓰는 셸 변수가 됩니다. echo로 찍으면 1이 나오지만, bash -c로 새 프로그램을 하나 띄워 같은 값을 찍어 보니 A=로 비어 있었습니다.",
+        "declare -p A로 속성을 보면 이유가 드러납니다. 이 시점에는 declare --로 나오는데, 아직 환경으로 넘긴다는 표시가 없다는 뜻입니다.",
+        "이 둘을 구분하는 게 환경변수 다루기의 출발점입니다. 셸 변수는 반복문 카운터나 임시 경로처럼 지금 셸 안에서만 쓰는 값에 알맞고, 다른 프로그램이 읽어야 하는 설정값은 아래처럼 export까지 해 둬야 합니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "셸 변수만 만든 상태",
+        "text": "$ A=1\n$ echo \"A=$A\"\nA=1\n$ bash -c 'echo \"A=$A\"'\nA=\n$ declare -p A\ndeclare -- A=\"1\""
+      },
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "title": "export를 붙이면 새 프로그램까지 넘어갑니다",
+      "paragraphs": [
+        "export A를 친 뒤 똑같이 bash -c를 띄우자 이번에는 A=1이 나왔습니다. declare -p 결과도 declare -x로 바뀌었는데, 이 -x가 환경으로 넘긴다는 표시입니다. printenv A도 이제 1을 보여 줍니다.",
+        "값을 정하면서 바로 넘기려면 export A=1처럼 한 줄로 써도 됩니다. 한 번 export한 변수는 나중에 값을 바꿔도 다시 export할 필요 없이 새 값이 넘어갑니다.",
+        "스크립트 안에서 만든 변수를 그 스크립트가 부르는 다른 프로그램에 쓰게 하려면 이 export가 꼭 있어야 합니다. 설정값이 안 먹는다는 질문의 상당수가 여기서 풀립니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "export 뒤",
+        "text": "$ export A\n$ bash -c 'echo \"A=$A\"'\nA=1\n$ declare -p A\ndeclare -x A=\"1\"\n$ printenv A\n1"
+      },
+      "sourceRefs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "title": "명령 하나에만 잠깐 다른 값 주기",
+      "paragraphs": [
+        "명령 앞에 이름=값을 붙이면 그 명령이 도는 동안에만 값이 바뀝니다. A=2를 앞에 붙여 띄운 bash는 2를 받았고, 끝난 뒤 지금 셸의 A는 그대로 1이었습니다.",
+        "언어 설정만 잠깐 바꿔 오류 메시지를 영어로 보고 싶을 때나, 스크립트 하나에만 다른 설정 경로를 줄 때 이 방법이 깔끔합니다. 지금 셸에는 아무 흔적도 남지 않습니다.",
+        "이 방식은 새로 띄우는 프로그램에 넘기는 값이라는 점을 기억해 둡니다. 같은 줄의 $A처럼 셸이 명령을 실행하기 전에 먼저 펼쳐 버리는 자리에는 앞에 붙인 값이 쓰이지 않아서, 값이 넘어갔는지 볼 때는 위처럼 bash -c로 새 셸을 띄워 찍어 봐야 합니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "한 명령에만 적용",
+        "text": "$ A=2 bash -c 'echo \"A=$A\"'\nA=2\n$ echo \"A=$A\"\nA=1"
+      },
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "등호 옆 띄어쓰기와 따옴표",
+      "paragraphs": [
+        "C = 1처럼 등호 양옆을 띄우면 bash는 C라는 명령을 찾다가 command not found를 냅니다. 대입은 C=1처럼 붙여 써야 합니다. 다른 언어에 익숙하면 가장 자주 하는 실수입니다.",
+        "값에 공백이 있으면 따옴표로 감쌉니다. export D=a b로 쳤더니 D에는 a만 들어갔고 b는 값에 들어가지 않았습니다. export D=\"a b\"로 감싸자 공백까지 그대로 들어갔습니다.",
+        "변수 이름은 영문자, 숫자, 밑줄로 쓰고 숫자로 시작할 수 없습니다. 다른 프로그램에 넘기는 환경변수는 대문자로 쓰는 경우가 많아서, 직접 만드는 이름도 MY_DIR처럼 대문자와 밑줄로 쓰면 셸 변수와 헷갈릴 일이 줄어듭니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "흔한 입력 실수",
+        "text": "$ C = 1\nbash: C: command not found\n$ export D=a b\n$ echo \"D=$D\"\nD=a\n$ export D=\"a b\"\n$ echo \"D=$D\"\nD=a b"
+      },
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "title": "터미널을 닫아도 남기려면 ~/.bashrc",
+      "paragraphs": [
+        "export는 지금 열린 셸과 거기서 띄운 프로그램에만 적용되고, 터미널을 닫으면 사라집니다. 계속 쓰려면 셸이 시작할 때 읽는 파일에 export 줄을 적어 둡니다. 우분투에서 가장 흔히 쓰는 곳이 ~/.bashrc입니다.",
+        "우분투 기본 .bashrc와 .profile을 홈에 복사해 두고, ~/.bashrc 끝에 export B=hi를 붙였습니다. 파일에 적기만 해서는 지금 셸에 B가 생기지 않습니다. source ~/.bashrc로 다시 읽히자 그제야 hi가 나왔습니다.",
+        "새로 띄운 셸 세 종류는 결과가 갈렸습니다. 터미널을 새로 연 것과 같은 대화형 bash -ic는 hi를 받았지만, 스크립트처럼 도는 bash -c와 로그인 셸인 bash -lc는 둘 다 비어 있었습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "~/.bashrc에 적고 셸별로 비교",
+        "text": "$ cp /etc/skel/.bashrc /etc/skel/.profile ~\n$ echo 'export B=hi' >> ~/.bashrc\n$ echo \"B=$B\"\nB=\n$ bash -ic 'echo \"B=$B\"'\nB=hi\n$ bash -c 'echo \"B=$B\"'\nB=\n$ bash -lc 'echo \"B=$B\"'\nB=\n$ source ~/.bashrc\n$ echo \"B=$B\"\nB=hi"
+      },
+      "sourceRefs": [
+        4
+      ]
+    },
+    {
+      "title": "로그인 때부터 잡아 두려면 ~/.profile",
+      "paragraphs": [
+        "bash 설명서를 보면 대화형 셸은 ~/.bashrc를 읽고, 로그인 셸은 ~/.bash_profile, ~/.bash_login, ~/.profile 가운데 먼저 있는 파일 하나를 읽습니다. 우분투 기본 .profile은 그 안에서 .bashrc를 다시 불러옵니다.",
+        "그런데도 bash -lc에서 B가 비었던 건, 우분투 기본 .bashrc 앞부분에 대화형이 아니면 바로 return하는 줄이 있어서입니다. 파일 끝에 붙인 export 줄까지 내려가기 전에 읽기가 끝납니다.",
+        "그래서 로그인할 때부터 값이 잡혀 있어야 하면 ~/.profile에 적습니다. export E=ok를 ~/.profile에 넣자 bash -lc에서 ok가 나왔습니다. 로그인 셸이 아닌 bash -c는 이번에도 비어 있었습니다.",
+        "터미널에서만 쓸 값은 ~/.bashrc, 로그인할 때부터 있어야 하는 값은 ~/.profile에 두면 됩니다. ~/.profile을 고친 뒤 지금 셸에 바로 쓰려면 source ~/.profile로 읽힙니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "~/.profile에 적기",
+        "text": "$ echo 'export E=ok' >> ~/.profile\n$ bash -lc 'echo \"E=$E\"'\nE=ok\n$ bash -c 'echo \"E=$E\"'\nE="
+      },
+      "sourceRefs": [
+        4
+      ]
+    },
+    {
+      "title": "PATH에 내 폴더 추가하기",
+      "paragraphs": [
+        "PATH는 명령 이름만 쳤을 때 실행 파일을 찾는 폴더 목록입니다. 콜론으로 구분하고 앞에서부터 차례로 찾습니다. ~/bin에 hi라는 작은 스크립트를 만들고 쳐 보니, ~/bin이 목록에 없어서 command not found가 났습니다.",
+        "echo $PATH로 지금 목록부터 보면 어디에 무엇을 붙일지 정하기 쉽습니다. 이 실습 셸은 /usr/local/bin, /usr/bin, /bin 세 곳만 들고 시작했고 홈 아래 폴더는 하나도 없었습니다. 그래서 hi가 들어 있는 ~/bin은 처음부터 찾는 대상이 아니었습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "목록에 없는 폴더",
+        "text": "$ mkdir ~/bin\n$ printf '#!/bin/sh\\necho hello\\n' > ~/bin/hi\n$ chmod +x ~/bin/hi\n$ hi\nbash: hi: command not found\n$ echo $PATH\n/usr/local/bin:/usr/bin:/bin"
+      },
+      "sourceRefs": [
+        5
+      ]
+    },
+    {
+      "title": "기존 PATH 앞에 붙이고 어디서 실행되는지 보기",
+      "paragraphs": [
+        "export PATH=\"$HOME/bin:$PATH\"로 기존 목록 앞에 붙이자 hi가 바로 실행됐습니다. command -v hi는 실제로 어느 경로의 파일이 실행되는지 알려 줍니다. 목록이 길 때는 tr로 콜론을 줄바꿈으로 바꾸면 한눈에 들어옵니다.",
+        "앞에 붙이면 같은 이름의 시스템 명령보다 내 폴더가 먼저 잡히고, 뒤에 붙이면 시스템 명령이 먼저입니다. 내 스크립트로 기존 명령을 가릴 생각이 아니라면 \"$PATH:$HOME/bin\"처럼 뒤에 붙여도 됩니다.",
+        "이 한 줄도 지금 셸에서만 유지됩니다. 계속 쓰려면 같은 줄을 ~/.bashrc 끝에 적어 둡니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "PATH 앞에 추가",
+        "text": "$ export PATH=\"$HOME/bin:$PATH\"\n$ hi\nhello\n$ command -v hi\n/tmp/e/h/bin/hi\n$ echo $PATH | tr ':' '\\n'\n/tmp/e/h/bin\n/usr/local/bin\n/usr/bin\n/bin"
+      },
+      "sourceRefs": [
+        5
+      ]
+    },
+    {
+      "title": "우분투는 ~/bin을 만들기만 해도 다음 로그인부터 잡힙니다",
+      "paragraphs": [
+        "우분투 기본 ~/.profile에는 홈에 bin 폴더가 있으면 PATH 앞에 넣는 줄이 들어 있고, ~/.local/bin도 같은 방식으로 넣습니다. 그래서 ~/bin을 만든 뒤 로그인 셸을 새로 띄우자 export를 하지 않았는데도 hi를 찾았습니다.",
+        "아래는 export PATH를 치기 전에 돌린 결과입니다. 지금 열린 터미널에는 반영되지 않으니 그 자리에서는 앞의 export 한 줄을 쓰고, 다음 로그인부터는 .profile에 맡기면 됩니다. 같은 폴더를 .bashrc에도 넣으면 PATH에 두 번 들어갑니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "로그인 셸에서 찾기",
+        "text": "$ bash -lc 'command -v hi'\n/tmp/e/h/bin/hi"
+      },
+      "sourceRefs": [
+        4
+      ]
+    },
+    {
+      "title": "PATH를 덮어쓰면 ls도 사라집니다",
+      "paragraphs": [
+        "가장 흔한 사고는 $PATH를 빼고 export PATH=$HOME/bin처럼 적는 것입니다. 기존 목록이 통째로 바뀌어서 바로 다음 ls부터 command not found가 났습니다.",
+        "당황하지 말고 원래 경로를 다시 넣으면 돌아옵니다. 이 실습 셸의 처음 값이던 /usr/local/bin:/usr/bin:/bin을 다시 export하자 ls가 다시 동작했습니다. ~/.bashrc에 잘못 적었다면 이 상태로 그 줄부터 고치고 새 터미널을 엽니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "덮어쓰기와 되돌리기",
+        "text": "$ export PATH=$HOME/bin\n$ ls\nbash: ls: command not found\n$ export PATH=/usr/local/bin:/usr/bin:/bin\n$ ls\nbin"
+      },
+      "sourceRefs": [
+        5
+      ]
+    },
+    {
+      "title": "지우기는 unset, 넘기기만 멈출 때는 export -n",
+      "paragraphs": [
+        "unset A는 변수를 통째로 지웁니다. 지운 뒤 찍어 보니 A=로 비어 있었습니다.",
+        "값은 남기고 다른 프로그램에 넘기는 것만 멈추려면 export -n을 씁니다. export -n B 뒤 declare -p B는 declare -- B=\"hi\"로 값이 그대로였지만, 새로 띄운 bash에서는 비어 있었습니다.",
+        "파일에 적어 둔 값은 셸에서 unset해도 새 터미널에서 다시 살아납니다. ~/.bashrc에서 그 줄을 지워야 하는데, 편집기로 지워도 되고 sed -i로 지운 뒤 grep -c로 남은 줄이 0인지 보면 됩니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "unset과 export -n",
+        "text": "$ unset A\n$ echo \"A=$A\"\nA=\n$ export -n B\n$ declare -p B\ndeclare -- B=\"hi\"\n$ bash -c 'echo \"B=$B\"'\nB=\n$ sed -i '/^export B=/d' ~/.bashrc\n$ grep -c 'export B' ~/.bashrc\n0"
+      },
+      "sourceRefs": [
+        2,
+        3
+      ]
+    },
+    {
+      "title": "모든 사용자에게 주는 값은 /etc/environment",
+      "paragraphs": [
+        "한 사용자가 아니라 시스템 전체에 같은 값을 주려면 /etc/environment를 씁니다. 셸 스크립트가 아니라 한 줄에 KEY=VAL 하나씩 적는 파일이라, export 없이 이름=값만 적습니다.",
+        "로그인 과정에서 pam_env 모듈이 읽는 파일이라 고친 뒤에는 다시 로그인해야 반영됩니다. 이 실습 환경의 /etc/environment에는 PATH 한 줄만 들어 있었습니다. 관리자 권한이 필요하고 모든 계정에 영향을 주니, 내 계정만이라면 ~/.bashrc나 ~/.profile로 충분합니다."
+      ],
+      "sourceRefs": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "GNU Bash manual: Environment",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Environment.html",
+      "description": "export, declare -x, unset, export -n이 환경을 바꾸는 방식과 명령 앞 대입"
+    },
+    {
+      "name": "GNU Bash manual: Bourne Shell Builtins",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Bourne-Shell-Builtins.html",
+      "description": "export [-fn]과 unset 설명, -n은 export 표시를 없앰"
+    },
+    {
+      "name": "GNU Bash manual: Bash Builtins",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html",
+      "description": "declare -x는 이름을 환경으로 넘기도록 표시"
+    },
+    {
+      "name": "GNU Bash manual: Bash Startup Files",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html",
+      "description": "대화형 셸은 ~/.bashrc, 로그인 셸은 ~/.bash_profile, ~/.bash_login, ~/.profile 순"
+    },
+    {
+      "name": "environ(7) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+      "description": "PATH는 콜론으로 나눈 폴더 목록이고 앞에서부터 찾음"
+    },
+    {
+      "name": "pam_env(8) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man8/pam_env.8.html",
+      "description": "/etc/environment는 한 줄에 KEY=VAL 하나씩 읽음"
+    },
+    {
+      "name": "printenv(1) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/printenv.1.html",
+      "description": "환경변수 전체나 지정한 이름의 값을 출력"
+    }
+  ],
+  "resources": [
+    {
+      "name": "GNU Bash manual: Shell Parameters",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Shell-Parameters.html",
+      "type": "공식 문서",
+      "description": "이름=값 대입 문법"
+    },
+    {
+      "name": "GNU Bash manual: Invoking Bash",
+      "url": "https://www.gnu.org/software/bash/manual/html_node/Invoking-Bash.html",
+      "type": "공식 문서",
+      "description": "-c, -i, -l, --norc 옵션이 셸을 띄우는 방식"
+    },
+    {
+      "name": "bash(1) Linux manual page",
+      "url": "https://man7.org/linux/man-pages/man1/bash.1.html",
+      "type": "공식 문서",
+      "description": "INVOCATION 장의 시작 파일 읽는 순서"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "mediaReview": {
+    "checkedAt": "2026-12-07T09:22:50+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://www.gnu.org/software/bash/manual/html_node/Environment.html",
+        "assetUrl": "https://bluebworks.com/assets/editorial/linux-environment-variable-export-bashrc-2026-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with commands run by BlueBWorks",
+        "reason": "글에서 다루는 export, source, unset 명령이 보이는 표지라 포함."
+      },
+      {
+        "sourceUrl": "https://www.gnu.org/software/bash/manual/html_node/Bash-Startup-Files.html",
+        "decision": "excluded",
+        "reason": "영어 설명이 길게 이어지는 화면이라 넣지 않고, 읽는 순서는 본문에 풀어 씀."
+      }
+    ]
+  }
+}

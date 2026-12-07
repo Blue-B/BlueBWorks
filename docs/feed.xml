@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>AI 모델과 개발 도구, 오픈소스 소식을 공식 자료로 확인하고 사용 방법, 비용, 지원 환경과 제한 사항을 한국어로 정리합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:35:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:22:50 GMT</lastBuildDate>
+    <item>
+      <title>리눅스 환경변수 설정, export부터 영구 적용까지</title>
+      <link>https://bluebworks.com/articles/linux-environment-variable-export-bashrc-2026/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/linux-environment-variable-export-bashrc-2026/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:22:50 GMT</pubDate>
+      <category>개발도구</category>
+      <description>echo와 printenv로 값을 보고, export로 넘기고, ~/.bashrc와 ~/.profile에 남기고, PATH를 늘리고 지우는 과정을 bash 실제 출력으로 정리했습니다.</description>
+    </item>
     <item>
       <title>리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지</title>
       <link>https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/</link>
