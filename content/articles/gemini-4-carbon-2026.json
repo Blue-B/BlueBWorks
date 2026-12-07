@@ -2,7 +2,7 @@
   "slug": "gemini-4-carbon-2026",
   "title": "제미나이 4 카본 출시일·성능·가격 정리: 지금 무료로 쓸 수 있을까",
   "summary": "제미나이 4 카본(Gemini 4 Carbon)은 AA 종합 지수 59점으로 1위지만 10월 29일 기준 일반 공개 전이다. 출시일, 무료 여부, 요금, 아르곤과 차이를 공식 자료로 정리했다.",
-  "category": "모델",
+  "category": "AI 소식",
   "announcedAt": "2026-10-28",
   "publishedAt": "2026-10-29T17:36:43+09:00",
   "verifiedAt": "2026-10-29T17:59:43+09:00",
@@ -519,5 +519,6 @@
         "officialSourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
       }
     ]
-  }
+  },
+  "searchIndex": false
 }

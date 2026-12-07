@@ -19,7 +19,7 @@ function withBuild(run) {
 test('single-row brand and navigation keep accessible search and mobile menu', () => withBuild(read => {
   const home = read('index.html');
   assert.match(home, /class="brand-name">BlueBWorks/);
-  assert.match(home, /개발 도구 · 오픈소스 · AI/);
+  assert.match(home, /AI 도구 사용법과 개발 명령어/);
   assert.match(home, /data-nav-toggle/);
   assert.match(home, /aria-controls="site-nav"/);
   assert.match(home, /class="site-nav" id="site-nav" data-nav/);
@@ -61,7 +61,8 @@ test('article has one visible title and summary, with content, sources and both 
   assert.doesNotMatch(html, /<p class="article-dek"/);
   assert.match(html, /<details class="key-points" open>[\s\S]*?<summary>(?:3줄 )?요약/);
   assert.doesNotMatch(html, /class="editor-note"|<summary>덧붙임/);
-  for (const token of ['itemprop="articleBody"', 'aside-right', 'aside-left', 'class="toc"', 'id="sources"', 'data-zoom-image', '블로그 게시', '소식 발표']) assert.ok(html.includes(token), `missing ${token}`);
+  for (const token of ['itemprop="articleBody"', 'aside-right', 'aside-left', 'class="toc"', 'id="sources"', 'data-zoom-image', '블로그 게시']) assert.ok(html.includes(token), `missing ${token}`);
+  assert.ok(!html.includes('소식 발표'), 'how-to posts hide the announcement day');
   assert.doesNotMatch(html, /class="section-number"|class="cover-character"|class="cover-backdrop"/);
 }));
 

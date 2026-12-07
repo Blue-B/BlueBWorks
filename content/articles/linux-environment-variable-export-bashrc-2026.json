@@ -3,7 +3,7 @@
   "title": "리눅스 환경변수 설정, export부터 영구 적용까지",
   "seoTitle": "리눅스 환경변수 확인과 설정, export 영구 적용과 삭제",
   "summary": "echo와 printenv로 값을 보고, export로 넘기고, ~/.bashrc와 ~/.profile에 남기고, PATH를 늘리고 지우는 과정을 bash 실제 출력으로 정리했습니다.",
-  "category": "개발도구",
+  "category": "리눅스 명령어",
   "announcedAt": "2026-12-07",
   "publishedAt": "2026-12-07T09:22:50+09:00",
   "verifiedAt": "2026-12-07T09:22:50+09:00",

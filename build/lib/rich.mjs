@@ -1,13 +1,17 @@
 import { escapeHtml as esc, formatKoreanDate, readingMinutes } from './util.mjs';
 
 // Internal workflow states (e.g. "published") are not reader-facing; product availability notes still show.
+export const NEWS_CATEGORY = 'AI 소식';
+export const isNewsPost = (post) => post.category === NEWS_CATEGORY;
+
 const WORKFLOW_STATUS = /^(?:published|draft|scheduled|pending|review)$/i;
 
 export function articleCover(post, base) {
   const meta = [
     `<span>블로그 게시 ${esc(formatKoreanDate(post.publishedAt))}</span>`,
-    post.announcedAt ? `<span>소식 발표 ${esc(formatKoreanDate(post.announcedAt))}</span>` : '',
-    post.verifiedAt ? `<span>확인 ${esc(formatKoreanDate(post.verifiedAt))}</span>` : '',
+    // News posts show the announcement day; how-to posts show only an edit date when it differs from the post date.
+    isNewsPost(post) && post.announcedAt ? `<span>소식 발표 ${esc(formatKoreanDate(post.announcedAt))}</span>` : '',
+    !isNewsPost(post) && post.verifiedAt && formatKoreanDate(post.verifiedAt) !== formatKoreanDate(post.publishedAt) ? `<span>수정 ${esc(formatKoreanDate(post.verifiedAt))}</span>` : '',
     post.status && !WORKFLOW_STATUS.test(post.status) ? `<span>${esc(post.status)}</span>` : '',
     `<span>${readingMinutes(post)}분 읽기</span>`,
   ].filter(Boolean).join('');

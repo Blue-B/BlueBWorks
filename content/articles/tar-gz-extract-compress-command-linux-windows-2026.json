@@ -3,7 +3,7 @@
   "title": "tar 압축 풀기 명령어, tar.gz 압축과 경로 지정",
   "seoTitle": "tar 압축 풀기 명령어와 tar.gz 압축하기, 경로 지정",
   "summary": "tar.gz는 tar -xzf 한 줄로 풀고, 풀 위치는 -C로 정합니다. 경로 지정과 압축하기, 윈도우에서 푸는 법까지 실제 출력으로 정리했습니다.",
-  "category": "개발도구",
+  "category": "리눅스 명령어",
   "announcedAt": "2026-11-28",
   "publishedAt": "2026-11-28T09:26:00+09:00",
   "verifiedAt": "2026-11-28T09:26:00+09:00",

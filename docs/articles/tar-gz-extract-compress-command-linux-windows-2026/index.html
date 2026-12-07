@@ -25,14 +25,14 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"tar 압축 풀기 명령어, tar.gz 압축과 경로 지정","description":"tar.gz는 tar -xzf 한 줄로 풀고, 풀 위치는 -C로 정합니다. 경로 지정과 압축하기, 윈도우에서 푸는 법까지 실제 출력으로 정리했습니다.","url":"https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/","mainEntityOfPage":"https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/","datePublished":"2026-11-28T00:26:00.000Z","dateModified":"2026-11-28T00:26:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"개발도구","keywords":"tar 압축 풀기, tar.gz 압축 풀기, tar 압축 명령어, tar 압축 풀기 경로 지정, tar 옵션, 리눅스 압축 해제, 윈도우 tar, strip-components","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/tar-gz-extract-compress-command-linux-windows-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"tar 압축 풀기 명령어, tar.gz 압축과 경로 지정","description":"tar.gz는 tar -xzf 한 줄로 풀고, 풀 위치는 -C로 정합니다. 경로 지정과 압축하기, 윈도우에서 푸는 법까지 실제 출력으로 정리했습니다.","url":"https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/","mainEntityOfPage":"https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/","datePublished":"2026-11-28T00:26:00.000Z","dateModified":"2026-11-28T00:26:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"리눅스 명령어","keywords":"tar 압축 풀기, tar.gz 압축 풀기, tar 압축 명령어, tar 압축 풀기 경로 지정, tar 옵션, 리눅스 압축 해제, 윈도우 tar, strip-components","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/tar-gz-extract-compress-command-linux-windows-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"tar 압축 풀기 명령어, tar.gz 압축과 경로 지정","item":"https://bluebworks.com/articles/tar-gz-extract-compress-command-linux-windows-2026/"}]}</script>
   </head>
   <body class="page-article">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header journal-header" data-nav-ready="false">
     <div class="journal-masthead">
-      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">개발 도구 · 오픈소스 · AI</span></a>
+      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">AI 도구 사용법과 개발 명령어</span></a>
       <nav class="site-nav" id="site-nav" data-nav aria-label="주요 메뉴"><a href="/">홈</a><a href="/articles/" aria-current="page">글 목록</a><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="https://github.com/Blue-B/BlueBWorks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
       <div class="journal-tools"><a class="header-search" aria-label="검색" href="/articles/#archive-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>검색</span></a><button class="nav-toggle" type="button" aria-label="메뉴 열기" data-nav-toggle aria-expanded="false" aria-controls="site-nav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><span>메뉴</span></button></div>
     </div>
@@ -42,10 +42,10 @@
     <section class="article-cover article-cover-compact" aria-labelledby="article-title">
     <div class="wrap cover-inner">
       <header class="cover-copy">
-        <p class="cover-eyebrow"><span>개발도구</span></p>
+        <p class="cover-eyebrow"><span>리눅스 명령어</span></p>
         <h1 id="article-title">tar 압축 풀기 명령어, tar.gz 압축과 경로 지정</h1>
         <p class="cover-dek">tar.gz는 tar -xzf 한 줄로 풀고, 풀 위치는 -C로 정합니다. 경로 지정과 압축하기, 윈도우에서 푸는 법까지 실제 출력으로 정리했습니다.</p>
-        <p class="cover-meta"><span>블로그 게시 2026년 11월 28일</span><span>소식 발표 2026년 11월 28일</span><span>확인 2026년 11월 28일</span><span>7분 읽기</span></p>
+        <p class="cover-meta"><span>블로그 게시 2026년 11월 28일</span><span>7분 읽기</span></p>
       </header>
     </div>
   </section>
@@ -356,21 +356,21 @@ PS&gt; tar -xf myapp.zip -C out2</code></pre></figure>
       <ul class="related-list">
         <li>
           <a href="/articles/linux-environment-variable-export-bashrc-2026/">
-            <span class="related-cat">개발도구</span>
+            <span class="related-cat">리눅스 명령어</span>
             <strong>리눅스 환경변수 설정, export부터 영구 적용까지</strong>
             <span>게시 2026년 12월 7일</span>
           </a>
         </li>
         <li>
           <a href="/articles/linux-symbolic-link-ln-s-create-check-2026/">
-            <span class="related-cat">개발도구</span>
+            <span class="related-cat">리눅스 명령어</span>
             <strong>리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지</strong>
             <span>게시 2026년 12월 5일</span>
           </a>
         </li>
         <li>
           <a href="/articles/linux-kill-process-terminate-kill-9-2026/">
-            <span class="related-cat">개발도구</span>
+            <span class="related-cat">리눅스 명령어</span>
             <strong>리눅스 프로세스 종료, kill과 kill -9 차이</strong>
             <span>게시 2026년 12월 4일</span>
           </a>

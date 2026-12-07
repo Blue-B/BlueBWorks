@@ -639,8 +639,8 @@ export function renderArticlesIndex({ config, base, posts, generatedAt }) {
     config,
     base,
     active: "articles",
-    title: `AI·개발 도구·오픈소스 글 모음 | ${config.siteName}`,
-    description: "AI 모델, 개발 도구, 오픈소스, 브라우저, 클라우드와 보안에 관한 글을 주제별로 찾아보세요. 사용 방법과 지원 범위를 공식 출처와 함께 정리했습니다.",
+    title: `AI 도구 사용법과 개발 명령어 글 모음 | ${config.siteName}`,
+    description: "챗GPT, 클로드, 제미나이 사용법과 요금, 개발 도구 설치, 리눅스 명령어 실습 글을 주제별로 찾아보세요. 직접 써 본 화면과 공식 출처를 함께 정리했습니다.",
     canonicalPath: "/articles/",
     ogType: "website",
     bodyClass: "page-simple",
@@ -696,7 +696,12 @@ function simplePage({ config, base, active, path, heading, lead, body, jsonLd = 
 export function renderAbout({ config, base, generatedAt }) {
   const body = `<section>
         <h2>다루는 내용</h2>
-        <p>개발 도구와 오픈소스, AI 제품의 새 기능과 사용 방법을 소개합니다. 비용과 지원 범위도 함께 다루며, 각 글에 발표일과 원문 링크를 남깁니다.</p>
+        <p>BlueBWorks는 AI 도구와 개발 도구를 실제로 써 보는 사이트입니다. 중심은 두 가지입니다.</p>
+        <ul class="fact-list">
+          <li>AI 사용법: 챗GPT, 클로드, 제미나이 같은 AI 서비스를 한국 계정으로 직접 써 보고, 설정 위치와 요금, 한도, 한국에서 안 되는 것을 화면과 함께 정리합니다.</li>
+          <li>개발 도구와 리눅스 명령어: 설치부터 첫 실행까지 직접 돌려 본 명령과 출력, 자주 막히는 지점을 적습니다.</li>
+        </ul>
+        <p>새 소식은 직접 확인할 수 있는 것만 짧게 다루고, 기한이 지난 행사나 혜택 글은 검색 결과에서 내립니다.</p>
       </section>
       <section>
         <h2>운영자</h2>
@@ -782,7 +787,7 @@ export function renderPrivacy({ config, base }) {
       </section>
       <section>
         <h2>광고와 쿠키</h2>
-        <p>이 사이트는 Google 애드센스 광고를 게재할 수 있습니다. 광고가 게재되면 Google을 포함한 제3자 공급업체가 쿠키를 사용해 이 사이트나 다른 사이트 방문 기록을 바탕으로 광고를 보여 줄 수 있습니다. Google의 광고 쿠키 사용 방식은 <a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>에 있고, 맞춤 광고는 <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 끌 수 있습니다.</p>
+        <p>이 사이트는 Google 애드센스 광고를 게재할 수 있습니다. 광고가 게재되면 Google을 포함한 제3자 공급업체가 쿠키를 사용해 이 사이트나 다른 사이트 방문 기록을 바탕으로 광고를 보여 줄 수 있습니다. Google의 광고 쿠키 사용 방식은 <a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>에 있고, 맞춤 광고는 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 끌 수 있습니다. 다른 제3자 공급업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>에서 끌 수 있습니다. 브라우저 설정에서 쿠키를 지우거나 막아도 됩니다.</p>
       </section>
       <section>
         <h2>문의</h2>

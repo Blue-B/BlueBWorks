@@ -2,7 +2,7 @@
   "slug": "hackerbooks-wikihack-hacker-news-2026",
   "title": "HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위",
   "summary": "해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.",
-  "category": "트렌드",
+  "category": "AI 소식",
   "announcedAt": "2026-11-02",
   "publishedAt": "2026-11-02T22:07:00+09:00",
   "verifiedAt": "2026-11-02T22:07:00+09:00",
@@ -402,5 +402,6 @@
       "type": "데이터",
       "description": "공개 해커뉴스 데이터셋에 SQL을 바로 실행"
     }
-  ]
+  ],
+  "searchIndex": false
 }

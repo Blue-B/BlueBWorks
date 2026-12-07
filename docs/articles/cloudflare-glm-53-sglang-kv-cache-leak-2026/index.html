@@ -25,14 +25,14 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cloudflare GLM-5.3 데이터 노출 사고: KV 캐시 오류와 SGLang 보안 점검법","description":"Cloudflare Workers AI의 GLM-5.3에서 다른 사용자의 입력이 답변에 섞인 원인을 공식 사고 보고서와 SGLang 수정 내역으로 분석했다. 영향 범위, 수정 버전, 자체 추론 서버 점검 항목을 정리한다.","url":"https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/","mainEntityOfPage":"https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/","datePublished":"2026-10-30T00:10:00.000Z","dateModified":"2026-10-30T00:10:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"보안","keywords":"Cloudflare, GLM-5.3, SGLang, KV cache, LLM 보안, Workers AI, 추론 서버","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/cloudflare-glm-53-sglang-kv-cache-leak-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Cloudflare GLM-5.3 데이터 노출 사고: KV 캐시 오류와 SGLang 보안 점검법","description":"Cloudflare Workers AI의 GLM-5.3에서 다른 사용자의 입력이 답변에 섞인 원인을 공식 사고 보고서와 SGLang 수정 내역으로 분석했다. 영향 범위, 수정 버전, 자체 추론 서버 점검 항목을 정리한다.","url":"https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/","mainEntityOfPage":"https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/","datePublished":"2026-10-30T00:10:00.000Z","dateModified":"2026-10-30T00:10:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"AI 소식","keywords":"Cloudflare, GLM-5.3, SGLang, KV cache, LLM 보안, Workers AI, 추론 서버","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/cloudflare-glm-53-sglang-kv-cache-leak-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"Cloudflare GLM-5.3 데이터 노출 사고: KV 캐시 오류와 SGLang 보안 점검법","item":"https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/"}]}</script>
   </head>
   <body class="page-article">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header journal-header" data-nav-ready="false">
     <div class="journal-masthead">
-      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">개발 도구 · 오픈소스 · AI</span></a>
+      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">AI 도구 사용법과 개발 명령어</span></a>
       <nav class="site-nav" id="site-nav" data-nav aria-label="주요 메뉴"><a href="/">홈</a><a href="/articles/" aria-current="page">글 목록</a><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="https://github.com/Blue-B/BlueBWorks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
       <div class="journal-tools"><a class="header-search" aria-label="검색" href="/articles/#archive-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>검색</span></a><button class="nav-toggle" type="button" aria-label="메뉴 열기" data-nav-toggle aria-expanded="false" aria-controls="site-nav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><span>메뉴</span></button></div>
     </div>
@@ -42,10 +42,10 @@
     <section class="article-cover article-cover-compact" aria-labelledby="article-title">
     <div class="wrap cover-inner">
       <header class="cover-copy">
-        <p class="cover-eyebrow"><span>보안</span></p>
+        <p class="cover-eyebrow"><span>AI 소식</span></p>
         <h1 id="article-title">Cloudflare GLM-5.3 데이터 노출 사고: KV 캐시 오류와 SGLang 보안 점검법</h1>
         <p class="cover-dek">Cloudflare Workers AI의 GLM-5.3에서 다른 사용자의 입력이 답변에 섞인 원인을 공식 사고 보고서와 SGLang 수정 내역으로 분석했다. 영향 범위, 수정 버전, 자체 추론 서버 점검 항목을 정리한다.</p>
-        <p class="cover-meta"><span>블로그 게시 2026년 10월 30일</span><span>소식 발표 2026년 10월 26일</span><span>확인 2026년 10월 30일</span><span>사고 수정 완료 · SGLang v0.5.22 이상 권장</span><span>9분 읽기</span></p>
+        <p class="cover-meta"><span>블로그 게시 2026년 10월 30일</span><span>소식 발표 2026년 10월 26일</span><span>사고 수정 완료 · SGLang v0.5.22 이상 권장</span><span>9분 읽기</span></p>
       </header>
     </div>
   </section>
@@ -217,24 +217,24 @@ docker pull lmsysorg/sglang:v0.5.22</code></pre></figure>
       <h2 id="related-title">관련 글</h2>
       <ul class="related-list">
         <li>
+          <a href="/articles/quad9-dns-france-public-dns-speed-korea-2026/">
+            <span class="related-cat">AI 소식</span>
+            <strong>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</strong>
+            <span>게시 2026년 11월 18일</span>
+          </a>
+        </li>
+        <li>
           <a href="/articles/notion-ai-fireworks-security-incident-check-2026/">
-            <span class="related-cat">보안</span>
+            <span class="related-cat">AI 소식</span>
             <strong>노션 보안 이슈 확인 방법: 파이어웍스 AI 해킹으로 노션 AI 대화 일부 노출, 워크스페이스 1% 미만</strong>
             <span>게시 2026년 11월 10일</span>
           </a>
         </li>
         <li>
-          <a href="/articles/windows-paint-rce-cve-2026-83844-update-2026/">
-            <span class="related-cat">보안</span>
-            <strong>그림판 취약점 CVE-2026-83844: 윈도우 11 그림판 버전 확인과 Microsoft Store 업데이트 방법</strong>
-            <span>게시 2026년 11월 6일</span>
-          </a>
-        </li>
-        <li>
-          <a href="/articles/postman-agent-plugin-auto-install-remove-2026/">
-            <span class="related-cat">보안</span>
-            <strong>Postman 플러그인 자동 설치 논란: 클로드 코드와 코덱스에서 찾고 지우는 방법</strong>
-            <span>게시 2026년 11월 4일</span>
+          <a href="/articles/discord-memory-usage-rust-client-2026/">
+            <span class="related-cat">AI 소식</span>
+            <strong>디스코드 메모리 사용량 줄이기: 지금 앱 설정과 러스트로 다시 만든 새 앱 290MB 정리</strong>
+            <span>게시 2026년 11월 8일</span>
           </a>
         </li>
       </ul>

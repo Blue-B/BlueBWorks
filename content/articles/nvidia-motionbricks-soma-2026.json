@@ -2,7 +2,7 @@
   "slug": "nvidia-motionbricks-soma-2026",
   "title": "엔비디아 모션브릭스 공개: 사람 동작 모델과 상업 이용 조건",
   "summary": "모션브릭스(MotionBricks)는 캐릭터 동작 사이 움직임을 만들어 주는 엔비디아의 연구 모델입니다. v0.2.0의 SOMA 사람 동작 모델과 Python 데모, NVIDIA GPU 요구사항과 언리얼 통합 범위, 코드와 모델의 라이선스 차이를 정리했습니다.",
-  "category": "오픈소스",
+  "category": "AI 소식",
   "announcedAt": "2026-10-23",
   "publishedAt": "2026-10-30T06:05:38.039Z",
   "verifiedAt": "2026-10-30T06:05:38.039Z",

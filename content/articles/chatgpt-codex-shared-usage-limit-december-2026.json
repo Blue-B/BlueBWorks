@@ -2,7 +2,7 @@
   "slug": "chatgpt-codex-shared-usage-limit-december-2026",
   "title": "챗GPT 사용량 확인 방법과 12월 코덱스 한도 통합: 인스턴트 대화는 빠지고 클래식 앱은 1월 30일 종료",
   "summary": "12월부터 플러스, 프로, 비즈니스 요금제는 챗GPT와 코덱스가 사용 한도 하나를 같이 씁니다. 토큰 단위로 차감되고 인스턴트 대화는 빠집니다. 설정의 사용량 화면 보는 법, 한도에 닿았을 때 선택지, 맥용 챗GPT 클래식 앱 종료 일정을 정리했습니다.",
-  "category": "AI 서비스",
+  "category": "AI 사용법",
   "announcedAt": "2026-11-02",
   "publishedAt": "2026-11-09T09:33:00+09:00",
   "verifiedAt": "2026-11-09T09:33:00+09:00",
@@ -298,5 +298,6 @@
       "url": "https://bluebworks.com/articles/chatgpt-pro-business-api-credits-2026/",
       "description": "프로와 비즈니스 구독에 붙는 월간 API 크레딧 신청 방법."
     }
-  ]
+  ],
+  "searchIndex": false
 }

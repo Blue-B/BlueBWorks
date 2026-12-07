@@ -3,7 +3,7 @@
   "title": "git 커밋 메시지 수정, 마지막 커밋과 이전 커밋 그리고 push 한 뒤",
   "seoTitle": "git 커밋 메시지 수정 방법, push 한 뒤 고치기까지",
   "summary": "git 커밋 메시지를 고치는 세 가지 경우를 연습 저장소에서 직접 해 보고 정리했습니다. 마지막 커밋은 commit --amend, 이전 커밋은 rebase -i 의 reword, 이미 push 했다면 --force-with-lease 와 --force-if-includes 를 함께 씁니다.",
-  "category": "개발도구",
+  "category": "리눅스 명령어",
   "announcedAt": "2026-11-23",
   "publishedAt": "2026-11-23T14:30:00+09:00",
   "verifiedAt": "2026-11-23T14:30:00+09:00",
@@ -38,7 +38,10 @@
         "이전 커밋 세 개를 rebase -i 로 고쳤을 때는 메시지를 바꾼 건 맨 아래 하나뿐인데도 위의 두 커밋까지 해시가 모두 바뀌었습니다. 그 상태로 push 하자 non-fast-forward 로 거절됐고, 동료 역할 저장소에서 커밋을 하나 올린 뒤에는 강제 푸시 방식에 따라 그 커밋이 지워지기도 하고 막히기도 했습니다.",
         "정리하면 순서는 이렇습니다. 아직 push 하지 않은 커밋이면 마음 편히 고치면 되고, 이미 push 한 커밋이면 혼자 쓰는 브랜치인지부터 봅니다. 여럿이 같이 쓰는 main 이나 develop 브랜치라면 메시지 오타 정도는 그대로 두는 편이 대부분 낫습니다."
       ],
-      "sourceRefs": [1, 2]
+      "sourceRefs": [
+        1,
+        2
+      ]
     },
     {
       "title": "마지막 커밋 메시지는 commit --amend",
@@ -54,7 +57,10 @@
         "caption": "마지막 커밋 메시지를 고친 실제 출력",
         "text": "$ git log --oneline\ne06f419 로그인 버그 수졍\ne8c1775 첫 커밋\n\n$ git commit --amend -m \"로그인 버그 수정\"\n[main dee6d31] 로그인 버그 수정\n Date: Mon Nov 23 14:25:45 2026 +0900\n 1 file changed, 1 insertion(+)\n create mode 100644 b.txt\n\n$ git log --oneline\ndee6d31 로그인 버그 수정\ne8c1775 첫 커밋"
       },
-      "sourceRefs": [1, 4]
+      "sourceRefs": [
+        1,
+        4
+      ]
     },
     {
       "title": "이전 커밋 메시지는 rebase -i 에서 reword",
@@ -80,7 +86,10 @@
         "caption": "rebase -i 로 세 번째 전 커밋 메시지를 고친 실제 출력",
         "text": "$ git log --oneline\nfd4e862 README 수정\na41384d 설정 파일 추가\ndee6d31 로그인 버그 수정\ne8c1775 첫 커밋\n\n$ git rebase -i HEAD~3\n# 편집기에 나온 목록 (첫 줄의 pick 을 reword 로 바꿈)\nreword dee6d31 로그인 버그 수정\npick a41384d 설정 파일 추가\npick fd4e862 README 수정\n\nSuccessfully rebased and updated refs/heads/main.\n\n$ git log --oneline\n8378c04 README 수정\n8d03d78 설정 파일 추가\nfaf31bd 로그인 버그 수정 (세션 만료 처리)\ne8c1775 첫 커밋"
       },
-      "sourceRefs": [1, 3]
+      "sourceRefs": [
+        1,
+        3
+      ]
     },
     {
       "title": "push 한 커밋을 고치면 일반 push 가 거절되는 이유",
@@ -95,7 +104,10 @@
         "caption": "메시지를 고친 뒤 push 했을 때 실제 출력",
         "text": "$ git status -sb\n## main...origin/main [ahead 3, behind 3]\n\n$ git push origin main\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to '/tmp/gitdemo/remote.git'\n\n# 그사이 동료가 커밋을 올린 상태\n$ git push --force-with-lease origin main\n ! [rejected]        main -> main (stale info)\nerror: failed to push some refs to '/tmp/gitdemo/remote.git'"
       },
-      "sourceRefs": [1, 2]
+      "sourceRefs": [
+        1,
+        2
+      ]
     },
     {
       "title": "fetch 뒤의 force-with-lease 는 동료 커밋을 지웠습니다",
@@ -122,7 +134,9 @@
         "caption": "fetch 뒤 강제 푸시 두 가지를 비교한 실제 출력",
         "text": "$ git fetch origin\n$ git push --force-with-lease origin main\n + 8d025ec...8378c04 main -> main (forced update)\n# 원격 로그에서 동료 커밋 8d025ec 가 사라짐\n\n# 동료가 다시 커밋을 올린 뒤, 같은 상황에서\n$ git fetch origin\n$ git push --force-with-lease --force-if-includes origin main\n ! [rejected]        main -> main (remote ref updated since checkout)\nerror: failed to push some refs to '/tmp/gitdemo/remote.git'"
       },
-      "sourceRefs": [2]
+      "sourceRefs": [
+        2
+      ]
     },
     {
       "title": "메시지만 고친 커밋이 pull --rebase 에서 사라진 일",
@@ -137,7 +151,10 @@
         "caption": "pull --rebase 뒤 고친 메시지가 빠진 실제 출력",
         "text": "$ git commit --amend -m \"README 수정 (설치 순서 추가)\"\n$ git pull --rebase origin main\nhint: Disable this message with \"git config advice.skippedCherryPicks false\"\nSuccessfully rebased and updated refs/heads/main.\n\n$ git log --oneline -3\n778be2f 동료 커밋 2\n8378c04 README 수정\n8d03d78 설정 파일 추가\n\n$ git push origin main\nEverything up-to-date"
       },
-      "sourceRefs": [1, 3]
+      "sourceRefs": [
+        1,
+        3
+      ]
     }
   ],
   "sources": [

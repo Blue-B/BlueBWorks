@@ -3,7 +3,7 @@
   "title": "윈도우 포트 확인과 포트 죽이기, netstat 과 taskkill",
   "seoTitle": "윈도우 포트 확인 명령어와 사용중인 포트 죽이기",
   "summary": "윈도우에서 3000번이나 8080번 포트가 이미 사용 중이라고 나올 때 어떤 프로그램이 잡고 있는지 찾아 끄는 방법입니다. cmd 에서는 netstat -ano 와 taskkill, PowerShell 에서는 Get-NetTCPConnection 과 Stop-Process 를 쓰는데, PowerShell 쪽은 PID 를 넘기는 방식을 잘못 쓰면 오류만 나고 포트가 그대로 남습니다.",
-  "category": "개발도구",
+  "category": "리눅스 명령어",
   "announcedAt": "2026-11-24",
   "publishedAt": "2026-11-24T09:18:00+09:00",
   "verifiedAt": "2026-11-24T09:18:00+09:00",

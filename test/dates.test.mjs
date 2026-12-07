@@ -304,7 +304,7 @@ test("a valid new synthetic article builds clean and becomes the newest entry", 
       "utf8",
     );
     assert.match(html, /<span>블로그 게시 2026년 10월 6일<\/span>/);
-    assert.match(html, /<span>소식 발표 2026년 10월 5일<\/span>/);
+    assert.doesNotMatch(html, /<span>소식 발표/, "how-to posts hide the announcement day");
   } finally {
     fs.rmSync(options.outDir, { recursive: true, force: true });
   }
@@ -376,7 +376,9 @@ test("built real content shows both dates and the feed uses the publish day", ()
     const git = posts.find((post) => post.slug === "chatgpt-business-hub-claim-korea-2026");
     const html = fs.readFileSync(path.join(outDir, "articles", "chatgpt-business-hub-claim-korea-2026", "index.html"), "utf8");
     assert.match(html, /<span>블로그 게시 2026년 11월 12일<\/span>/);
-    assert.match(html, /<span>소식 발표 2026년 11월 10일<\/span>/);
+    assert.doesNotMatch(html, /<span>소식 발표/);
+    const newsHtml = fs.readFileSync(path.join(outDir, "articles", "google-genie-4-project-genie-2026", "index.html"), "utf8");
+    assert.match(newsHtml, /<span>소식 발표 2026년 10월 27일<\/span>/, "news posts keep the announcement day");
     const feed = fs.readFileSync(path.join(outDir, "feed.xml"), "utf8");
     assert.ok(feed.includes(`<pubDate>${toRfc822(git.publishedAt)}</pubDate>`));
     assert.ok(fs.readFileSync(path.join(outDir, "index.html"), "utf8").includes(`articles/${posts[0].slug}/`));

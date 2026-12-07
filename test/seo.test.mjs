@@ -10,7 +10,7 @@ const meta = (html) => html.match(/<meta name="description" content="([^"]*)">/)
 test("홈과 글 목록의 검색 제목·설명이 구체적이다", () => {
   for (const page of ["docs/index.html", "docs/articles/index.html"]) {
     const html = read(page);
-    assert.match(html, /<title>AI.*오픈소스.*BlueBWorks<\/title>/);
+    assert.match(html, /<title>AI 도구.*BlueBWorks<\/title>/);
     assert.ok(meta(html)?.length >= 60);
     assert.ok(meta(html)?.length <= 180);
   }

@@ -25,14 +25,14 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","description":"아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.","url":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","mainEntityOfPage":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","datePublished":"2026-11-03T12:43:17.000Z","dateModified":"2026-11-03T12:43:17.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"트렌드","keywords":"웹페이지 저장, 웹 아카이브, WARC, WACZ, wget, ReplayWeb.page, ArchiveWeb.page","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","description":"아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.","url":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","mainEntityOfPage":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/","datePublished":"2026-11-03T12:43:17.000Z","dateModified":"2026-11-03T12:43:17.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"생활 도구","keywords":"웹페이지 저장, 웹 아카이브, WARC, WACZ, wget, ReplayWeb.page, ArchiveWeb.page","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/website-backup-warc-wacz-replayweb-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기","item":"https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/"}]}</script>
   </head>
   <body class="page-article">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header journal-header" data-nav-ready="false">
     <div class="journal-masthead">
-      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">개발 도구 · 오픈소스 · AI</span></a>
+      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">AI 도구 사용법과 개발 명령어</span></a>
       <nav class="site-nav" id="site-nav" data-nav aria-label="주요 메뉴"><a href="/">홈</a><a href="/articles/" aria-current="page">글 목록</a><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="https://github.com/Blue-B/BlueBWorks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
       <div class="journal-tools"><a class="header-search" aria-label="검색" href="/articles/#archive-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>검색</span></a><button class="nav-toggle" type="button" aria-label="메뉴 열기" data-nav-toggle aria-expanded="false" aria-controls="site-nav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><span>메뉴</span></button></div>
     </div>
@@ -42,10 +42,10 @@
     <section class="article-cover article-cover-compact" aria-labelledby="article-title">
     <div class="wrap cover-inner">
       <header class="cover-copy">
-        <p class="cover-eyebrow"><span>트렌드</span></p>
+        <p class="cover-eyebrow"><span>생활 도구</span></p>
         <h1 id="article-title">웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기</h1>
         <p class="cover-dek">아끼던 사이트가 사라진 뒤 도메인에 도박 광고가 걸렸다는 글이 해커뉴스에서 588점을 받았습니다. 글이 소개한 ArchiveWeb.page와 Browsertrix를 정리하고, wget으로 블로그 한 곳을 WARC로 떠서 WACZ로 묶고 다시 열어 본 과정을 담았습니다.</p>
-        <p class="cover-meta"><span>블로그 게시 2026년 11월 3일</span><span>소식 발표 2026년 10월 29일</span><span>확인 2026년 11월 3일</span><span>8분 읽기</span></p>
+        <p class="cover-meta"><span>블로그 게시 2026년 11월 3일</span><span>8분 읽기</span></p>
       </header>
     </div>
   </section>
@@ -265,23 +265,23 @@ npx http-server -p 8765
       <ul class="related-list">
         <li>
           <a href="/articles/a4-mini-book-zine-maker-fanzines-app-2026/">
-            <span class="related-cat">트렌드</span>
+            <span class="related-cat">생활 도구</span>
             <strong>A4 미니북 만들기, 8쪽 접는 순서 맞춰 주는 무료 편집기</strong>
             <span>게시 2026년 11월 20일</span>
           </a>
         </li>
         <li>
-          <a href="/articles/quad9-dns-france-public-dns-speed-korea-2026/">
-            <span class="related-cat">트렌드</span>
-            <strong>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</strong>
-            <span>게시 2026년 11월 18일</span>
+          <a href="/articles/ductus-handwriting-font-maker-2026/">
+            <span class="related-cat">생활 도구</span>
+            <strong>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</strong>
+            <span>게시 2026년 11월 16일</span>
           </a>
         </li>
         <li>
-          <a href="/articles/ductus-handwriting-font-maker-2026/">
-            <span class="related-cat">트렌드</span>
-            <strong>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</strong>
-            <span>게시 2026년 11월 16일</span>
+          <a href="/articles/korean-token-count-vs-english-2026/">
+            <span class="related-cat">생활 도구</span>
+            <strong>한국어 토큰 계산, 같은 문장 영어보다 몇 배 드나</strong>
+            <span>게시 2026년 11월 15일</span>
           </a>
         </li>
       </ul>
