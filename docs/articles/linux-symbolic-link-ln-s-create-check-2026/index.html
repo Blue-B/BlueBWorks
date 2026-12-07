@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지","description":"파일과 폴더에 심볼릭 링크를 걸고 확인하고 바꾸고 지우는 과정을 실제 출력으로 정리했습니다. 상대 경로와 -n 함정도 다룹니다.","url":"https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/","mainEntityOfPage":"https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/","datePublished":"2026-12-05T06:30:26.000Z","dateModified":"2026-12-05T06:35:43.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"리눅스 명령어","keywords":"리눅스 심볼릭 링크, ln -s, 심볼릭 링크 생성, 심볼릭 링크 확인, 심볼릭 링크 수정, ln -sfn, readlink, 깨진 링크 찾기, 하드 링크 차이","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/linux-symbolic-link-ln-s-create-check-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지","description":"파일과 폴더에 심볼릭 링크를 걸고 확인하고 바꾸고 지우는 과정을 실제 출력으로 정리했습니다. 상대 경로와 -n 함정도 다룹니다.","url":"https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/","mainEntityOfPage":"https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/","datePublished":"2026-12-05T06:30:26.000Z","dateModified":"2026-12-07T19:20:00.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"리눅스 명령어","keywords":"리눅스 심볼릭 링크, ln -s, 심볼릭 링크 생성, 심볼릭 링크 확인, 심볼릭 링크 수정, ln -sfn, readlink, 깨진 링크 찾기, 하드 링크 차이","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/linux-symbolic-link-ln-s-create-check-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지","item":"https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -45,7 +45,7 @@
         <p class="cover-eyebrow"><span>리눅스 명령어</span></p>
         <h1 id="article-title">리눅스 심볼릭 링크 ln -s, 만들기부터 수정까지</h1>
         <p class="cover-dek">파일과 폴더에 심볼릭 링크를 걸고 확인하고 바꾸고 지우는 과정을 실제 출력으로 정리했습니다. 상대 경로와 -n 함정도 다룹니다.</p>
-        <p class="cover-meta"><span>블로그 게시 2026년 12월 5일</span><span>6분 읽기</span></p>
+        <p class="cover-meta"><span>블로그 게시 2026년 12월 5일</span><span>수정 2026년 12월 8일</span><span>7분 읽기</span></p>
       </header>
     </div>
   </section>
@@ -75,6 +75,7 @@
           <li><a href="#sec-11">복사하면 링크가 보통 파일로 바뀔 수 있습니다</a></li>
           <li><a href="#sec-12">자주 쓰는 모양, 버전 폴더를 cur로 바꿔 끼우기</a></li>
           <li><a href="#sec-13">-s를 빼면 하드 링크가 됩니다</a></li>
+          <li><a href="#sec-14">심볼릭 링크, 하드 링크, 복사 차이 한 번에 비교</a></li>
         </ol>
       </nav>
     </details>
@@ -263,6 +264,29 @@ $ cat h
 hi
 $ cat sub/ok
 cat: sub/ok: No such file or directory</code></pre></figure>
+
+      </section>
+      <section class="prose-section" id="sec-14">
+        <h2>심볼릭 링크, 하드 링크, 복사 차이 한 번에 비교</h2>
+        <p>세 가지를 같은 파일에 한꺼번에 만들어 놓고 원본을 지워 보면 차이가 바로 보입니다. a.txt에 심볼릭 링크 soft, 하드 링크 hard, 복사본 copy를 만든 뒤 ls -li로 첫 칸의 inode 번호와 링크 수를 봤습니다.</p>
+        <p>hard는 a.txt와 inode 번호가 같고 링크 수가 2로 올라갑니다. 같은 데이터를 이름 두 개로 부르는 상태라서, a.txt를 지워도 hard로는 내용이 그대로 열립니다. copy는 inode 번호가 다른 별개의 파일이라 원본과 상관없이 남습니다.</p>
+        <p>soft만 원본을 지운 뒤 열리지 않습니다. 심볼릭 링크는 내용이 아니라 a.txt라는 이름을 기억하고 있어서, 그 이름이 사라지면 깨진 링크가 됩니다. 버전 폴더를 바꿔 끼우는 것처럼 가리키는 대상을 나중에 바꿀 일이 있으면 심볼릭 링크, 원본이 지워져도 내용을 지켜야 하면 하드 링크나 복사가 맞습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="심볼릭 링크, 하드 링크, 복사 차이 한 번에 비교"><table><thead><tr><th scope="col">구분</th><th scope="col">만드는 명령</th><th scope="col">원본 지우면</th><th scope="col">다른 파일 시스템</th><th scope="col">폴더에 걸기</th></tr></thead><tbody><tr><th scope="row">심볼릭 링크</th><td>ln -s 원본 링크</td><td>깨짐</td><td>됨</td><td>됨</td></tr><tr><th scope="row">하드 링크</th><td>ln 원본 링크</td><td>내용 그대로 남음</td><td>안 됨</td><td>안 됨</td></tr><tr><th scope="row">복사</th><td>cp 원본 사본</td><td>사본은 그대로</td><td>됨</td><td>cp -r 필요</td></tr></tbody></table></div><p class="table-caption">우분투 24.04에서 직접 만들어 확인한 결과와 GNU coreutils 설명 기준.</p><figure class="code-example"><figcaption>text · 원본을 지운 뒤 세 파일 열어 보기 (우분투 24.04, WSL)</figcaption><pre tabindex="0"><code>$ echo hi &gt; a.txt
+$ ln -s a.txt soft
+$ ln a.txt hard
+$ cp a.txt copy
+$ ls -li a.txt hard copy soft
+4360696 -rw-r--r-- 2 shell shell 3 a.txt
+4360696 -rw-r--r-- 2 shell shell 3 hard
+4361050 -rw-r--r-- 1 shell shell 3 copy
+4361017 lrwxrwxrwx 1 shell shell 5 soft -&gt; a.txt
+$ rm a.txt
+$ cat soft
+cat: soft: 그런 파일이나 디렉터리가 없습니다
+$ cat hard
+hi
+$ cat copy
+hi</code></pre></figure>
 
       </section>
           </div>

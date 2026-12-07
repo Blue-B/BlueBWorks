@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bluebworks.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/articles/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://bluebworks.com/guides.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/about.html</loc>
@@ -26,7 +30,7 @@
   </url>
   <url>
     <loc>https://bluebworks.com/articles/linux-symbolic-link-ln-s-create-check-2026/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/articles/linux-kill-process-terminate-kill-9-2026/</loc>
@@ -182,7 +186,7 @@
   </url>
   <url>
     <loc>https://bluebworks.com/articles/sherlock-username-search-install-2026/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/articles/discord-memory-usage-rust-client-2026/</loc>

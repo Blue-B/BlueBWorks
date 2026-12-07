@@ -701,7 +701,7 @@ export function renderAbout({ config, base, generatedAt }) {
           <li>AI 사용법: 챗GPT, 클로드, 제미나이 같은 AI 서비스를 한국 계정으로 직접 써 보고, 설정 위치와 요금, 한도, 한국에서 안 되는 것을 화면과 함께 정리합니다.</li>
           <li>개발 도구와 리눅스 명령어: 설치부터 첫 실행까지 직접 돌려 본 명령과 출력, 자주 막히는 지점을 적습니다.</li>
         </ul>
-        <p>새 소식은 직접 확인할 수 있는 것만 짧게 다루고, 기한이 지난 행사나 혜택 글은 검색 결과에서 내립니다.</p>
+        <p>AI 서비스 사용법은 <a href="${pageHref(base, "guides.html")}">AI 도구 사용법 모음</a>에 묶어 두었습니다. 새 소식은 직접 확인할 수 있는 것만 짧게 다루고, 기한이 지난 행사나 혜택 글은 검색 결과에서 내립니다.</p>
       </section>
       <section>
         <h2>운영자</h2>
@@ -979,4 +979,36 @@ export function renderSitemap({ config, paths }) {
 ${urls}
 </urlset>
 `;
+}
+
+// GUIDES1208: AI 도구 사용법 모음 허브. 검색 유입이 있는 글을 먼저 묶고, AI 사용법 글 전체를 최신순으로 잇는다.
+const GUIDE_PICKS = [
+  ["chatgpt-pro-business-api-credits-2026", "프로, 비즈니스 구독자가 받는 API 크레딧 조건과 받는 화면"],
+  ["chatgpt-mobile-account-switching-subscription-2026", "휴대폰 앱에서 계정 두 개를 오가는 법과 구독 공유 제한"],
+  ["pickle-ai-price-model-privacy-2026", "피클 AI 한국 무료 한도, 초기화 티켓 가격, 쓰는 모델"],
+  ["gemini-4-carbon-ultra-korea-price-api-2026", "제미나이 4 카본을 한국에서 쓰는 요금제와 가격"],
+  ["chatgpt-notion-plugin-connect-2026", "챗GPT 대화 옆에서 노션 페이지를 만들고 고치는 연결 방법"],
+  ["perplexity-computer-free-turns-2026", "퍼플렉시티 컴퓨터 무료 체험 횟수와 크레딧"],
+];
+export function renderGuides({ config, base, posts }) {
+  const bySlug = new Map(posts.map((p) => [p.slug, p]));
+  const href = (slug) => pageHref(base, `articles/${slug}/`);
+  const picks = GUIDE_PICKS.filter(([slug]) => bySlug.has(slug) && isSearchIndexed(bySlug.get(slug)))
+    .map(([slug, line]) => `<li><a href="${href(slug)}">${esc(bySlug.get(slug).title)}</a><br>${esc(line)}</li>`).join("\n          ");
+  const all = sortPosts(posts.filter((p) => p.category === "AI 사용법" && isSearchIndexed(p)))
+    .map((p) => `<li><a href="${href(p.slug)}">${esc(p.title)}</a></li>`).join("\n          ");
+  const body = `<section>
+        <h2>많이 찾는 글</h2>
+        <p>검색으로 가장 많이 들어오는 사용법 글입니다. 한국 계정으로 직접 써 본 화면과 요금, 안 되는 것을 함께 적었습니다.</p>
+        <ul class="fact-list">
+          ${picks}
+        </ul>
+      </section>
+      <section>
+        <h2>AI 사용법 전체</h2>
+        <ul class="fact-list">
+          ${all}
+        </ul>
+      </section>`;
+  return simplePage({ config, base, active: "", path: "/guides.html", heading: "AI 도구 사용법 모음", lead: "챗GPT, 클로드, 제미나이, 피클 같은 AI 서비스를 한국에서 쓰는 법을 한곳에 모았습니다.", body });
 }

@@ -10,6 +10,7 @@ import { basePathFromUrl, joinUrl, kstDate, laterDate, normalizeBaseUrl, sortKey
 import {
   render404,
   renderAbout,
+  renderGuides,
   renderArticle,
   renderArticlesIndex,
   renderContact,
@@ -96,6 +97,7 @@ function sitemapPaths(config, posts) {
   const paths = [
     { path: "/", lastmod: latest },
     { path: "/articles/", lastmod: latest },
+    { path: "/guides.html", lastmod: latest },
     { path: "/about.html" },
     { path: "/contact.html" },
     { path: "/privacy.html" },
@@ -143,6 +145,7 @@ export function build(options = resolveOptions()) {
   }
   emit("post.html", renderPostCompat({ config, base, posts }));
   emit("about.html", renderAbout({ config, base }));
+  emit("guides.html", renderGuides({ config, base, posts }));
   emit("contact.html", renderContact({ config, base }));
   emit("privacy.html", renderPrivacy({ config, base }));
   emit("terms.html", renderTerms({ config, base }));

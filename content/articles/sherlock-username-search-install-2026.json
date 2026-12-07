@@ -5,7 +5,7 @@
   "category": "오픈소스",
   "announcedAt": "2026-09-08",
   "publishedAt": "2026-11-09T15:37:00+09:00",
-  "verifiedAt": "2026-11-09T15:37:00+09:00",
+  "verifiedAt": "2026-12-08T04:20:00+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -123,7 +123,8 @@
       "paragraphs": [
         "기본값 그대로 쓰면 사이트 하나당 최대 60초까지 응답을 기다립니다. 대부분은 금방 끝나지만 느린 사이트가 몇 곳 섞이면 전체 시간이 길어지니, 처음에는 --timeout 15 정도로 줄여서 돌리는 편이 편합니다. 특정 서비스만 보고 싶을 때는 --site 뒤에 사이트 이름을 적으면 되고, 여러 번 반복해서 여러 곳을 지정할 수 있습니다.",
         "결과 저장은 --txt, --csv, --xlsx 세 가지입니다. 이번 WSL 환경에서는 --txt가 문제없이 파일을 남겼지만, --csv를 붙인 실행은 검색이 끝난 직후 프로그램이 비정상 종료되면서 파일이 남지 않았습니다. 표로 받아야 한다면 한 번 시험해 본 뒤에 쓰고, 안 되면 텍스트 파일로 받아 두는 쪽이 안전합니다.",
-        "성인 사이트까지 포함하려면 --nsfw를, 결과로 나온 주소를 기본 브라우저로 한꺼번에 열려면 --browse를 붙입니다. --browse는 결과 수만큼 탭이 열리니 결과가 많을 때는 조심해야 합니다. 회사나 학교 망처럼 접속이 막힌 곳에서는 --proxy로 프록시를 지정할 수 있습니다."
+        "성인 사이트까지 포함하려면 --nsfw를, 결과로 나온 주소를 기본 브라우저로 한꺼번에 열려면 --browse를 붙입니다. --browse는 결과 수만큼 탭이 열리니 결과가 많을 때는 조심해야 합니다. 회사나 학교 망처럼 접속이 막힌 곳에서는 --proxy로 프록시를 지정할 수 있습니다.",
+        "12월 8일에 --site로 다섯 곳만 지정해서 같은 아이디를 다시 돌려 봤습니다. 이번에는 11월 9일 전체 실행 때 목록에 없던 레딧이 계정 있음으로 떴습니다. 같은 아이디라도 실행할 때마다 사이트 응답에 따라 결과가 달라질 수 있어서, [+]가 뜬 곳은 주소를 직접 열어 확인한 뒤에 판단하는 편이 안전합니다."
       ],
       "sourceRefs": [
         1,
@@ -131,7 +132,7 @@
       ],
       "code": {
         "language": "bash",
-        "text": "# 응답 대기 15초, 결과를 텍스트 파일로 저장\nsherlock myid --timeout 15 --txt\n\n# 깃허브와 레딧만 조회\nsherlock myid --site GitHub --site Reddit\n\n# 아이디 변형까지 조회 (my_id, my-id, my.id)\nsherlock my{?}id\n\n# 찾지 못한 사이트와 차단된 사이트까지 모두 보기\nsherlock myid --print-all",
+        "text": "# 응답 대기 15초, 결과를 텍스트 파일로 저장\nsherlock myid --timeout 15 --txt\n\n# 깃허브와 레딧만 조회\nsherlock myid --site GitHub --site Reddit\n\n# 아이디 변형까지 조회 (my_id, my-id, my.id)\nsherlock my{?}id\n\n# 찾지 못한 사이트와 차단된 사이트까지 모두 보기\nsherlock myid --print-all\n\n$ sherlock --version\nSherlock v0.16.2\n$ sherlock bluebworks --site GitHub --site Reddit --site Instagram --timeout 10\n[*] Checking username bluebworks on:\n\n[+] Reddit: https://www.reddit.com/user/bluebworks\n\n[*] Search completed with 1 results",
         "caption": "도움말에 있는 옵션 중 자주 쓰는 것만 골랐다. myid 자리에 찾을 아이디를 넣는다."
       }
     },
@@ -145,7 +146,36 @@
       "sourceRefs": [
         5,
         6
-      ]
+      ],
+      "table": {
+        "headers": [
+          "도구",
+          "형태",
+          "다루는 사이트 수",
+          "잘 맞는 용도"
+        ],
+        "rows": [
+          [
+            "셜록(Sherlock)",
+            "파이썬 명령줄 프로그램",
+            "400곳 이상(실행해 보니 418곳)",
+            "내 아이디가 어디 쓰이는지 가볍게 점검"
+          ],
+          [
+            "Maigret",
+            "파이썬 명령줄 프로그램, 보고서 출력",
+            "저장소 설명 기준 6천 곳 이상",
+            "찾은 프로필 정보까지 모으는 조사"
+          ],
+          [
+            "WhatsMyName",
+            "사이트 목록 데이터와 이를 쓰는 웹 도구",
+            "700곳 이상",
+            "설치 없이 브라우저에서 바로 확인"
+          ]
+        ],
+        "caption": "각 저장소 설명과 셜록 실제 실행 결과 기준."
+      }
     }
   ],
   "sources": [

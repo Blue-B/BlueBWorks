@@ -6,7 +6,7 @@
   "category": "리눅스 명령어",
   "announcedAt": "2026-12-05",
   "publishedAt": "2026-12-05T15:30:26+09:00",
-  "verifiedAt": "2026-12-05T15:35:43+09:00",
+  "verifiedAt": "2026-12-08T04:20:00+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -237,6 +237,55 @@
       "sourceRefs": [
         1,
         5
+      ]
+    },
+    {
+      "title": "심볼릭 링크, 하드 링크, 복사 차이 한 번에 비교",
+      "paragraphs": [
+        "세 가지를 같은 파일에 한꺼번에 만들어 놓고 원본을 지워 보면 차이가 바로 보입니다. a.txt에 심볼릭 링크 soft, 하드 링크 hard, 복사본 copy를 만든 뒤 ls -li로 첫 칸의 inode 번호와 링크 수를 봤습니다.",
+        "hard는 a.txt와 inode 번호가 같고 링크 수가 2로 올라갑니다. 같은 데이터를 이름 두 개로 부르는 상태라서, a.txt를 지워도 hard로는 내용이 그대로 열립니다. copy는 inode 번호가 다른 별개의 파일이라 원본과 상관없이 남습니다.",
+        "soft만 원본을 지운 뒤 열리지 않습니다. 심볼릭 링크는 내용이 아니라 a.txt라는 이름을 기억하고 있어서, 그 이름이 사라지면 깨진 링크가 됩니다. 버전 폴더를 바꿔 끼우는 것처럼 가리키는 대상을 나중에 바꿀 일이 있으면 심볼릭 링크, 원본이 지워져도 내용을 지켜야 하면 하드 링크나 복사가 맞습니다."
+      ],
+      "code": {
+        "language": "text",
+        "caption": "원본을 지운 뒤 세 파일 열어 보기 (우분투 24.04, WSL)",
+        "text": "$ echo hi > a.txt\n$ ln -s a.txt soft\n$ ln a.txt hard\n$ cp a.txt copy\n$ ls -li a.txt hard copy soft\n4360696 -rw-r--r-- 2 shell shell 3 a.txt\n4360696 -rw-r--r-- 2 shell shell 3 hard\n4361050 -rw-r--r-- 1 shell shell 3 copy\n4361017 lrwxrwxrwx 1 shell shell 5 soft -> a.txt\n$ rm a.txt\n$ cat soft\ncat: soft: 그런 파일이나 디렉터리가 없습니다\n$ cat hard\nhi\n$ cat copy\nhi"
+      },
+      "table": {
+        "headers": [
+          "구분",
+          "만드는 명령",
+          "원본 지우면",
+          "다른 파일 시스템",
+          "폴더에 걸기"
+        ],
+        "rows": [
+          [
+            "심볼릭 링크",
+            "ln -s 원본 링크",
+            "깨짐",
+            "됨",
+            "됨"
+          ],
+          [
+            "하드 링크",
+            "ln 원본 링크",
+            "내용 그대로 남음",
+            "안 됨",
+            "안 됨"
+          ],
+          [
+            "복사",
+            "cp 원본 사본",
+            "사본은 그대로",
+            "됨",
+            "cp -r 필요"
+          ]
+        ],
+        "caption": "우분투 24.04에서 직접 만들어 확인한 결과와 GNU coreutils 설명 기준."
+      },
+      "sourceRefs": [
+        1
       ]
     }
   ],
