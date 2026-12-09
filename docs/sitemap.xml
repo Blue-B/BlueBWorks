@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bluebworks.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/articles/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/guides.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/about.html</loc>
@@ -23,6 +23,10 @@
   </url>
   <url>
     <loc>https://bluebworks.com/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://bluebworks.com/articles/chatgpt-memory-settings/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://bluebworks.com/articles/linux-environment-variable-export-bashrc-2026/</loc>

@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:20:26 GMT</lastBuildDate>
+    <item>
+      <title>챗GPT 메모리 삭제와 끄기, 임시 채팅으로 기억 없이 쓰기</title>
+      <link>https://bluebworks.com/articles/chatgpt-memory-settings/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/chatgpt-memory-settings/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:20:26 GMT</pubDate>
+      <category>AI 사용법</category>
+      <description>메모리 요약과 예전 저장된 메모리 목록은 지우는 곳이 다릅니다. 대화를 지워도 남는 기억과 임시 채팅에서 달라지는 점을 실제 화면으로 정리했습니다.</description>
+    </item>
     <item>
       <title>리눅스 환경변수 설정, export부터 영구 적용까지</title>
       <link>https://bluebworks.com/articles/linux-environment-variable-export-bashrc-2026/</link>
