@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ko" data-base="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="google-adsense-account" content="ca-pub-3336895189172465">
+    <title>챗GPT 아카이브 보관 채팅 찾기, 보관 취소와 불러오기 | BlueBWorks</title>
+    <meta name="description" content="사이드바에서 사라진 보관 채팅은 설정의 보관된 채팅에서 찾고, 이어서 대화하려면 보관 취소부터 눌러야 합니다. 보관, 잠금, 삭제의 차이를 실제 화면으로 정리했습니다.">
+    <link rel="canonical" href="https://bluebworks.com/articles/chatgpt-archive-chat/">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="BlueBWorks">
+    <meta property="og:title" content="챗GPT 아카이브 보관 채팅 찾기, 보관 취소와 불러오기 | BlueBWorks">
+    <meta property="og:description" content="사이드바에서 사라진 보관 채팅은 설정의 보관된 채팅에서 찾고, 이어서 대화하려면 보관 취소부터 눌러야 합니다. 보관, 잠금, 삭제의 차이를 실제 화면으로 정리했습니다.">
+    <meta property="og:url" content="https://bluebworks.com/articles/chatgpt-archive-chat/">
+    <meta property="og:locale" content="ko_KR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-thumb.png">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:alt" content="챗GPT 보관 채팅 찾기 표지. 오른쪽에 보관된 채팅 설정 화면">
+    <meta name="twitter:image" content="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-thumb.png">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
+    <link rel="stylesheet" href="/assets/journal.css?v=edition7">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"챗GPT 보관 채팅 찾기와 보관 취소, 삭제와 다른 점","description":"사이드바에서 사라진 보관 채팅은 설정의 보관된 채팅에서 찾고, 이어서 대화하려면 보관 취소부터 눌러야 합니다. 보관, 잠금, 삭제의 차이를 실제 화면으로 정리했습니다.","url":"https://bluebworks.com/articles/chatgpt-archive-chat/","mainEntityOfPage":"https://bluebworks.com/articles/chatgpt-archive-chat/","datePublished":"2026-12-11T03:33:26.000Z","dateModified":"2026-12-11T03:33:26.000Z","author":{"@type":"Person","name":"Blue-B","url":"https://bluebworks.com/about.html","sameAs":["https://github.com/Blue-B"]},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"AI 사용법","keywords":"챗GPT 보관, 챗GPT 아카이브, 챗GPT 보관된 채팅, 챗GPT 보관 취소, 챗GPT 채팅 삭제, 챗GPT 아카이브 불러오기, 보관함 위치, ChatGPT archive","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/chatgpt-archive-chat-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"챗GPT 보관 채팅 찾기와 보관 취소, 삭제와 다른 점","item":"https://bluebworks.com/articles/chatgpt-archive-chat/"}]}</script>
+  </head>
+  <body class="page-article">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header journal-header" data-nav-ready="false">
+    <div class="journal-masthead">
+      <a class="journal-brand" href="/" aria-label="BlueBWorks 홈"><span class="brand-name">BlueBWorks<span class="brand-dot" aria-hidden="true">.</span></span><span class="brand-label">AI 도구 사용법과 개발 명령어</span></a>
+      <nav class="site-nav" id="site-nav" data-nav aria-label="주요 메뉴"><a href="/">홈</a><a href="/articles/" aria-current="page">글 목록</a><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="https://github.com/Blue-B/BlueBWorks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+      <div class="journal-tools"><a class="header-search" aria-label="검색" href="/articles/#archive-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>검색</span></a><button class="nav-toggle" type="button" aria-label="메뉴 열기" data-nav-toggle aria-expanded="false" aria-controls="site-nav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><span>메뉴</span></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="progress" id="reading-progress" aria-hidden="true"><span></span></div>
+    <section class="article-cover article-cover-compact" aria-labelledby="article-title">
+    <div class="wrap cover-inner">
+      <header class="cover-copy">
+        <p class="cover-eyebrow"><span>AI 사용법</span></p>
+        <h1 id="article-title">챗GPT 보관 채팅 찾기와 보관 취소, 삭제와 다른 점</h1>
+        <p class="cover-dek">사이드바에서 사라진 보관 채팅은 설정의 보관된 채팅에서 찾고, 이어서 대화하려면 보관 취소부터 눌러야 합니다. 보관, 잠금, 삭제의 차이를 실제 화면으로 정리했습니다.</p>
+        <p class="cover-meta"><span>블로그 게시 2026년 12월 11일</span><span>6분 읽기</span></p>
+      </header>
+    </div>
+  </section>
+    <div class="wrap article-wrap">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <ol>
+          <li><a href="/">홈</a></li>
+          <li><a href="/articles/">글 목록</a></li>
+        </ol>
+      </nav>
+      <div class="article-layout">
+        <aside class="article-aside aside-left" aria-label="목차">
+          <details class="toc" open>
+      <summary>목차</summary>
+      <nav aria-label="글 목차">
+        <ol>
+          <li><a href="#sec-1">보관 버튼은 채팅 제목 메뉴에 있습니다</a></li>
+          <li><a href="#sec-2">보관한 채팅은 설정의 보관된 채팅에 모입니다</a></li>
+          <li><a href="#sec-3">오래 묵은 보관 채팅은 정렬을 바꿔 찾습니다</a></li>
+          <li><a href="#sec-4">보관된 채팅은 읽을 수 있지만 이어서 쓸 수 없습니다</a></li>
+          <li><a href="#sec-5">보관 취소는 두 곳에서 할 수 있습니다</a></li>
+          <li><a href="#sec-6">전역 검색에서는 보관한 채팅도 나옵니다</a></li>
+          <li><a href="#sec-7">앱에서는 제목을 길게 눌러 보관합니다</a></li>
+          <li><a href="#sec-8">모두 보관하기와 전체 삭제는 바로 옆에 있습니다</a></li>
+          <li><a href="#sec-9">삭제는 확인 창이 뜨고 되돌릴 수 없습니다</a></li>
+          <li><a href="#sec-10">보관, 잠금, 삭제, 임시 채팅을 나란히 놓고 보기</a></li>
+          <li><a href="#sec-11">보관이 쓸모 있는 경우와 맞지 않는 경우</a></li>
+          <li><a href="#sec-12">보관하기 전에 한 번 더 볼 것</a></li>
+        </ol>
+      </nav>
+    </details>
+        </aside>
+        <article class="article" aria-labelledby="article-title" itemscope itemtype="https://schema.org/BlogPosting">
+          <header class="article-head">
+            <meta itemprop="headline" content="챗GPT 보관 채팅 찾기와 보관 취소, 삭제와 다른 점">
+            <meta itemprop="description" content="사이드바에서 사라진 보관 채팅은 설정의 보관된 채팅에서 찾고, 이어서 대화하려면 보관 취소부터 눌러야 합니다. 보관, 잠금, 삭제의 차이를 실제 화면으로 정리했습니다.">
+            <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>Blue-B</span></a></p>
+
+          </header>
+          <figure class="source-media">
+        <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-thumb.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="대표 이미지 크게 보기: 챗GPT 보관 채팅 찾기 표지. 오른쪽에 보관된 채팅 설정 화면"><img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-thumb.png" alt="챗GPT 보관 채팅 찾기 표지. 오른쪽에 보관된 채팅 설정 화면" width="1600" height="900" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"></a>
+        <figcaption><span>보관한 채팅은 설정 안 보관된 채팅에 모입니다.</span></figcaption>
+      </figure>
+
+
+          <div class="article-body" itemprop="articleBody">
+            <section class="prose-section" id="sec-1">
+        <h2>보관 버튼은 채팅 제목 메뉴에 있습니다</h2>
+        <p>챗GPT 웹에서 채팅 하나를 열면 화면 맨 위에 그 채팅 제목이 버튼으로 떠 있습니다. 제목 옆 작은 꺾쇠를 누르면 이름 변경, 고정, 잠금, 공유, 보관, 삭제 여섯 가지가 나옵니다.</p>
+        <p>왼쪽 사이드바 목록에서 채팅 위에 마우스를 올렸을 때 나오는 점 세 개 메뉴에도 같은 보관 항목이 있습니다. OpenAI 도움말은 사이드바 쪽 메뉴를 기준으로 설명하고, 두 곳 모두 결과는 같습니다.</p>
+        <p>보관을 누르면 확인 창 없이 바로 처리됩니다. 시험용으로 만든 주말 장보기 목록 채팅에서 보관을 누르자 화면이 곧장 빈 새 채팅으로 넘어갔고, 사이드바 목록에서도 그 채팅이 빠졌습니다.</p>
+        <p>삭제와 달리 보관은 대화를 지우지 않습니다. 목록에서만 치워 두는 기능이라 실수로 눌렀어도 설정에서 다시 꺼내 올 수 있습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-menu.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 챗GPT 채팅 제목 메뉴에 이름 변경, 고정, 잠금, 공유, 보관, 삭제가 보인다">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-menu.png" alt="챗GPT 채팅 제목 메뉴에 이름 변경, 고정, 잠금, 공유, 보관, 삭제가 보인다" width="267" height="299" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>채팅 제목 메뉴의 보관 항목</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-2">
+        <h2>보관한 채팅은 설정의 보관된 채팅에 모입니다</h2>
+        <p>사이드바에서 사라진 채팅을 찾으려면 왼쪽 아래 프로필을 눌러 설정으로 들어갑니다. 웹 설정 화면에서는 데이터 &amp; 프라이버시 묶음 맨 위에 보관된 채팅 메뉴가 따로 있습니다.</p>
+        <p>데이터 관리 화면 안에도 보관된 채팅 줄이 있어서 어느 쪽으로 들어가도 같은 목록이 열립니다. 주소창에 chatgpt.com/settings/archived-chats를 넣어도 바로 열립니다.</p>
+        <p>목록 위에는 보관된 채팅 검색 칸과 업데이트일순 정렬, 모든 프로젝트 필터가 있습니다. 채팅은 프로젝트별로 묶여 나오고, 프로젝트에 넣지 않은 채팅은 프로젝트 없음 아래에 모입니다.</p>
+        <p>보관한 채팅이 많다면 검색 칸에 제목의 낱말 하나만 넣어도 됩니다. 장보기라고 넣자 여러 개 중에서 방금 보관한 채팅 한 줄만 남았고, 제목 아래에 날짜와 시각이 같이 나왔습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-list.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 보관된 채팅 화면에서 장보기로 검색해 주말 장보기 목록 정리 한 줄과 보관 취소, 삭제 버튼이 보인다">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-list.png" alt="보관된 채팅 화면에서 장보기로 검색해 주말 장보기 목록 정리 한 줄과 보관 취소, 삭제 버튼이 보인다" width="430" height="410" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>검색 칸, 정렬, 프로젝트 필터와 보관 취소 버튼</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-3">
+        <h2>오래 묵은 보관 채팅은 정렬을 바꿔 찾습니다</h2>
+        <p>보관된 채팅 목록은 처음에 업데이트일순으로 나옵니다. 정렬 버튼을 누르면 업데이트일순, 생성일순, 제목순 세 가지 기준이 나오고 그중 하나를 고를 수 있습니다.</p>
+        <p>몇 달 전에 만든 채팅인데 제목이 기억나지 않는다면 생성일순이 낫습니다. 마지막으로 답을 받은 날이 아니라 처음 만든 날로 줄을 세우니 그 무렵 대화끼리 모여 보입니다.</p>
+        <p>제목이 대략 떠오르면 검색 칸에 낱말을 넣습니다. 챗GPT는 첫 질문을 보고 제목을 자동으로 붙입니다. 장보기 목록 정리해 달라는 질문에는 주말 장보기 목록 정리라는 제목이 붙었으니, 첫 질문의 핵심 낱말로 찾으면 잘 걸립니다.</p>
+        <p>모든 프로젝트 버튼을 누르면 프로젝트 검색 창이 열립니다. 프로젝트 안에서 나눈 대화를 보관했다면 여기서 그 프로젝트를 골라 목록을 좁힐 수 있습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+
+
+      </section>
+      <section class="prose-section" id="sec-4">
+        <h2>보관된 채팅은 읽을 수 있지만 이어서 쓸 수 없습니다</h2>
+        <p>목록에서 채팅 제목을 누르면 대화 내용이 그대로 열립니다. 질문과 답, 답 안에 만들어진 체크 목록까지 보관 전과 똑같이 보입니다.</p>
+        <p>달라지는 곳은 맨 아래 입력창입니다. 평소 질문을 적던 자리에 이 채팅은 보관되었습니다, 계속하려면 먼저 보관함에서 삭제하세요라는 문장과 아카이브 보관 취소하기 버튼만 나옵니다.</p>
+        <p>여기서 말하는 삭제는 대화를 지운다는 뜻이 아니라 보관함에서 빼낸다는 뜻입니다. 버튼을 누르자 입력창이 바로 돌아왔고, 이어서 질문을 적을 수 있는 상태가 됐습니다.</p>
+        <p>예전 대화를 이어서 묻고 싶다면 보관 취소가 먼저입니다. 읽기만 할 거라면 보관 상태 그대로 열어 보고 닫아도 됩니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-locked-input.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 보관된 채팅을 열면 입력창 대신 이 채팅은 보관되었습니다 문구와 아카이브 보관 취소하기 버튼이 나온다">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-locked-input.png" alt="보관된 채팅을 열면 입력창 대신 이 채팅은 보관되었습니다 문구와 아카이브 보관 취소하기 버튼이 나온다" width="430" height="110" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>입력창 자리에 뜨는 보관 안내와 보관 취소 버튼</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-5">
+        <h2>보관 취소는 두 곳에서 할 수 있습니다</h2>
+        <p>첫째는 설정의 보관된 채팅 목록입니다. 채팅 줄 오른쪽의 아카이브 보관 취소하기를 누르면 그 채팅이 일반 채팅 기록으로 돌아갑니다. 바로 옆 삭제는 영구 삭제라서 헷갈리지 않게 봐야 합니다.</p>
+        <p>둘째는 보관된 채팅을 열었을 때 아래에 뜨는 같은 이름의 버튼입니다. 내용을 확인한 뒤 이어 쓰기로 마음먹었다면 이쪽이 한 번에 끝나서 편합니다.</p>
+        <p>보관 취소한 채팅은 일반 채팅 기록으로 다시 들어가고 입력창도 평소처럼 돌아옵니다. 시험해 본 채팅은 보관 취소 직후 바로 질문을 적을 수 있는 상태였습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+
+
+      </section>
+      <section class="prose-section" id="sec-6">
+        <h2>전역 검색에서는 보관한 채팅도 나옵니다</h2>
+        <p>설정까지 가지 않고 찾는 방법도 있습니다. 웹에서 Ctrl+K, 맥에서는 Cmd+K를 누르면 전역 검색 창이 열리고, 채팅과 프로젝트, 이미지, 문서를 한꺼번에 찾습니다.</p>
+        <p>OpenAI 도움말은 보관된 채팅도 검색 결과에 나올 수 있고, 삭제한 채팅은 나오지 않는다고 안내합니다. 실제로 9월에 보관해 둔 동화 내용 찾기 채팅을 제목으로 검색하자 결과 첫 줄에 바로 떴습니다.</p>
+        <p>보관된 결과는 왼쪽 아이콘이 보관함 모양이라 일반 채팅과 구분됩니다. 다만 방금 만든 장보기 채팅은 보관 직후 몇 분 동안 검색 결과에 잡히지 않았습니다. 막 보관한 채팅은 설정 목록에서 찾는 쪽이 확실합니다.</p>
+        <p>잠금을 건 채팅은 다릅니다. 도움말 기준으로 잠긴 채팅은 일반 검색에 나오지 않고, 사이드바의 프로젝트에서 잠긴 채팅을 열어 PIN이나 기기 인증을 거쳐야 보입니다.<sup class="fn-refs"><a href="#source-2" aria-label="출처 2">2</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-search.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 전역 검색에서 동화 내용 찾기를 검색하자 보관함 아이콘이 붙은 결과와 9월 7일 날짜가 나온다">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-search.png" alt="전역 검색에서 동화 내용 찾기를 검색하자 보관함 아이콘이 붙은 결과와 9월 7일 날짜가 나온다" width="430" height="190" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>보관함 아이콘이 붙은 검색 결과</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-7">
+        <h2>앱에서는 제목을 길게 눌러 보관합니다</h2>
+        <p>아이폰과 안드로이드 앱은 메뉴 위치가 다릅니다. 도움말 기준으로 사이드바를 열고 채팅 제목을 길게 누른 뒤 보관을 고르면 되고, 안드로이드는 보관을 한 번 더 눌러 확인합니다.</p>
+        <p>앱에서 보관된 채팅을 볼 때는 설정에서 데이터 제어로 들어갑니다. 아이폰은 보관된 채팅, 안드로이드는 보관된 채팅 보기라는 이름이고, 채팅 제목을 눌러야 보관 해제와 삭제가 나옵니다.</p>
+        <p>아이폰은 보관 해제를 한 번 더 눌러 확인합니다. 메뉴 이름이 기기마다 조금씩 달라 찾기 어렵다면 같은 계정으로 웹에 들어가 설정의 보관된 채팅에서 처리해도 됩니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+
+
+      </section>
+      <section class="prose-section" id="sec-8">
+        <h2>모두 보관하기와 전체 삭제는 바로 옆에 있습니다</h2>
+        <p>채팅 기록을 한 번에 비우고 싶다면 설정의 데이터 관리 화면을 봅니다. 보관된 채팅 줄 바로 아래에 모든 채팅 보관하기와 모두 보관하기 버튼이 있고, 그 아래가 모든 채팅 삭제의 전체 삭제 버튼입니다.</p>
+        <p>모두 보관하기 설명에는 채팅을 나중에 되살릴 수 있도록 보관된 채팅으로 옮긴다고 적혀 있습니다. 전체 삭제는 모든 채팅을 영구적으로 삭제한다고 적혀 있어서 두 버튼의 결과는 완전히 다릅니다.</p>
+        <p>도움말은 이 두 동작이 프로젝트 안의 채팅까지 포함해 현재 계정이나 워크스페이스의 채팅에 영향을 줄 수 있다고 안내합니다. 사이드바를 정리만 하고 싶다면 모두 보관하기 쪽이 되돌릴 길이 남습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-archive-all.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 데이터 관리 화면의 보관된 채팅, 모든 채팅 보관하기와 모두 보관하기 버튼, 모든 채팅 삭제와 전체 삭제 버튼">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-archive-all.png" alt="데이터 관리 화면의 보관된 채팅, 모든 채팅 보관하기와 모두 보관하기 버튼, 모든 채팅 삭제와 전체 삭제 버튼" width="430" height="255" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>모두 보관하기와 전체 삭제는 한 줄 차이</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-9">
+        <h2>삭제는 확인 창이 뜨고 되돌릴 수 없습니다</h2>
+        <p>시험용 채팅은 마지막에 제목 메뉴의 삭제로 지웠습니다. 보관과 달리 삭제는 채팅을 삭제할까요라는 확인 창이 먼저 뜨고, 삭제하면 되돌릴 수 없다는 문장이 함께 나옵니다.</p>
+        <p>확인 창에는 이 채팅에서 업로드하거나 생성한 파일도 삭제라는 체크 칸이 처음부터 켜진 채로 나왔습니다. 채팅에서 만든 파일을 남기고 싶다면 이 칸을 끄고 채팅 삭제를 눌러야 합니다.</p>
+        <p>도움말 기준으로 삭제한 채팅은 계정 화면에서 바로 사라지고 30일 안에 OpenAI 시스템에서도 영구 삭제되도록 처리됩니다. 고객지원을 통해서도 복원할 수 없습니다. 보안이나 법적 의무로 더 오래 보관해야 하는 경우는 예외로 적혀 있습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-3" aria-label="출처 3">3</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-delete-dialog.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 채팅을 삭제할까요 확인 창에 파일도 삭제 체크 칸과 취소, 채팅 삭제 버튼이 보인다">
+        <img src="https://bluebworks.com/assets/editorial/chatgpt-archive-chat-delete-dialog.png" alt="채팅을 삭제할까요 확인 창에 파일도 삭제 체크 칸과 취소, 채팅 삭제 버튼이 보인다" width="394" height="202" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>파일 삭제 체크 칸이 기본으로 켜진 삭제 확인 창</span></figcaption>
+    </figure>
+
+      </section>
+      <section class="prose-section" id="sec-10">
+        <h2>보관, 잠금, 삭제, 임시 채팅을 나란히 놓고 보기</h2>
+        <p>넷 다 사이드바에서 채팅을 안 보이게 만든다는 점은 비슷하지만 대화가 남는지, 다시 찾을 수 있는지가 다릅니다. 아래 표는 이번에 직접 누른 화면과 OpenAI 도움말 내용을 맞춰 정리한 것입니다.</p>
+        <p>보관해도 보존 기간은 달라지지 않습니다. 일반 채팅과 보관된 채팅은 직접 지우거나 워크스페이스 보존 정책이 지울 때까지 계정에 남습니다. 임시 채팅은 기록에 남지 않지만 안전 목적으로 사본이 최대 30일 보관될 수 있습니다.</p>
+        <p>표의 잠금 줄은 도움말 내용을 옮긴 것입니다. 이번에는 제목 메뉴에 잠금 항목이 있는 것까지만 보았고 PIN을 걸어 보지는 않았습니다.</p>
+        <p>임시 채팅은 새 채팅 화면 오른쪽 위의 임시 채팅 버튼으로 시작합니다. 임시 채팅을 저장하면 일반 채팅으로 바뀌고, 그때부터는 일반 채팅과 같은 보존 규칙을 따릅니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-3" aria-label="출처 3">3</a></sup></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="보관, 잠금, 삭제, 임시 채팅을 나란히 놓고 보기"><table><thead><tr><th scope="col">방법</th><th scope="col">대화는</th><th scope="col">다시 찾기</th></tr></thead><tbody><tr><th scope="row">보관</th><td>계정에 그대로 남음</td><td>설정의 보관된 채팅, 전역 검색</td></tr><tr><th scope="row">잠금</th><td>계정에 남음</td><td>프로젝트의 잠긴 채팅, PIN 필요</td></tr><tr><th scope="row">삭제</th><td>30일 안에 영구 삭제</td><td>불가, 복원 안 됨</td></tr><tr><th scope="row">임시 채팅</th><td>기록에 안 남음</td><td>저장하지 않으면 불가</td></tr></tbody></table></div><p class="table-caption">채팅을 목록에서 치우는 방법별 차이</p>
+
+      </section>
+      <section class="prose-section" id="sec-11">
+        <h2>보관이 쓸모 있는 경우와 맞지 않는 경우</h2>
+        <p>사이드바는 새 채팅이 위로 쌓이는 구조라 자주 쓰다 보면 며칠 전 대화도 한참 내려가야 보입니다. 다 끝난 질문을 보관해 두면 지금 진행 중인 대화만 남아 찾기가 쉬워집니다.</p>
+        <p>회사 자료를 물어본 대화처럼 화면 공유 때 남에게 보이기 싫은 채팅도 보관으로 치울 수 있습니다. 다만 보관한 채팅은 검색에는 나오기 때문에, 검색에서도 숨기고 싶다면 잠금을 써야 합니다.</p>
+        <p>반대로 같은 채팅을 매일 이어 쓴다면 보관은 맞지 않습니다. 열 때마다 보관 취소를 눌러야 하니, 이런 채팅은 제목 메뉴의 고정으로 사이드바 위에 붙여 두는 편이 낫습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-2" aria-label="출처 2">2</a></sup></p>
+
+
+      </section>
+      <section class="prose-section" id="sec-12">
+        <h2>보관하기 전에 한 번 더 볼 것</h2>
+        <p>예약된 작업의 결과가 들어오는 채팅을 보관하면 이후 실행에서 그 작업이 일시 중지될 수 있다고 도움말에 적혀 있습니다. 매일 아침 요약을 받는 채팅 같은 것은 보관 대신 프로젝트로 옮겨 두는 편이 안전합니다.</p>
+        <p>연결된 앱의 데이터를 쓴 대화를 보관하면 그 안에 담긴 앱 데이터도 같이 남습니다. 채팅을 지워도 원래 앱에 있는 데이터는 지워지지 않고, 앱 연결을 끊어도 이미 나눈 대화는 그대로 남습니다.</p>
+        <p>정리하면 잠깐 치워 둘 채팅은 보관, 남에게 보이기 싫은 채팅은 잠금, 다시 볼 일 없는 채팅은 삭제입니다. 보관은 언제든 되돌릴 수 있으니 고민될 때는 보관부터 눌러 두면 됩니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a></sup></p>
+
+
+      </section>
+          </div>
+
+
+
+          <section class="sources" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">출처</h2>
+      <ol>
+        <li id="source-1">
+          <a href="https://help.openai.com/ko-kr/articles/8809935" target="_blank" rel="noopener noreferrer">
+            <strong>OpenAI 도움말: ChatGPT에서 채팅 삭제 및 보관하기</strong>
+            <span>help.openai.com</span>
+          </a>
+        </li>
+        <li id="source-2">
+          <a href="https://help.openai.com/ko-kr/articles/10056348" target="_blank" rel="noopener noreferrer">
+            <strong>OpenAI 도움말: ChatGPT에서 채팅, 프로젝트 및 파일 찾기</strong>
+            <span>help.openai.com</span>
+          </a>
+        </li>
+        <li id="source-3">
+          <a href="https://help.openai.com/ko-kr/articles/8983778" target="_blank" rel="noopener noreferrer">
+            <strong>OpenAI 도움말: ChatGPT의 채팅 및 파일 보존</strong>
+            <span>help.openai.com</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+          <section class="author-box" aria-label="글쓴이">
+      <p class="author-name">글쓴이 <a href="/about.html" rel="author">Blue-B</a></p>
+      <p>BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다.</p>
+    </section>
+          <section class="related" aria-labelledby="related-title">
+      <h2 id="related-title">관련 글</h2>
+      <ul class="related-list">
+        <li>
+          <a href="/articles/chatgpt-memory-settings/">
+            <span class="related-cat">AI 사용법</span>
+            <strong>챗GPT 메모리 삭제와 끄기, 임시 채팅으로 기억 없이 쓰기</strong>
+            <span>게시 2026년 12월 9일</span>
+          </a>
+        </li>
+        <li>
+          <a href="/articles/chatgpt-work-chat-difference-usage-2026/">
+            <span class="related-cat">AI 사용법</span>
+            <strong>챗GPT Work Chat 차이, 같은 요청 보내 본 결과</strong>
+            <span>게시 2026년 11월 20일</span>
+          </a>
+        </li>
+        <li>
+          <a href="/articles/chatgpt-gpt-6-2-astra-sol-difference-2026/">
+            <span class="related-cat">AI 사용법</span>
+            <strong>챗GPT 아스트라 솔 차이, GPT-6.2 플러스에서 써 본 결과</strong>
+            <span>게시 2026년 11월 18일</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+          <p class="article-back"><a href="/articles/">글 목록으로</a></p>
+        </article>
+        <aside class="article-aside aside-right" aria-labelledby="resources-title">
+      <h2 class="rail-title" id="resources-title">참고 자료</h2>
+      <ul class="rail-list">
+        <li class="rail-item">
+      <a class="rail-card" href="https://help.openai.com/ko-kr/articles/8809935" target="_blank" rel="noopener noreferrer">
+        <span class="rail-type">공식 문서</span>
+        <strong>ChatGPT에서 채팅 삭제 및 보관하기</strong>
+        <span class="rail-desc">웹과 앱의 보관, 보관 해제 방법</span>
+        <span class="rail-host">help.openai.com</span>
+      </a>
+    </li>
+        <li class="rail-item">
+      <a class="rail-card" href="https://chatgpt.com/settings/archived-chats" target="_blank" rel="noopener noreferrer">
+        <span class="rail-type">설정 화면</span>
+        <strong>ChatGPT 보관된 채팅</strong>
+        <span class="rail-desc">로그인 뒤 보관한 채팅 목록으로 바로 이동</span>
+        <span class="rail-host">chatgpt.com</span>
+      </a>
+    </li>
+        <li class="rail-item">
+      <a class="rail-card" href="https://chatgpt.com/settings/data-controls" target="_blank" rel="noopener noreferrer">
+        <span class="rail-type">설정 화면</span>
+        <strong>ChatGPT 데이터 관리</strong>
+        <span class="rail-desc">모두 보관하기와 전체 삭제 버튼</span>
+        <span class="rail-host">chatgpt.com</span>
+      </a>
+    </li>
+        <li class="rail-item">
+      <a class="rail-card" href="https://help.openai.com/ko-kr/articles/8983778" target="_blank" rel="noopener noreferrer">
+        <span class="rail-type">공식 문서</span>
+        <strong>ChatGPT의 채팅 및 파일 보존</strong>
+        <span class="rail-desc">보관과 삭제 뒤 보존 기간</span>
+        <span class="rail-host">help.openai.com</span>
+      </a>
+    </li>
+      </ul>
+      <div class="article-tools">
+        <button type="button" class="copy-link" data-copy-url="https://bluebworks.com/articles/chatgpt-archive-chat/">링크 복사</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>BlueBWorks</strong>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글">
+        <a href="/about.html">소개</a>
+        <a href="/contact.html">문의</a>
+        <a href="/privacy.html">개인정보처리방침</a>
+        <a href="/terms.html">이용약관</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="https://github.com/Blue-B/BlueBWorks" rel="noopener noreferrer" target="_blank">GitHub</a>
+      </nav>
+    </div>
+    <div class="journal-footer-bottom wrap"><p class="footer-byline">각 글에 공식 출처를 함께 적습니다.</p><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">동작 줄이기</button></div>
+  </footer>
+  <script src="/assets/app.js?v=edition6" defer></script>
+  <script src="/assets/journal.js?v=edition6" defer></script>
+
+  </body>
+</html>

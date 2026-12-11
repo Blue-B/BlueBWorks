@@ -1,6 +1,7 @@
 [
   "index.html",
   "articles/index.html",
+  "articles/chatgpt-archive-chat/index.html",
   "articles/chatgpt-memory-settings/index.html",
   "articles/linux-environment-variable-export-bashrc-2026/index.html",
   "articles/linux-symbolic-link-ln-s-create-check-2026/index.html",
