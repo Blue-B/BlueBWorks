@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:33:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:19:52 GMT</lastBuildDate>
+    <item>
+      <title>리눅스 백그라운드 실행, 터미널 닫아도 안 꺼지게 nohup</title>
+      <link>https://bluebworks.com/articles/linux-background-run-nohup-disown/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/linux-background-run-nohup-disown/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:19:52 GMT</pubDate>
+      <category>리눅스 명령어</category>
+      <description>&amp;만 붙이면 터미널을 닫을 때 같이 꺼집니다. nohup, disown, setsid로 띄운 작업이 살아남는지 돌려 본 결과와 찾고 끄는 법입니다.</description>
+    </item>
     <item>
       <title>챗GPT 보관 채팅 찾기와 보관 취소, 삭제와 다른 점</title>
       <link>https://bluebworks.com/articles/chatgpt-archive-chat/</link>
