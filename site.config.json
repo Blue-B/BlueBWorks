@@ -6,8 +6,8 @@
   "description": "챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.",
   "language": "ko-KR",
   "byline": "BlueBWorks",
-  "repoUrl": "https://github.com/Blue-B/BlueBWorks",
-  "issuesUrl": "https://github.com/Blue-B/BlueBWorks/issues",
+  "repoUrl": "",
+  "issuesUrl": "",
   "contactEmail": "yousin_ms@naver.com",
   "rssTitle": "BlueBWorks",
   "resources": [
@@ -58,11 +58,9 @@
   "adsensePublisherId": "pub-3336895189172465",
   "indexNowKey": "a7e036995772ae3ba881c9078b1c2a88",
   "author": {
-    "name": "Blue-B",
+    "name": "BlueBWorks",
     "path": "/about.html",
-    "sameAs": [
-      "https://github.com/Blue-B"
-    ],
-    "bio": "BlueBWorks를 운영하는 개발자입니다. 소개하는 도구와 명령은 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다."
+    "sameAs": [],
+    "bio": "BlueBWorks는 소개하는 AI 도구와 개발 명령을 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다."
   }
 }

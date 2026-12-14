@@ -125,7 +125,7 @@ function footer({ config, base }) {
         <a href="${pageHref(base, "privacy.html")}">개인정보처리방침</a>
         <a href="${pageHref(base, "terms.html")}">이용약관</a>
         <a href="${pageHref(base, "feed.xml")}">RSS</a>
-        <a href="${esc(config.repoUrl)}" rel="noopener noreferrer" target="_blank">GitHub</a>
+        ${config.repoUrl ? `<a href="${esc(config.repoUrl)}" rel="noopener noreferrer" target="_blank">GitHub</a>` : ""}
       </nav>
     </div>
     <div class="journal-footer-bottom wrap"><p class="footer-byline">각 글에 공식 출처를 함께 적습니다.</p><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">동작 줄이기</button></div>
@@ -153,7 +153,7 @@ function orgJsonLd(config) {
     name: config.shortName,
     url: joinUrl(config.baseUrl, "/"),
     description: config.description,
-    sameAs: [config.repoUrl],
+    sameAs: [config.repoUrl].filter(Boolean),
   };
 }
 
@@ -274,7 +274,7 @@ function mascotNotes(config, base) {
         <li>글의 <strong>확인</strong> 시각과 <strong>출처</strong>를 함께 보면 발표와 실제 사용 가능 상태를 구분하기 쉽습니다.</li>
         <li>페이지 아래 <strong>동작 줄이기</strong>로 애니메이션을 끌 수 있습니다. 브라우저 설정도 함께 반영합니다.</li>
         <li>각 글의 <strong>링크 복사</strong>로 주소를 공유할 수 있습니다.</li>
-        <li>오류 제보는 <a href="${esc(config.issuesUrl)}" target="_blank" rel="noopener noreferrer">GitHub 이슈</a>로 받습니다.</li>
+        <li>오류 제보는 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일로 받습니다.</li>
       </ul>
     </div>`;
 }
@@ -705,7 +705,7 @@ export function renderAbout({ config, base, generatedAt }) {
       </section>
       <section>
         <h2>운영자</h2>
-        <p id="author">BlueBWorks는 개발자 Blue-B가 운영하는 개인 사이트입니다. 사이트 코드와 글 원본은 <a href="${esc(config.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>에 공개되어 있습니다. 연락은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일이나 GitHub 이슈로 받습니다.</p>
+        <p id="author">BlueBWorks는 개인이 운영하는 사이트입니다. 연락은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일로 받습니다.</p>
       </section>
       <section>
         <h2>운영 원칙</h2>
@@ -720,9 +720,9 @@ export function renderAbout({ config, base, generatedAt }) {
         <h2>사이트 상태</h2>
         <ul class="fact-list">
           <li>운영 형태: 개인 프로젝트</li>
-          <li>호스팅: GitHub Pages의 정적 파일</li>
+          <li>호스팅: 정적 파일 호스팅</li>
           <li>구독자 수나 방문자 통계는 이 사이트가 수집하거나 공개하지 않습니다.</li>
-          <li>문의와 오류 제보: ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>, ` : ""}<a href="${esc(config.issuesUrl)}" target="_blank" rel="noopener noreferrer">GitHub 이슈</a></li>
+          <li>문의와 오류 제보: ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>` : ""}</li>
         </ul>
       </section>`;
   return simplePage({
@@ -749,7 +749,7 @@ export function renderContact({ config, base }) {
       <section>
         <h2>보내는 곳</h2>
         ${config.contactEmail ? `<p>이메일: <a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a></p>
-        <p>공개해도 되는 제보는 저장소의 <a href="${esc(config.issuesUrl)}" target="_blank" rel="noopener noreferrer">GitHub 이슈</a>로 보내셔도 됩니다. 공개된 이슈라서 근거 링크를 함께 남기기 좋습니다.</p>` : `<p>이 사이트는 별도 이메일 주소를 운영하지 않습니다. 제보는 저장소의 <a href="${esc(config.issuesUrl)}" target="_blank" rel="noopener noreferrer">GitHub 이슈</a>로 보내 주세요. 공개된 이슈라서 근거 링크를 함께 남기기 좋습니다.</p>`}
+        ` : `<p>이 사이트는 별도 이메일 주소를 운영하지 않습니다.</p>`}
         <p>이슈에는 글 주소, 잘못된 부분, 확인할 수 있는 공식 링크를 적어 주시면 확인이 빠릅니다.</p>
       </section>
       <section>
@@ -762,7 +762,7 @@ export function renderContact({ config, base }) {
     active: "contact",
     path: "/contact.html",
     heading: "문의",
-    lead: config.contactEmail ? "오류 제보, 정정 요청, 사이트 문의는 이메일이나 GitHub 이슈로 받습니다." : "오류 제보와 정정 요청은 GitHub 이슈로 받습니다. 별도 이메일은 두지 않습니다.",
+    lead: config.contactEmail ? "오류 제보, 정정 요청, 사이트 문의는 이메일로 받습니다." : "오류 제보와 정정 요청은 문의 페이지로 받습니다.",
     body,
   });
 }
@@ -779,7 +779,7 @@ export function renderPrivacy({ config, base }) {
       <section>
         <h2>외부 요청</h2>
         <ul class="fact-list">
-          <li>호스팅: GitHub Pages가 접속 기록을 처리합니다. 처리 방식은 GitHub의 정책을 따릅니다.</li>
+          <li>호스팅: 정적 파일 호스팅 업체가 접속 기록을 처리합니다.</li>
           <li>영상: 검증된 공식 영상이 있는 글에서 재생을 누를 때만 YouTube no-cookie 도메인으로 요청을 보냅니다.</li>
           <li>X 게시물: 공식 X 게시물을 인용한 글을 열 때만 X(platform.twitter.com)의 임베드 스크립트를 불러옵니다. 추적 안 함(data-dnt) 설정을 켜 두며, X의 정책이 적용됩니다. 스크립트가 차단돼도 인용문과 원문 링크는 그대로 보입니다.</li>
           <li>출처 링크: 각 글의 출처와 자료 링크는 외부 사이트로 이동하며, 그 사이트의 정책이 적용됩니다.</li>
@@ -791,7 +791,7 @@ export function renderPrivacy({ config, base }) {
       </section>
       <section>
         <h2>문의</h2>
-        <p>개인정보에 관한 문의, 정정 요청은 ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a> 또는 ` : ""}<a href="${esc(config.issuesUrl)}" target="_blank" rel="noopener noreferrer">GitHub 이슈</a>로 보내 주세요. 이슈는 공개되므로 이름, 연락처 같은 개인정보는 적지 마세요. 자세한 방법은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지에 있습니다.</p>
+        <p>개인정보에 관한 문의, 정정 요청은 ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>` : "문의 페이지"}로 보내 주세요. 자세한 방법은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지에 있습니다.</p>
       </section>
       <section>
         <h2>바뀌면</h2>

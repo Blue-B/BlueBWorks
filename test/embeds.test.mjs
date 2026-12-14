@@ -54,7 +54,7 @@ test('widgets.js loads once only on pages with X embeds; share image tags match 
     assert.equal((withEmbed.match(/platform\.twitter\.com\/widgets\.js/g) || []).length, 1);
     assert.match(withEmbed, /<script async src="https:\/\/platform\.twitter\.com\/widgets\.js"/);
     assert.doesNotMatch(withEmbed, /"@type":"FAQPage"/);
-    assert.match(withEmbed, /"author":\{"@type":"Person","name":"Blue-B"/);
+    assert.match(withEmbed, /"author":\{"@type":"Person","name":"BlueBWorks"/);
     const og = withEmbed.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
     const tw = withEmbed.match(/<meta name="twitter:image" content="([^"]+)">/)?.[1];
     assert.ok(og && og.endsWith('.png'), 'cover share image must be a raster PNG');
