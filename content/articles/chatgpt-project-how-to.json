@@ -1,0 +1,389 @@
+{
+  "slug": "chatgpt-project-how-to",
+  "title": "챗GPT 프로젝트 사용법, 일반 채팅과 다른 점",
+  "seoTitle": "챗GPT 프로젝트 사용법, 지침 설정과 프로젝트 전용 메모리",
+  "summary": "사이드바 프로젝트 옆 더하기로 만들고 지침과 소스를 넣으면 안의 채팅이 함께 참고합니다. 메모리 선택과 파일 한도, 삭제까지 실제 화면으로 봅니다.",
+  "category": "AI 사용법",
+  "announcedAt": "2026-12-16",
+  "publishedAt": "2026-12-16T09:18:31+09:00",
+  "verifiedAt": "2026-12-16T09:18:31+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "챗GPT 프로젝트",
+    "챗GPT 프로젝트 사용법",
+    "챗GPT 프로젝트 만들기",
+    "챗GPT 프로젝트 지침",
+    "프로젝트 전용 메모리",
+    "챗GPT 프로젝트 소스",
+    "챗GPT 프로젝트 공유",
+    "ChatGPT Projects"
+  ],
+  "sections": [
+    {
+      "title": "프로젝트는 채팅과 파일, 지침을 한 폴더에 묶는 기능입니다",
+      "paragraphs": [
+        "챗GPT 프로젝트는 관련 채팅과 파일, 지침을 한곳에 모아 두는 공간입니다. 새 채팅을 열 때마다 배경 설명을 다시 붙여 넣지 않아도, 프로젝트 안의 채팅은 같은 자료와 지침을 바탕으로 답합니다.",
+        "OpenAI는 며칠에 걸쳐 이어지는 조사, 초안을 여러 번 고치는 글, 반복되는 계획 짜기에 프로젝트를 권합니다. 한 번 묻고 끝날 질문이라면 일반 채팅으로 충분하다고 덧붙입니다.",
+        "프로젝트는 개수 제한 없이 만들 수 있고, 프로젝트를 쓴다고 요금이 더 붙지도 않습니다. 모델이나 도구에 드는 크레딧과 사용 한도는 일반 채팅과 똑같이 적용됩니다.",
+        "이번에는 웹에서 이사 준비라는 시험용 프로젝트를 만들어 지침을 넣고, 견적 메모를 소스로 올린 뒤 질문 하나를 보내 보았습니다. 끝난 뒤에는 프로젝트를 통째로 지웠습니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "사이드바의 프로젝트 옆 더하기로 새로 만듭니다",
+      "paragraphs": [
+        "웹에서는 왼쪽 사이드바를 열고 프로젝트 제목 위에 마우스를 올리면 오른쪽에 새 프로젝트 추가 버튼(+)이 나타납니다. 누르면 프로젝트 만들기 창이 뜹니다.",
+        "창에는 프로젝트 이름 칸과 아이콘, 색상을 바꾸는 폴더 버튼이 있습니다. 이름 칸이 비어 있으면 프로젝트 만들기 버튼이 회색으로 눌리지 않고, 이름을 적어야 검게 바뀝니다.",
+        "왼쪽 아래 기본 메모리 버튼을 누르면 메모리 범위를 고르는 메뉴가 열립니다. 기본 메모리와 프로젝트 전용 메모리 두 가지이고, 처음에는 기본 메모리에 체크가 되어 있습니다.",
+        "앱에서는 탐색(원 네 개 아이콘)을 열어 프로젝트로 들어가고, 더하기 아이콘으로 새로 만듭니다. 안드로이드 앱 화면에서는 ChatGPT의 더 많은 기능 아래에 프로젝트가 있습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-create.png",
+          "alt": "챗GPT 프로젝트 만들기 창에 프로젝트 이름 이사 준비와 기본 메모리, 프로젝트 전용 메모리 선택 메뉴가 열려 있다",
+          "caption": "이름을 적고 왼쪽 아래에서 메모리 범위를 고른다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 515,
+          "height": 565
+        }
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "기본 메모리와 프로젝트 전용 메모리는 만들 때 고릅니다",
+      "paragraphs": [
+        "메뉴 설명이 꽤 직접적입니다. 기본 메모리는 이 프로젝트와 외부 채팅이 서로의 메모리에 액세스할 수 있다고 적혀 있고, 프로젝트 전용 메모리는 자체 메모리만 쓰며 외부 채팅에 노출되지 않는다고 적혀 있습니다.",
+        "프로젝트 전용 메모리를 고르면 평소 저장해 둔 메모리도 그 프로젝트 채팅에서는 참조하지 않습니다. 같은 프로젝트 안의 다른 대화만 참고하고, 프로젝트 밖 채팅도 이 프로젝트 대화를 끌어 쓰지 못합니다.",
+        "대신 잃는 것도 있습니다. 메뉴와 도움말 모두 프로젝트 전용 메모리에서는 Work 모드를 쓸 수 없다고 안내합니다. 고객별 자료나 개인 고민처럼 섞이면 곤란한 주제에 맞는 선택입니다.",
+        "나중에 바꿀 수도 있습니다. 프로젝트 설정의 메모리에서 다시 고르고 저장하면 되는데, 도움말은 바뀐 설정이 적용되기까지 몇 시간이 걸릴 수 있다고 적어 두었습니다.",
+        "아래 표는 Free, Plus, Pro와 Business 같은 요금제 기준입니다. Enterprise와 Edu는 기본 메모리여도 프로젝트 밖 대화를 참조하지 않고, 밖에서도 프로젝트 대화를 참조하지 못합니다.",
+        "다른 사람과 공유한 프로젝트는 예외입니다. 공유 프로젝트는 자동으로 프로젝트 전용 메모리로 고정되고 기본 메모리로 되돌릴 수 없습니다."
+      ],
+      "table": {
+        "caption": "기본 메모리와 프로젝트 전용 메모리 차이",
+        "headers": [
+          "항목",
+          "기본 메모리",
+          "프로젝트 전용"
+        ],
+        "rows": [
+          [
+            "저장된 메모리",
+            "참조함",
+            "참조 안 함"
+          ],
+          [
+            "같은 프로젝트 대화",
+            "참고함",
+            "참고함"
+          ],
+          [
+            "프로젝트 밖 대화",
+            "서로 참고 가능",
+            "서로 참고 불가"
+          ],
+          [
+            "공유 프로젝트",
+            "고를 수 없음",
+            "자동 적용"
+          ]
+        ]
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "프로젝트 설정의 지침 칸에 규칙을 적어 둡니다",
+      "paragraphs": [
+        "프로젝트를 만들면 이름 아래에 이사 준비의 새 채팅이라는 입력창, 그 아래 채팅과 소스 두 탭이 나옵니다. 오른쪽 위 점 세 개 버튼을 누르면 프로젝트 설정과 프로젝트 고정 두 항목이 보입니다.",
+        "프로젝트 설정 창에는 프로젝트 이름, 지침, 메모리, 스페이스 접근 권한이 차례로 있고 맨 아래에 프로젝트 삭제 버튼이 있습니다. 지침은 접혀 있어서 제목을 한 번 눌러야 입력 칸이 펼쳐집니다.",
+        "지침 칸에는 이사 날짜가 1월 23일 토요일이고, 답은 짧은 체크리스트로 주되 할 일마다 이사 D-며칠인지 앞에 붙여 달라고 적었습니다. 글을 입력하면 아래에 취소와 저장 버튼이 생깁니다.",
+        "도움말 기준으로 프로젝트 지침은 그 프로젝트 안에서만 적용되고, 계정 전체에 걸어 둔 맞춤형 지침보다 우선합니다. 평소 지침과 다른 말투나 형식이 필요한 작업은 프로젝트로 떼어 두면 서로 부딪치지 않습니다.",
+        "프로젝트 전용 메모리로 만든 이 프로젝트에서는 스페이스 접근 권한이 사용 안 함으로 정해져 있었습니다. 설명에는 프로젝트 전용 프로젝트는 내 파일 스페이스에 접근할 수 없다고 나옵니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-instructions.png",
+          "alt": "프로젝트 설정 창의 지침 칸에 이사 날짜와 체크리스트 형식을 적은 글과 취소, 저장 버튼이 보인다",
+          "caption": "지침은 접힌 제목을 눌러 펼친 뒤 적는다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 495,
+          "height": 879
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "자료는 소스 탭에서 파일이나 텍스트로 넣습니다",
+      "paragraphs": [
+        "소스 탭의 소스 추가를 누르면 끌어다 놓는 칸과 업로드, 텍스트 붙여넣기, Google Drive, Slack 네 버튼이 나옵니다. PDF, 스프레드시트, 문서, 이미지를 올리거나 글을 직접 붙여 넣을 수 있습니다.",
+        "텍스트 붙여넣기를 고르면 제목(선택 사항)과 텍스트 두 칸이 나옵니다. 제목에 이사 견적 메모, 본문에 두 업체의 5톤 포장이사 가격과 에어컨 이전 비용, 전입신고와 인터넷 이전 기한을 네 줄로 적었습니다.",
+        "Google Drive와 Slack 링크도 소스로 넣을 수 있지만 앱 연결과 권한 허용이 먼저 필요합니다. 도움말은 비공개 프로젝트에서 소스 추가로 넣도록 안내하고, 이번 시험 프로젝트에서는 두 버튼이 비활성 상태였습니다.",
+        "프로젝트 채팅에서 받은 답 중 다시 쓸 만한 요약이나 초안은 메시지 메뉴의 프로젝트 소스에 추가로 저장할 수 있습니다. 소스 목록에서 파일을 열어 미리 보거나 내려받거나 지울 수도 있습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-text-source.png",
+          "alt": "텍스트 소스 추가 창에 제목 이사 견적 메모와 두 업체 견적, 전입신고와 인터넷 이전 기한 네 줄이 입력되어 있다",
+          "caption": "텍스트 붙여넣기는 제목과 본문 두 칸이다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 495,
+          "height": 640
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "붙여 넣은 글은 txt 파일로 쌓이고 파일 수는 요금제마다 다릅니다",
+      "paragraphs": [
+        "저장하자 소스 목록의 파일 선택 아래에 이사-견적-메모.txt 한 줄이 생겼습니다. 붙여 넣은 글도 제목을 이름으로 쓴 txt 파일로 저장되는 셈이라, 메모장 파일을 따로 만들어 올릴 필요가 없습니다.",
+        "프로젝트 하나에 올릴 수 있는 파일 수는 요금제에 따라 정해져 있습니다. 한 번에 올릴 수 있는 파일은 요금제와 상관없이 10개까지입니다.",
+        "텍스트 소스가 이 한도에 들어가는지는 도움말에 따로 적혀 있지 않습니다. 다만 목록에서 파일로 표시되니, Free처럼 칸이 5개뿐이라면 짧은 메모는 한 소스에 묶어 두는 편이 안전합니다.",
+        "한도가 차면 도움말은 오래되거나 필요 없는 파일을 지우고, 내용을 합치거나 작업을 여러 프로젝트로 나누라고 권합니다. Drive와 Slack 링크에는 업로드 파일과 별개의 한도가 적용됩니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-sources.png",
+          "alt": "프로젝트 소스 탭의 파일 선택 아래에 이사-견적-메모.txt 파일과 12월 16일 날짜가 보인다",
+          "caption": "붙여 넣은 메모가 txt 파일로 올라간 소스 목록",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 538,
+          "height": 531
+        }
+      ],
+      "table": {
+        "caption": "요금제별 프로젝트 파일 수와 공유 인원",
+        "headers": [
+          "요금제",
+          "프로젝트당 파일",
+          "공유 협업자"
+        ],
+        "rows": [
+          [
+            "Free",
+            "5개",
+            "최대 5명"
+          ],
+          [
+            "Go, Plus",
+            "25개",
+            "최대 10명"
+          ],
+          [
+            "Pro",
+            "40개",
+            "최대 100명"
+          ],
+          [
+            "Business, Enterprise, Edu",
+            "40개",
+            "최대 100명"
+          ]
+        ]
+      },
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "프로젝트 안에서 물으면 지침과 소스를 같이 씁니다",
+      "paragraphs": [
+        "준비를 마치고 프로젝트 입력창에 오늘이 12월 16일이라고 알려 준 뒤, 견적 두 곳 중 에어컨 이전까지 합치면 어디가 더 싼지와 남은 할 일을 물었습니다.",
+        "답 첫 줄은 B업체가 에어컨 이전까지 포함하면 7만 원 더 싸다는 결론이었습니다. A업체 118만 원에 에어컨 15만 원을 더한 133만 원과 B업체 126만 원을 표로 나란히 놓았습니다.",
+        "문장 끝에는 이사-견적-메모.txt라는 작은 출처 표시가 붙었습니다. 질문에는 가격을 하나도 적지 않았으니, 소스 탭에 넣은 메모를 읽고 계산한 답입니다.",
+        "체크리스트는 지침대로 D-38부터 시작했습니다. 12월 16일부터 1월 23일까지 38일이 남았다는 계산이 맞았고, 인터넷 이전 신청은 메모대로 1월 16일인 D-7에 들어갔습니다.",
+        "전입신고는 이사 이틀 뒤인 D+2로 잡혔습니다. 메모에 없던 관리사무소 엘리베이터 예약, 도시가스 이전 같은 항목도 채워 넣고, 이런 항목은 일반적인 일정으로 추가했다고 답 끝에 밝혔습니다.",
+        "대화가 끝나자 채팅 제목이 이사 견적 비교와 준비 일정으로 자동으로 붙었고, 프로젝트 첫 화면의 채팅 탭에 날짜와 함께 올라왔습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-answer.png",
+          "alt": "프로젝트 채팅에서 B업체가 7만 원 더 저렴하다는 답과 A업체 133만 원, B업체 126만 원 비교표, 이사까지 38일 남았다는 문장이 보인다",
+          "caption": "가격을 적지 않은 질문에 소스 메모로 계산한 답",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 538,
+          "height": 765
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "기존 채팅은 옮기고 필요 없으면 다시 뺍니다",
+      "paragraphs": [
+        "이미 사이드바에 있는 채팅도 프로젝트로 옮길 수 있습니다. 웹에서는 프로젝트를 열어 둔 채 사이드바의 채팅을 끌어다 놓거나, 채팅 메뉴의 프로젝트로 이동에서 프로젝트를 고르면 됩니다.",
+        "옮긴 채팅에는 그 프로젝트의 지침과 파일이 그대로 적용됩니다. 다시 일반 채팅으로 돌리고 싶으면 채팅 메뉴의 프로젝트에서 제거를 누릅니다.",
+        "GPT로 시작한 채팅은 옮길 수 없고, 메뉴에 프로젝트로 이동이 보이지 않으면 이동할 수 없는 채팅일 수 있습니다. 임시 채팅도 임시 상태 그대로는 프로젝트에 넣을 수 없습니다.",
+        "공부 모드와 예약된 공부 시간은 프로젝트 대화에 적용되지 않습니다. 캔버스, 이미지 생성, 음성, 웹 검색 같은 나머지 도구는 프로젝트 밖과 똑같이 쓸 수 있습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "공유하면 여럿이 같은 자료로 대화합니다",
+      "paragraphs": [
+        "프로젝트 화면 오른쪽 위 공유 버튼으로 다른 사람을 초대할 수 있습니다. 프로젝트 공유는 Free, Go, Plus, Pro, Business, Enterprise, Edu 모두 웹과 모바일 앱에서 쓸 수 있습니다.",
+        "초대받은 사람에게는 채팅 또는 편집 권한을 줍니다. 편집 권한은 지침 수정과 파일 추가, 다른 사람 초대까지 되고, 채팅 권한은 보고 대화하는 데까지입니다. 멤버를 내보내는 일은 소유자만 합니다.",
+        "같은 채팅을 여럿이 동시에 고치는 기능은 없고, 남의 채팅을 분기해 내 대화로 이어 가는 방식입니다. 채팅 하나만 공유 링크로 보내면 받는 사람은 그 채팅만 보고 프로젝트의 파일이나 지침은 못 봅니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "프로젝트를 지우면 안의 채팅과 파일도 함께 사라집니다",
+      "paragraphs": [
+        "시험용 프로젝트는 프로젝트 설정 맨 아래의 프로젝트 삭제로 지웠습니다. 누르면 이 프로젝트를 삭제할까요라는 확인 창이 뜨고, 영구 삭제 버튼을 한 번 더 눌러야 지워집니다.",
+        "창 문구대로 프로젝트 안의 모든 채팅과 파일이 함께 영구 삭제되고 되돌릴 수 없습니다. 남기고 싶은 채팅은 삭제 전에 프로젝트 밖이나 다른 프로젝트로 옮겨 두라는 안내도 같은 창에 있습니다.",
+        "도움말 기준으로 라이브러리나 ChatGPT 스페이스에 따로 저장된 파일은 프로젝트를 지워도 남습니다. 영구 삭제를 누르자 화면은 새 채팅으로 넘어갔고, 사이드바 프로젝트 목록에서도 이사 준비가 빠졌습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-delete.png",
+          "alt": "이 프로젝트를 삭제할까요 확인 창에 모든 채팅과 파일이 영구 삭제된다는 문구와 취소, 영구 삭제 버튼이 보인다",
+          "caption": "삭제 확인 창의 영구 삭제 버튼",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+          "width": 495,
+          "height": 326
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "일반 채팅으로 충분한 일과 프로젝트가 나은 일",
+      "paragraphs": [
+        "한 번 묻고 끝나는 번역이나 짧은 계산은 일반 채팅이 빠릅니다. 프로젝트를 만들고 지침을 적는 데 드는 시간이 질문 하나보다 길어집니다.",
+        "같은 자료를 여러 번 꺼내 보는 일, 말투나 형식을 매번 다시 설명해야 하는 일이라면 프로젝트가 낫습니다. 이사 준비처럼 견적과 기한을 한 번 넣어 두면 다음 질문에서 같은 숫자를 다시 적지 않아도 됩니다.",
+        "메모리를 섞고 싶지 않은 주제는 처음부터 프로젝트 전용 메모리로 만듭니다. 프로젝트 메모리는 개인 메모리처럼 목록으로 볼 수 없어서, 특정 대화를 참고하지 않게 하려면 그 채팅을 지우거나 다른 프로젝트로 옮겨야 합니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI 도움말: ChatGPT의 프로젝트",
+      "url": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+      "description": "만들기, 지침, 소스, 메모리 설정, 공유, 삭제, 요금제별 파일 한도"
+    },
+    {
+      "name": "OpenAI Academy: Using projects in ChatGPT",
+      "url": "https://openai.com/academy/projects",
+      "description": "프로젝트를 쓰기 좋은 작업과 프로젝트 전용 메모리 설명"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ChatGPT의 프로젝트",
+      "url": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+      "type": "공식 문서",
+      "description": "웹과 앱에서 프로젝트를 만들고 관리하는 방법"
+    },
+    {
+      "name": "Using projects in ChatGPT",
+      "url": "https://openai.com/academy/projects",
+      "type": "공식 문서",
+      "description": "프로젝트 활용 사례와 메모리 범위"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "type": "서비스",
+      "description": "로그인 뒤 사이드바의 프로젝트에서 새로 만들기"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "mediaReview": {
+    "checkedAt": "2026-12-16T09:18:31+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with its own ChatGPT screenshot",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-create.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-instructions.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-text-source.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-sources.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-answer.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-delete.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      }
+    ]
+  },
+  "image": "https://bluebworks.com/assets/editorial/chatgpt-project-how-to-thumb.png",
+  "imageSourceUrl": "https://help.openai.com/ko-kr/articles/10169521-projects-in-chatgpt",
+  "imageAlt": "챗GPT 프로젝트 사용법 표지. 오른쪽에 프로젝트 채팅의 견적 비교 답변 화면",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "지침과 소스를 넣은 프로젝트 채팅의 답",
+  "imageWidth": 1600,
+  "imageHeight": 900
+}
