@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:50:00 GMT</lastBuildDate>
     <item>
       <title>챗GPT 프로젝트 사용법, 일반 채팅과 다른 점</title>
       <link>https://bluebworks.com/articles/chatgpt-project-how-to/</link>
@@ -644,7 +644,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/nvidia-motionbricks-soma-2026/</guid>
       <pubDate>Fri, 30 Oct 2026 06:05:38 GMT</pubDate>
       <category>AI 소식</category>
-      <description>모션브릭스(MotionBricks)는 캐릭터 동작 사이 움직임을 만들어 주는 엔비디아의 연구 모델입니다. v0.2.0의 SOMA 사람 동작 모델과 Python 데모, NVIDIA GPU 요구사항과 언리얼 통합 범위, 코드와 모델의 라이선스 차이를 정리했습니다.</description>
+      <description>모션브릭스(MotionBricks)는 캐릭터의 두 동작 사이 움직임을 만들어 주는 엔비디아의 연구 모델입니다. 내 PC에서 돌릴 수 있는지 보는 순서, git lfs pull로 받는 모델 파일 크기, 코드와 모델, 샘플 동작의 이용 조건 차이를 정리했습니다.</description>
     </item>
     <item>
       <title>코파일럿 퓨전 출시: 무료 플랜 범위와 30% 할인 요금</title>
