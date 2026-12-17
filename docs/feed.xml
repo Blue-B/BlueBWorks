@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:18:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:30:00 GMT</lastBuildDate>
     <item>
       <title>챗GPT 프로젝트 사용법, 일반 채팅과 다른 점</title>
       <link>https://bluebworks.com/articles/chatgpt-project-how-to/</link>
@@ -604,7 +604,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/google-genie-4-project-genie-2026/</guid>
       <pubDate>Sat, 31 Oct 2026 16:05:07 GMT</pubDate>
       <category>AI 소식</category>
-      <description>구글 딥마인드가 10월 27일 월드 모델 지니 4를 발표했습니다. 지금은 일부 테스터용 연구 프리뷰이고 다음 차례는 프로젝트 지니를 쓰는 AI 울트라 구독자입니다. 달라진 기능과 한국 요금, 대기자 등록, 현재 프로젝트 지니 사용 순서를 정리했습니다.</description>
+      <description>구글 지니 4는 11월 18일 프로젝트 지니의 AI 울트라 구독자에게, 19일에는 제미나이 API와 AI 스튜디오에 열렸습니다. 계정별로 들어가는 길과 AI 스튜디오 화면, 한국 요금과 초당 API 요금을 정리했습니다.</description>
     </item>
     <item>
       <title>커서 클로드 코드 확장 변조 사고: 2.1.313 설치 여부 확인과 백도어 제거 방법</title>
