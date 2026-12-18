@@ -1,0 +1,289 @@
+{
+  "slug": "gemini-skills-how-to",
+  "title": "제미나이 스킬 사용법, 젬스 대신 만드는 법",
+  "seoTitle": "제미나이 스킬 사용법, 젬스 사라짐 뒤 만들기와 @ 호출",
+  "summary": "개인 계정의 Gems는 스킬로 바뀌었습니다. 맞춤설정의 스킬 탭에서 새로 만들고, 채팅창에 @를 쳐서 불러 쓰는 순서와 파일 한도, 안 되는 기능을 실제 화면으로 봅니다.",
+  "category": "AI 사용법",
+  "announcedAt": "2026-12-18",
+  "publishedAt": "2026-12-18T09:24:27+09:00",
+  "verifiedAt": "2026-12-18T09:24:27+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "제미나이 스킬",
+    "제미나이 스킬 사용법",
+    "제미나이 스킬 만들기",
+    "제미나이 젬스",
+    "제미나이 젬스 사라짐",
+    "Gemini Skills",
+    "SKILL.md"
+  ],
+  "sections": [
+    {
+      "title": "Gem 관리자에 전환 안내만 남았습니다",
+      "paragraphs": [
+        "제미나이 웹에서 Gem 관리자를 열면 맨 위에 Gems가 스킬로 전환되었습니다라는 안내가 먼저 뜹니다. 아래 내 Gems 칸에는 사용 가능한 Gems 없음이라고 나오고, 새 Gem 버튼은 회색으로 눌리지 않습니다.",
+        "안내 문구는 일부 파일이 자동으로 옮겨지지 않았을 수 있으니 스킬을 열어 보라고 하고, 2026년 12월 23일까지 Gems를 열어 남은 파일을 저장할 수 있다고 적어 두었습니다. 지식 파일을 넣어 둔 Gem이 있었다면 이 날짜 전에 한 번 들어가 보는 편이 좋습니다.",
+        "구글 도움말 기준으로 개인 Google 계정은 2026년 11월부터 Gems가 스킬로 바뀌었습니다. Workspace 비즈니스, 엔터프라이즈, 비영리단체 계정은 2027년 3월, Workspace Education 계정은 2027년 6월에 Gem 지원이 끝납니다.",
+        "Gem이 지워질 때 Gem과 지원되는 파일은 스킬로 자동으로 다시 만들어집니다. 남에게 공유했던 Gem도 공유 권한이 새 스킬로 넘어가서 다시 공유할 필요는 없습니다. 남이 나와 공유한 Gem은 스킬 페이지의 전체 목록에 비활성 상태로 들어오고, 알림에서 검토하고 수락하면 됩니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-gems.png",
+          "alt": "Gem 관리자 화면 위에 Gems가 스킬로 전환되었습니다 안내와 12월 23일까지 파일을 저장할 수 있다는 문구, 아래에 회색 새 Gem 버튼과 사용 가능한 Gems 없음이 보인다",
+          "caption": "Gem 관리자 맨 위의 전환 안내와 눌리지 않는 새 Gem 버튼",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/18560919?hl=ko",
+          "width": 538,
+          "height": 938
+        }
+      ],
+      "sourceRefs": [1]
+    },
+    {
+      "title": "스킬은 맞춤설정의 스킬 탭에 모여 있습니다",
+      "paragraphs": [
+        "안내의 스킬 보기를 누르거나 사이드바에서 맞춤설정을 열고 위쪽 스킬 탭을 고르면 스킬 페이지로 갑니다. 맞춤설정이 안 보이면 사이드바의 더보기부터 누릅니다. 탭은 탐색, 커넥터, 스킬 세 개입니다.",
+        "처음 들어간 계정에는 구글이 만들어 둔 스킬 5개가 전체(5개)로 나옵니다. 글쓰기 스타일 맞추기, 에너지 효율 최적화, 다양한 관점 살펴보기, 새로운 아이디어 생성, 회의 준비이고 오른쪽 더하기 버튼으로 내 목록에 넣습니다.",
+        "오른쪽 위 만들기를 누르면 Gemini로 만들기, 수동으로 만들기, 업로드하기 세 가지가 펼쳐집니다. 모바일 폭 화면에서는 만들기 글자 대신 더하기 아이콘으로 바뀌고 메뉴는 같습니다.",
+        "Gemini로 만들기는 채팅으로 원하는 일을 설명하면 제미나이가 스킬을 짜서 저장하는 방식입니다. 수동으로 만들기는 빈 양식을 직접 채우고, 업로드하기는 SKILL.md 파일이나 그 파일이 든 폴더, zip 파일을 올립니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-create-menu.png",
+          "alt": "제미나이 스킬 페이지에 기본 스킬 5개 목록과 더하기 버튼, 위쪽에 Gemini로 만들기, 수동으로 만들기, 업로드하기 메뉴가 열려 있다",
+          "caption": "만들기 메뉴의 세 가지 방법과 기본 스킬 5개",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+          "width": 538,
+          "height": 876
+        }
+      ],
+      "sourceRefs": [2]
+    },
+    {
+      "title": "수동으로 만들기는 이름과 설명, 요청 사항 세 칸입니다",
+      "paragraphs": [
+        "수동으로 만들기를 누르면 이름, 설명, 요청 사항 세 칸만 있는 양식이 열립니다. 위쪽에는 파일 추가와 만들기 버튼이 있습니다. Gem을 만들던 화면보다 칸이 줄었고, 대신 설명 칸의 역할이 커졌습니다.",
+        "이름은 영어 소문자와 하이픈으로 씁니다. 양식의 예시도 meeting-notes-summarizer 꼴이고, 도움말은 Gem 이름을 붙여 넣어도 형식에 맞게 자동으로 바뀐다고 안내합니다. 시험 삼아 receipt-sorter라고 적었습니다.",
+        "설명 칸에는 이 스킬이 무엇을 하는지와 언제 써야 하는지를 같이 적습니다. 제미나이는 켜져 있는 스킬 중 지금 요청과 맞는 것을 알아서 골라 쓰는데, 그 판단에 설명 칸이 쓰입니다. 영수증이나 카드 내역을 정리해 달라고 할 때, 이번 달 지출 정리해 줘 같은 요청에서 쓰라고 적었습니다.",
+        "요청 사항 칸이 Gem의 요청 사항에 해당합니다. 날짜, 가게 이름, 금액을 표로 정리하고 식비, 교통, 쇼핑, 기타로 나눠 합계를 맨 아래에 적고, 금액이 안 보이면 추측하지 말고 확인 필요라고 표시하라고 넣었습니다.",
+        "도움말이 권하는 요령은 세 가지입니다. 스킬을 써야 하는 상황을 구체적으로 적고, 그 작업에만 필요한 규칙으로 짧게 쓰고, 원하는 결과의 예시를 하나 넣으라는 것입니다. 요청 사항 안에서 다른 스킬 이름을 불러 여러 단계를 잇는 것도 됩니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-form.png",
+          "alt": "스킬 수동 만들기 양식에 이름 receipt-sorter, 설명과 요청 사항에 영수증 정리 규칙이 입력되어 있고 위에 파일 추가와 만들기 버튼이 있다",
+          "caption": "이름은 소문자와 하이픈, 설명에는 언제 쓰는지까지 적는다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+          "width": 538,
+          "height": 676
+        }
+      ],
+      "sourceRefs": [2]
+    },
+    {
+      "title": "기본 스킬을 열면 영어로 된 요청 사항이 그대로 보입니다",
+      "paragraphs": [
+        "빈 양식이 막막하면 기본 스킬을 하나 열어 보는 게 빠릅니다. 다양한 관점 살펴보기를 누르면 같은 양식이 열리는데 이름 칸에 get-more-perspectives, 설명 칸에 결정을 내리기 전에 3~5가지 관점을 파악해 볼 수 있습니다가 채워져 있습니다.",
+        "요청 사항은 영어 마크다운입니다. 핵심 원칙, 작업 순서, 출력 형식, 다른 스킬로 넘길 경우, 예시까지 소제목으로 나뉘어 꽤 깁니다. 가상의 자문단 5명이 찬성, 반대, 조건부 중 하나로 입장을 밝히고 요약 표결을 먼저 보여 주라는 식입니다.",
+        "도움말은 이런 기본 스킬을 템플릿으로 보고, 열어서 이름과 설명, 요청 사항을 고친 뒤 만들기를 누르라고 안내합니다. 영어 문장을 다 고칠 필요는 없고, 결과를 한국어로 달라는 한 줄과 내 상황에 맞는 예시만 바꿔도 쓸 만합니다.",
+        "기본 스킬의 구성을 보면 요청 사항을 어디까지 자세히 써도 되는지 감이 옵니다. 언제 질문을 되묻지 말지, 연결된 앱을 못 읽으면 어떻게 할지 같은 예외까지 적혀 있어서, 내 스킬에도 비슷한 예외 한두 줄을 넣어 두면 답이 덜 흔들립니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-template.png",
+          "alt": "기본 스킬 다양한 관점 살펴보기를 연 화면에 이름 get-more-perspectives와 한국어 설명, 영어 마크다운으로 된 요청 사항이 보인다",
+          "caption": "기본 스킬은 이름과 설명, 영어 요청 사항이 채워진 양식으로 열린다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+          "width": 538,
+          "height": 801
+        }
+      ],
+      "sourceRefs": [2]
+    },
+    {
+      "title": "채팅창에서 슬래시 대신 @를 칩니다",
+      "paragraphs": [
+        "도움말에는 채팅창에 슬래시(/)를 입력하고 스킬을 고른다고 적혀 있고, 곧 @로 바뀐다고 덧붙어 있습니다. 실제 웹 채팅창에 슬래시를 넣어 보니 이미 /가 @으로 변경되었습니다, 한곳에서 스킬, 커넥터 등에 액세스하세요라는 안내가 떴습니다.",
+        "@를 치면 위로 목록이 펼쳐집니다. 이번 계정에서는 커넥터 묶음에 Gemini Notebook과 Verify AI, 스타일 묶음에 monochrome, goldenhour, motionblur, bluehour 같은 이미지 스타일이 보였고 맨 아래에 입력하여 더 검색이 있었습니다.",
+        "추가한 스킬이 있으면 같은 목록에서 이름으로 고릅니다. 스킬을 하나도 넣지 않은 계정이라 목록에 스킬 묶음은 없었습니다. 스킬 이름 몇 글자를 이어서 치면 목록이 좁혀집니다.",
+        "꼭 @로 부르지 않아도 됩니다. 제미나이는 켜져 있는 스킬 중 요청과 관련 있는 것을 스스로 적용하고, 한 채팅에서 스킬 여러 개를 함께 쓰기도 합니다. 예를 들어 지출 정리 스킬과 글쓰기 스타일 스킬을 같이 걸어 두면 정리한 표를 내 말투로 요약해 달라는 요청을 한 번에 처리합니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-slash.png",
+          "alt": "제미나이 채팅 입력창에 슬래시를 넣자 위에 /가 @으로 변경되었습니다라는 안내가 뜬 화면",
+          "caption": "슬래시를 치면 @로 바뀌었다는 안내가 뜬다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+          "width": 538,
+          "height": 201
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-mention.png",
+          "alt": "채팅창에 @를 입력하자 커넥터 Gemini Notebook, Verify AI와 스타일 목록, 입력하여 더 검색이 펼쳐진 화면",
+          "caption": "@ 목록에는 커넥터와 스타일, 추가한 스킬이 함께 나온다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+          "width": 538,
+          "height": 583
+        }
+      ],
+      "sourceRefs": [1, 2]
+    },
+    {
+      "title": "Gem과 스킬은 부르는 방식부터 다릅니다",
+      "paragraphs": [
+        "Gem은 목록에서 골라 그 Gem 전용 채팅을 새로 여는 구조였습니다. 스킬은 아무 채팅에서나 끼워 쓰는 부품에 가깝습니다. 탭을 옮기지 않고 지금 대화에 붙이고, 여러 개를 겹쳐 쓰는 쪽으로 바뀐 셈입니다.",
+        "그래서 Gem마다 있던 최근 채팅 페이지가 스킬에는 없습니다. 스킬을 쓴 대화도 일반 채팅처럼 사이드 패널에 그대로 쌓입니다. 특정 스킬로 나눈 대화를 찾으려면 채팅 검색을 써야 합니다.",
+        "아쉬운 점은 도구입니다. 도움말 기준으로 동영상 만들기, 음악 만들기, Canvas, Deep Research, 가이드 학습은 아직 스킬과 같이 쓰지 못합니다. Gem에 Canvas나 Deep Research를 묶어 쓰던 사람은 당분간 스킬 없이 따로 실행해야 합니다.",
+        "스킬 공유와 Google Drive 파일 추가는 스킬 도움말에 방법이 올라와 있지만, 전환 안내 쪽에는 앞으로 몇 주 안에 제공된다고 적혀 있습니다. 메뉴가 안 보이면 조금 기다려야 합니다. 텍스트 파일, PDF, 이미지를 넣은 스킬은 지금도 업로드로 만들 수 있습니다."
+      ],
+      "table": {
+        "caption": "Gem과 스킬 차이",
+        "headers": ["항목", "Gem", "스킬"],
+        "rows": [
+          ["부르는 법", "목록에서 골라 새 채팅", "채팅 중 @, 자동 적용"],
+          ["한 채팅에서", "하나만", "여러 개 함께"],
+          ["최근 채팅 모음", "Gem별 페이지", "없음, 사이드 패널"],
+          ["Canvas, Deep Research", "같이 사용", "아직 안 됨"]
+        ]
+      },
+      "sourceRefs": [1, 2]
+    },
+    {
+      "title": "Gem에 넣어 둔 파일은 직접 내려받아 옮깁니다",
+      "paragraphs": [
+        "자동 전환을 기다리지 않고 Gem을 스킬로 먼저 옮기려면 순서가 정해져 있습니다. 옮길 Gem을 수정 화면으로 열고, 지식에 들어 있는 파일을 하나씩 열어 위쪽 다운로드로 내려받습니다. 한 번에 받는 기능은 없습니다.",
+        "내려받은 파일은 새 폴더에 모읍니다. 폴더 이름은 만들 스킬 이름과 같아야 하고, sample-skill-name처럼 소문자와 하이픈으로 씁니다. 그다음 새 탭에서 스킬 페이지를 열어 수동으로 만들기로 Gem의 이름, 설명, 요청 사항을 그대로 붙여 넣고 만들기를 누릅니다.",
+        "파일까지 붙이려면 한 단계가 더 있습니다. 스킬 목록에서 방금 만든 스킬의 더보기에서 다운로드를 눌러 zip 파일을 받고, 그 안의 SKILL.md를 지식 파일 폴더로 옮깁니다. 다시 더보기의 스킬 바꾸기에서 폴더를 골라 업로드하면 파일이 든 스킬이 됩니다.",
+        "올리는 파일은 모두 합쳐 100MB를 넘을 수 없습니다. docx, pdf, txt, md, csv, xlsx, pptx, jpg, png, json 같은 형식은 되고, 옛 오피스 형식인 doc, xls, ppt와 오디오, 동영상, 압축 파일은 안 됩니다. Gem에 넣은 GitHub 파일도 아직 못 옮깁니다.",
+        "업로드에 넣는 스크립트는 인터넷 접속이 필요한 것이면 안 되고, 외부 사이트에 요청을 보낼 수도 없습니다. 맥에서 만든 폴더라면 업로드 전에 .DS_Store 같은 숨은 파일을 지워야 실패하지 않습니다."
+      ],
+      "sourceRefs": [1, 2]
+    },
+    {
+      "title": "만들기를 눌렀는데 목록에 안 생길 때",
+      "paragraphs": [
+        "이번에 쓴 계정에서는 receipt-sorter 양식을 채우고 만들기를 누르자 버튼이 잠깐 돌다가 양식이 그대로 남았고, 스킬 목록은 계속 전체(5개)였습니다. 짧은 설명으로 한 번 더 눌러도 결과가 같았습니다.",
+        "도움말이 적은 조건은 만 18세 이상이고 Gemini 앱에 로그인한 상태라는 것입니다. 지금은 개인 Google 계정이 먼저이고 직장, 학교 계정은 차례로 열린다고 되어 있으니, 회사 계정으로 들어가 있다면 개인 계정으로 바꿔 보는 게 먼저입니다.",
+        "스킬은 제미나이 모바일 앱, 맥용 Gemini 앱, 웹에서만 씁니다. 파일이나 폴더를 올려서 만드는 업로드는 맥 앱과 웹에서만 됩니다. 휴대폰에서 업로드하기가 안 보이면 웹으로 옮겨서 하면 됩니다.",
+        "Gemini 앱 활동 기록을 꺼 두었어도 스킬 자체는 돌아갑니다. 다만 캘린더나 드라이브 같은 연결된 앱은 활동 기록이 켜져 있어야 해서, 그런 앱을 읽는 스킬은 기록을 끈 상태에서 제대로 동작하지 않습니다."
+      ],
+      "sourceRefs": [2]
+    },
+    {
+      "title": "켜 둔 스킬은 100개까지, 지우면 되돌릴 수 없습니다",
+      "paragraphs": [
+        "스킬은 몇 개든 만들 수 있지만 한 번에 켜 둘 수 있는 건 100개까지입니다. 한도에 닿으면 안 쓰는 스킬을 하나 꺼야 새 스킬을 켤 수 있습니다. 끄는 곳은 스킬을 눌러 연 화면 위쪽 더보기의 비활성화입니다.",
+        "꺼 둔 스킬은 제미나이가 알아서 쓰지 않습니다. 꺼진 스킬을 채팅에서 일부러 부르면 다시 켤지 먼저 묻습니다. 채팅 안에서는 스킬을 켜고 끄거나 지울 수 없고, 이런 관리는 모두 스킬 페이지에서 합니다.",
+        "삭제는 스킬 위에 마우스를 올리고 더보기에서 삭제를 누릅니다. 지우면 되돌릴 수 없고, 남에게 공유한 스킬을 소유자가 지우면 공유받은 사람 쪽에서도 사라집니다. 나중에 쓸지도 모르는 스킬은 지우지 말고 꺼 두는 편이 낫습니다.",
+        "백업이 필요하면 같은 메뉴의 다운로드로 zip 파일을 받아 둡니다. 안에 SKILL.md가 들어 있어 다른 계정에서 업로드하기로 다시 만들 수 있습니다. 드라이브에서 붙인 파일과 노트북은 다운로드에 포함되지 않습니다."
+      ],
+      "sourceRefs": [2]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gemini 앱 고객센터: Gems에서 스킬로의 전환에 관한 정보",
+      "url": "https://support.google.com/gemini/answer/18560919?hl=ko",
+      "description": "계정 종류별 Gem 종료 시기, 자동 전환, Gem을 스킬로 직접 옮기는 순서, 같이 못 쓰는 도구"
+    },
+    {
+      "name": "Gemini 앱 고객센터: Gemini 앱에서 스킬 만들기 및 관리하기",
+      "url": "https://support.google.com/gemini/answer/17094296?hl=ko",
+      "description": "만드는 세 가지 방법, 업로드 형식과 100MB 한도, @ 호출, 비활성화와 삭제, 다운로드"
+    }
+  ],
+  "resources": [
+    {
+      "name": "Gems에서 스킬로의 전환에 관한 정보",
+      "url": "https://support.google.com/gemini/answer/18560919?hl=ko",
+      "type": "공식 문서",
+      "description": "Gem 지식 파일을 스킬로 옮기는 단계별 안내"
+    },
+    {
+      "name": "Gemini 앱에서 스킬 만들기 및 관리하기",
+      "url": "https://support.google.com/gemini/answer/17094296?hl=ko",
+      "type": "공식 문서",
+      "description": "스킬 만들기, 공유, 끄기와 지우기"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://gemini.google.com/",
+      "type": "서비스",
+      "description": "사이드바 맞춤설정의 스킬 탭에서 새로 만들기"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "mediaReview": {
+    "checkedAt": "2026-12-18T09:24:27+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with its own Gemini screenshot",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/18560919?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-gems.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-create-menu.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-form.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-template.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-slash.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-mention.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Gemini account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      }
+    ]
+  },
+  "image": "https://bluebworks.com/assets/editorial/gemini-skills-how-to-thumb.png",
+  "imageSourceUrl": "https://support.google.com/gemini/answer/17094296?hl=ko",
+  "imageAlt": "제미나이 스킬 사용법 표지. 오른쪽에 스킬 수동 만들기 양식 화면",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "이름, 설명, 요청 사항을 채운 스킬 만들기 양식",
+  "imageWidth": 1600,
+  "imageHeight": 900
+}
