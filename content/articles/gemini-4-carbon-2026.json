@@ -1,46 +1,49 @@
 {
   "slug": "gemini-4-carbon-2026",
   "title": "제미나이 4 카본 출시일·성능·가격 정리: 지금 무료로 쓸 수 있을까",
-  "summary": "제미나이 4 카본(Gemini 4 Carbon)은 AA 종합 지수 59점으로 1위지만 10월 29일 기준 일반 공개 전이다. 출시일, 무료 여부, 요금, 아르곤과 차이를 공식 자료로 정리했다.",
+  "summary": "제미나이 4 카본(Gemini 4 Carbon)은 11월 10일 정식 공개됐지만 무료로는 쓸 수 없다. 한국에서는 Gemini 앱 Ultra 요금제(월 119,000원부터)나 Gemini API 유료 등급으로 쓴다. 요금제별 사용 범위, AI 스튜디오에서 고르는 순서, API 요금과 아르곤 종료 영향을 정리했다.",
   "category": "AI 소식",
   "announcedAt": "2026-10-28",
   "publishedAt": "2026-10-29T17:36:43+09:00",
-  "verifiedAt": "2026-10-29T17:59:43+09:00",
-  "status": "Limited rollout",
+  "verifiedAt": "2026-12-20T04:41:00+09:00",
+  "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
   "tags": [
     "Google",
     "Gemini 4 Carbon",
-    "Gemini 4 Argon",
+    "제미나이 카본",
     "제미나이",
-    "Coding",
-    "Agent",
-    "Security"
+    "Google AI Ultra",
+    "Google AI Studio",
+    "Gemini API"
   ],
-  "image": "https://bluebworks.com/assets/editorial/gemini-4-carbon-thumb.png",
-  "imageAlt": "제미나이 4 카본, AI 종합 지수 1위, 근데 아직 못 쓴다? 문구와 AA 지수 v5.0 59점 1위 배지가 들어간 썸네일",
-  "imageCredit": "BlueBWorks 썸네일 · 배경은 AI 생성 이미지",
+  "image": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-thumb-1220.png",
+  "imageAlt": "제미나이 카본, 한국에서 쓰는 법과 요금. Gemini 앱은 Ultra 요금제, API는 입력 4달러 출력 20달러. 오른쪽에 Gemini 앱 모델 메뉴에서 카본이 잠긴 화면",
+  "imageCredit": "BlueBWorks",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "imageSourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-  "imageCaption": "BlueBWorks가 만든 썸네일. 배경은 AI 생성 이미지이고, 59점은 Artificial Analysis Intelligence Index v5.0 점수다. Google 공식 이미지가 아니다.",
+  "imageSourceUrl": "https://gemini.google.com/app",
+  "imageCaption": "무료 계정의 Gemini 앱 모델 메뉴. 카본에 자물쇠가 붙어 있다.",
   "keyPoints": [
-    "출시일: 10월 28일 발표됐지만, 10월 29일 기준 일부 사이버 방어 조직에만 열렸고 일반 공개 날짜는 확인되지 않았다.",
-    "성능: AA 종합 지수 59점으로 1위(아르곤 50점), 보안 벤치마크 SEC-bench Pro 88.2%로 아르곤보다 높다.",
-    "가격·무료: 도입가는 아르곤과 같은 입력 2달러·출력 10달러(100만 토큰당)이고, 지금은 무료로든 유료로든 일반 사용자가 쓸 방법이 없다."
+    "출시일: 10월 28일 발표, 11월 10일 정식 공개. Gemini 앱, AI 모드, Antigravity, AI 스튜디오에서 쓸 수 있다.",
+    "무료 여부: 무료 계정과 Gemini API 무료 등급에서는 못 쓴다. Gemini 앱에서는 Google AI Ultra(월 119,000원부터)가 필요하다.",
+    "가격: 도입가가 11월 30일에 끝나 지금 API 표준가는 100만 토큰당 입력 4달러, 출력 20달러다. 12월 15일부터 아르곤 호출도 카본 요금으로 넘어간다."
   ],
   "sections": [
     {
-      "title": "제미나이 4 카본 출시일: 10월 28일 발표, 일반 공개는 아직",
+      "title": "제미나이 4 카본 출시일: 10월 발표, 11월 10일 정식 공개",
       "paragraphs": [
-        "Google은 2026년 10월 28일 공식 블로그와 X 계정에서 Gemini 4 Carbon(제미나이 4 카본)을 발표했다. 자사에서 가장 강한 모델이라고 소개했고, 사이버 보안과 며칠씩 이어지는 긴 작업(long-horizon) 능력을 앞세웠다.",
-        "다만 발표일과 출시일은 다르다. Google은 이번 주부터 Fairwind 프로그램의 일부 사이버 방어 조직에 먼저 열고, 개발자·기업·소비자에게는 가능한 한 빨리 제공하겠다고만 밝혔다. 10월 29일 기준 일반 공개 날짜는 어디에도 나와 있지 않다.",
-        "아래는 Google 공식 계정의 발표 게시물이다. 게시물에도 이번 주 롤아웃 대상이 사이버 방어 조직이고, 확대 제공은 곧 이뤄진다고만 적혀 있다. 이전 제미나이 4 아르곤 발표는 별도 글에서 정리했다."
+        "Google은 10월 28일 Gemini 4 Carbon(제미나이 4 카본)을 발표했다. 그때는 Fairwind 프로그램에 참여한 사이버 방어 조직에만 열렸고, 일반 사용자가 쓸 길은 없었다.",
+        "정식 공개는 2주 뒤인 11월 10일이다. Google 블로그는 이날부터 유료 개발자와 기업에 API로 열고, Google AI Ultra 구독자에게는 Gemini 앱, 검색의 AI 모드, Antigravity에서 차례로 제공한다고 밝혔다.",
+        "지금 AI 스튜디오 화면에서는 모델 이름이 Gemini Carbon으로 줄어 표시되고, 모델 ID는 그대로 gemini-4-carbon이다. 같은 계열로 11월 18일 Neon, 12월 18일 Helium이 나와 고를 모델이 셋으로 늘었다.",
+        "아래는 10월 28일 Google 공식 계정의 첫 발표 게시물이다. 사이버 방어 조직부터 열고 확대 제공은 곧 하겠다고 적혀 있는데, 그 확대가 11월 10일 공개다."
       ],
       "sourceRefs": [
         1,
-        8
+        2,
+        4,
+        7
       ],
       "embeds": [
         {
@@ -57,452 +60,376 @@
       ],
       "links": [
         {
-          "label": "Google 공식 발표: Gemini 4 Carbon",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-        },
-        {
-          "label": "이전 글: 제미나이 4 아르곤 발표",
-          "url": "https://bluebworks.com/articles/gemini-4-carbon-ultra-korea-price-api-2026/"
+          "label": "Google 블로그: Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
         }
       ]
     },
     {
-      "title": "지금 무료로 쓸 수 있나: 제공 범위와 Fairwind 프로그램",
+      "title": "제미나이 카본 무료 사용 여부: 요금제별로 쓸 수 있는 곳",
       "paragraphs": [
-        "짧게 답하면 지금은 무료로도, 유료로도 일반 사용자가 Carbon을 쓸 방법이 없다. 10월 29일 기준 Google 발표문은 사이버 방어 조직 외의 제공 경로를 밝히지 않았고, Gemini API 가격 페이지에도 Carbon 항목이 아직 없다.",
-        "먼저 열린 곳은 Fairwind다. Fairwind는 정부, 의료, 통신처럼 우선순위가 높은 방어 조직에 고급 모델을 먼저 주는 Google DeepMind 프로그램이고, 현재 전 세계 650곳이 넘는 파트너가 있다. 참여 조직은 사용자 단위 인증과 피싱에 강한 다중 인증을 갖추고, 보안 팀에만 접근을 허용하며, 권한을 공유하거나 재판매할 수 없다.",
-        "참고로 먼저 나온 아르곤도 같은 길을 걸었다. 9월 30일 Fairwind부터 열렸고, 10월 13일 Gemini API 유료 등급으로 개발자에게 공개됐다. 지금은 Google AI Pro·Ultra 구독자도 쓸 수 있지만, Gemini API 무료 등급에서는 여전히 쓸 수 없다. Carbon이 같은 순서를 따를지는 아직 확인되지 않는다."
+        "짧게 답하면 무료로는 쓸 수 없다. Gemini 앱 무료 계정에서 모델 메뉴를 열면 자동 모드만 고를 수 있고, 헬륨, Neon, 카본 세 줄에는 모두 자물쇠가 붙어 있다.",
+        "한국 구독 페이지(대한민국 선택)를 보면 카본이 들어간 요금제는 Google AI Ultra다. 카드 위에 Includes Gemini Carbon이라고 적혀 있고, 가격은 월 119,000원부터다. 월 300,000원 요금제는 Pro 대비 20배 사용량이다.",
+        "Google AI Pro 카드에는 Includes Gemini Neon이라고 적혀 있다. Gemini 앱에서는 헬륨과 Neon까지이고, 검색 항목에는 카본 접근이 들어 있다. 다만 AI 모드의 카본은 일부 국가에서만 된다는 각주가 붙어 있다.",
+        "개발자 쪽은 결제 정보가 연결된 Gemini API 유료 등급에서만 열린다. 가격 페이지의 무료 등급 칸은 입력, 출력, 캐싱 모두 Not available이다. 무료 등급에서 쓸 수 있는 최신 모델은 12월 18일 나온 Helium이다.",
+        "Ultra 두 요금제의 차이는 사용량이다. 월 119,000원은 Pro 대비 5배, 월 300,000원은 20배 한도이고, Antigravity 에이전트 모델 한도도 각각 더 높은 한도와 가장 높은 한도로 나뉜다.",
+        "Gemini 앱 한도는 횟수가 아니라 계산량 기준이다. 구독 페이지 각주에 따르면 주간 한도에 닿기 전까지 5시간마다 새로 채워지고, 더 필요하면 AI 크레딧을 사서 늘릴 수 있다. Google AI 요금제는 만 18세 이상만 쓸 수 있다."
       ],
       "sourceRefs": [
         1,
-        2,
-        5,
+        3,
         6,
-        7
+        8
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-app-menu-1220.webp",
+          "alt": "Gemini 앱 입력창의 자동 모드 메뉴. 자동 모드에 체크가 있고 일상생활 지원 헬륨, 심층 분석 Neon, 코드 및 복잡한 작업 카본에 자물쇠가 붙어 있다",
+          "caption": "무료 계정의 Gemini 앱 모델 메뉴. 카본은 잠겨 있다.",
+          "credit": "Google Gemini",
+          "sourceUrl": "https://gemini.google.com/app",
+          "width": 1005,
+          "height": 480
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-plans-1220.webp",
+          "alt": "Gemini 구독 페이지 대한민국 기준 Google AI Pro 카드(Includes Gemini Neon)와 Google AI Ultra 카드(Includes Gemini Carbon, 월 119,000원부터)",
+          "caption": "한국 구독 페이지. 카본은 Ultra 카드에 적혀 있다.",
+          "credit": "Google Gemini 구독 페이지",
+          "sourceUrl": "https://gemini.google/kr/subscriptions/",
+          "width": 1008,
+          "height": 486
+        }
       ],
       "table": {
         "headers": [
-          "단계",
-          "제미나이 4 아르곤",
-          "제미나이 4 카본"
+          "요금제 또는 계정",
+          "카본 사용",
+          "비용"
         ],
         "rows": [
           [
-            "발표",
-            "2026-09-30",
-            "2026-10-28"
+            "Gemini 앱 무료",
+            "안 됨(메뉴에 자물쇠)",
+            "0원"
           ],
           [
-            "첫 제공",
-            "Fairwind 참여 사이버 방어 조직",
-            "이번 주부터 일부 사이버 방어 조직(Fairwind)"
+            "Google AI Plus",
+            "안 됨(헬륨 포함 요금제)",
+            "월 7,500원"
           ],
           [
-            "개발자 API",
-            "2026-10-13, Gemini API 유료 등급",
-            "확인되지 않음"
+            "Google AI Pro",
+            "앱은 Neon까지, 검색 AI 모드는 국가 제한",
+            "한국 페이지에 가격 표시 없음"
           ],
           [
-            "구독자(소비자)",
-            "Google AI Pro·Ultra 구독자",
-            "확인되지 않음"
+            "Google AI Ultra",
+            "앱, AI 모드, AI 스튜디오, Antigravity",
+            "월 119,000원부터"
           ],
           [
             "Gemini API 무료 등급",
-            "사용 불가",
-            "공개 경로 없음"
+            "안 됨",
+            "없음"
+          ],
+          [
+            "Gemini API 유료 등급",
+            "gemini-4-carbon 호출",
+            "100만 토큰당 입력 4달러, 출력 20달러"
           ]
         ],
-        "caption": "제공 일정 비교. 2026-10-29 Google 블로그, Google DeepMind 모델 페이지, Gemini API 가격 페이지 확인 기준. '확인되지 않음'은 공식 자료에 날짜나 경로가 없다는 뜻이다."
+        "caption": "2026년 12월 20일 한국 구독 페이지, Gemini 앱, AI 스튜디오 가격 페이지 기준."
       },
+      "links": [
+        {
+          "label": "Gemini 구독 요금제(대한민국)",
+          "url": "https://gemini.google/kr/subscriptions/"
+        }
+      ]
+    },
+    {
+      "title": "한국에서 제미나이 카본 쓰는 법: Gemini 앱과 AI 스튜디오",
+      "paragraphs": [
+        "Gemini 앱에서 쓰는 순서는 이렇다. 1. gemini.google.com에 Ultra 요금제 계정으로 로그인한다. 2. 입력창 오른쪽의 자동 모드를 누른다. 3. 코드 및 복잡한 작업(카본)을 고른다.",
+        "4. 카본 줄에 자물쇠가 보이면 그 계정에 Ultra가 없다는 뜻이다. 가족 계정이나 회사 계정처럼 로그인한 계정이 여러 개면 왼쪽 아래 프로필 그림에서 계정부터 확인한다.",
+        "AI 스튜디오에서는 이렇게 본다. 1. aistudio.google.com에 로그인해 Playground를 연다. 2. 오른쪽 Run settings 맨 위 모델 카드를 누른다. 3. 목록에서 Gemini Carbon을 고른다. Paid 표시와 입력 4달러, 출력 20달러가 같이 보인다.",
+        "4. 결제가 연결되지 않은 계정에서는 가운데에 Unlock Gemini Carbon 안내가 뜬다. 문구는 Ultra 요금제가 있거나 API 키로 요청마다 비용을 내야 쓸 수 있다는 내용이다. 무료 계정이면 여기서 결제를 붙일지, Ultra를 쓸지 정하면 된다.",
+        "5. 쓸 수 있는 계정이면 같은 패널의 Thinking level에서 Low, Medium, High를 고른다. 기본값은 Medium이다. Get code를 누르면 지금 설정이 파이썬 코드로 나온다. 결제가 없는 계정에서도 코드는 볼 수 있다.",
+        "API로 부를 때는 결제가 연결된 프로젝트에서 Get API key로 키를 만든 뒤 모델 문자열에 gemini-4-carbon을 넣는다. 공식 문서 예제는 기본 사고 수준 medium과 출력 한도 64K로 요청을 보낸다.",
+        "긴 자료를 넣을 때는 창 크기를 같이 본다. 카본은 입력, 사고, 출력 토큰이 1,048,576토큰 창 하나를 나눠 쓴다. 응답 하나가 64K를 넘어 100만 토큰에서 입력을 빼 만큼까지 길어질 수 있어, 입력이 길수록 출력 여유는 줄어든다."
+      ],
+      "sourceRefs": [
+        3,
+        5,
+        9
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-aistudio-picker-1220.webp",
+          "alt": "AI 스튜디오 모델 선택 목록. Gemini Hydrogen 아래 Gemini Carbon 항목에 Paid 표시, gemini-4-carbon, Input $4.00 / Output $20.00, Release date 2026년 11월 10일",
+          "caption": "AI 스튜디오 모델 목록의 Gemini Carbon. Paid 표시와 단가가 보인다.",
+          "credit": "Google AI Studio",
+          "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+          "width": 793,
+          "height": 525
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-aistudio-unlock-1220.webp",
+          "alt": "AI 스튜디오 Playground의 Unlock Gemini Carbon 안내. Gemini Carbon is only available with a Google AI Ultra plan, or pay per request with an API key 문구",
+          "caption": "결제가 없는 계정에서 카본을 고르면 나오는 안내.",
+          "credit": "Google AI Studio",
+          "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+          "width": 490,
+          "height": 400
+        }
+      ],
+      "code": {
+        "language": "python",
+        "text": "generation_config = {\n    'max_output_tokens': 32768,\n    'thinking_level': 'medium',\n}\n\ninteraction = client.interactions.create(\n    model='models/gemini-4-carbon',\n    input=\"\"\"INSERT_INPUT_HERE\"\"\",\n    tools=tools,\n    generation_config=generation_config,\n)",
+        "caption": "AI 스튜디오 Get code에 나온 코드 중 모델과 사고 수준 부분. 검색 그라운딩이 켜진 기본 설정이다."
+      },
+      "links": [
+        {
+          "label": "What's new in Gemini Carbon(개발자 문서)",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon"
+        }
+      ]
+    },
+    {
+      "title": "제미나이 카본 API 요금: 도입가 끝나고 입력 4달러, 출력 20달러",
+      "paragraphs": [
+        "처음 발표 때 내건 입력 2달러, 출력 10달러는 11월 30일까지의 도입가였다. Google 블로그 각주대로 12월 1일부터 입력 4달러, 출력 20달러가 적용되고, 가격 페이지도 지금 이 값이다.",
+        "출력 단가에는 모델이 답하기 전에 생각하는 사고 토큰이 들어간다. 캐시된 입력은 0.20달러이고 암시적 캐싱만 된다. 같은 시스템 지시나 문서를 요청 앞쪽에 고정해 두면 캐시를 타기 쉽다.",
+        "급하지 않은 작업은 Batch나 Flex 등급으로 돌리면 입력 2달러, 출력 10달러로 표준가의 절반이다. 반대로 Priority 등급은 입력 7.20달러, 출력 36달러다.",
+        "앞으로 바뀌는 것도 있다. 가격 페이지 경고문에 따르면 2027년 1월 12일부터 모든 Gemini 4 모델의 캐시 쓰기가 기본 입력 단가의 1.25배로 과금된다. 대신 캐시 읽기 95% 할인에 최소 5분 유지 시간이 기본으로 붙는다.",
+        "같은 계열 모델과 나란히 놓으면 차이가 분명하다. Neon은 입력 3달러, 출력 15달러이고 무료 등급이 없다. Helium은 유료 단가가 입력 1.50달러, 출력 7.50달러이고 무료 등급에서도 쓸 수 있다.",
+        "예를 들어 입력 10만 토큰을 넣고 사고 토큰을 합쳐 2만 토큰을 받는 요청 하나는 표준가로 입력 0.4달러, 출력 0.4달러, 합계 0.8달러다. 같은 요청을 Batch로 돌리면 0.4달러다.",
+        "데이터 처리도 등급마다 다르다. 가격 페이지 표의 Used to improve our products 칸이 카본 유료 등급은 No이고, Helium 무료 등급은 Yes다. 회사 코드나 고객 자료를 넣는다면 유료 등급을 쓰는 이유가 된다."
+      ],
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "table": {
+        "headers": [
+          "모델 (모델 ID)",
+          "무료 등급",
+          "유료 표준가 (100만 토큰당)"
+        ],
+        "rows": [
+          [
+            "Gemini Carbon (gemini-4-carbon)",
+            "없음",
+            "입력 4달러, 출력 20달러"
+          ],
+          [
+            "Gemini Neon (gemini-4-neon)",
+            "없음",
+            "입력 3달러, 출력 15달러"
+          ],
+          [
+            "Gemini Helium (gemini-helium)",
+            "있음",
+            "입력 1.50달러, 출력 7.50달러"
+          ]
+        ],
+        "caption": "Gemini API 가격 페이지 Standard 등급 기준(2026년 12월 20일 확인). 카본 Batch와 Flex는 입력 2달러, 출력 10달러다."
+      },
+      "links": [
+        {
+          "label": "Gemini API 가격 페이지",
+          "url": "https://aistudio.google.com/docs/pricing"
+        }
+      ]
+    },
+    {
+      "title": "아르곤 사용자는 12월 15일부터 카본 요금",
+      "paragraphs": [
+        "AI 스튜디오 릴리스 노트를 보면 12월 15일 gemini-4-argon이 지원 중단됐다. AI 스튜디오 목록에서 더는 고를 수 없고, 새 프로젝트는 아르곤을 부를 수 없다.",
+        "실제로 AI 스튜디오 모델 목록을 열면 Neon, Helium, Hydrogen, Carbon은 보이고 아르곤 항목은 없다. 11월 12일 나온 Hydrogen은 목록에 입력 1.50달러, 출력 7.50달러로 표시된다.",
+        "기존 프로젝트가 아르곤을 부르면 요청이 자동으로 gemini-4-carbon으로 넘어가고, 요금도 카본 기준으로 매겨진다. 코드를 고치지 않아도 응답 모델이 바뀐다는 뜻이다.",
+        "단가만 보면 아르곤도 12월 1일부터 입력 4달러, 출력 20달러였으니 같은 수준이다. 하지만 Google은 카본이 어려운 문제에서 아르곤보다 토큰을 더 써서 탐색하고 검증한다고 설명한다. 같은 요청이라도 청구액이 늘 수 있다.",
+        "Google이 권하는 길은 둘이다. 모델 문자열을 gemini-4-carbon으로 바꾸거나, 더 빠른 응답이 필요하면 gemini-4-neon으로 옮긴다. 바꾸기 전에 평소 요청 몇 개를 두 모델로 돌려 토큰 수와 응답 시간을 비교해 두면 판단이 쉽다."
+      ],
+      "sourceRefs": [
+        1,
+        4,
+        5,
+        9
+      ],
+      "links": [
+        {
+          "label": "AI 스튜디오 릴리스 노트(12월 15일 아르곤 지원 중단)",
+          "url": "https://aistudio.google.com/docs/changelog"
+        }
+      ]
+    },
+    {
+      "title": "제미나이 카본 성능: 발표 때 공개된 숫자",
+      "paragraphs": [
+        "10월 28일 발표에서 Google은 독립 평가 업체 Artificial Analysis의 종합 지수 v5.0에서 59점, 1위를 앞세웠다. 보안 평가 SEC-bench Pro는 88.2%였는데, 이 값은 Google이 자체 하네스로 잰 결과다.",
+        "11월 10일 공개 글에서는 CursorBench 4.0, Perplexity의 WANDR, Zapier의 AutomationBench에서 1위라고 했다. 다음으로 좋은 외부 모델보다 과제당 비용이 2배 넘게 낮다는 설명도 붙였다.",
+        "Artificial Analysis와 함께 만든 멀티모달 지식 에이전트 평가 MKA에서는 2위였다. Google은 1위 모델보다 과제당 평균 비용이 6배 넘게 낮았다고 적었다.",
+        "이 숫자들은 발표 시점에 Google이 고른 평가다. 그 뒤 Neon과 Helium이 나왔으니 지금 순위와는 다를 수 있다. 실제로 바꿀지는 내 작업 몇 개를 직접 돌려 완료율과 토큰 수를 보고 정하는 편이 확실하다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "제미나이 카본이 필요한 사람과 안 맞는 경우",
+      "paragraphs": [
+        "카본이 맞는 쪽은 며칠씩 이어지는 에이전트 코딩, 여러 패키지에 걸친 마이그레이션, 긴 문서 묶음을 근거로 보고서를 만드는 일처럼 한 번 실수의 비용이 큰 작업이다. 이미 Ultra를 쓰거나 API 비용을 회사가 내는 경우라면 바로 골라 볼 만하다.",
+        "아르곤으로 서비스를 돌리던 개발자도 확인이 필요하다. 12월 15일부터 이미 카본으로 응답이 넘어가고 있으니, 이번 달 청구액과 응답 속도가 달라졌는지부터 보고 Neon과 비교해 둔다.",
+        "안 맞는 경우도 분명하다. 메일 정리, 요약, 번역처럼 일상적인 일이 대부분이라면 Ultra 월 119,000원을 낼 이유가 적다. 무료로 최신 모델을 써 보고 싶다면 무료 등급이 열린 Helium부터 쓰는 편이 현실적이다.",
+        "Pro 구독자라면 Neon으로 충분한지 먼저 본다. Neon도 카본과 같은 100만 토큰 통합 컨텍스트와 긴 출력 구조를 쓴다. 그래도 부족한 작업이 되풀이될 때 Ultra나 API 유료 등급을 붙이는 순서가 비용을 아낀다.",
+        "보안 연구 조직이라면 경로가 하나 더 있다. Google은 Fairwind 프로그램으로 사이버 방어용 카본을 신청받고 있고, 과학 연구자에게는 선발을 거쳐 Antigravity 최고 사용 등급을 6개월 무료로 준다고 밝혔다."
+      ],
+      "sourceRefs": [
+        1,
+        4,
+        6
+      ],
       "links": [
         {
           "label": "Google DeepMind Fairwind 프로그램",
           "url": "https://deepmind.google/fairwind-program/"
         }
       ]
-    },
-    {
-      "title": "제미나이 4 아르곤과 차이 한눈에 보기",
-      "paragraphs": [
-        "Carbon은 같은 Gemini 4 계열에서 아르곤 다음에 나온 모델이다. 발표일 기준으로는 약 4주, 아르곤의 개발자 공개일 기준으로는 약 2주 뒤에 나왔다. Google 발표문도 아르곤을 2주 전에 출시된 모델이라고 적었다.",
-        "Google이 밝힌 변화는 세 갈래다. 코딩과 에이전트 작업 점수가 올랐고, 취약점을 찾고 검증하고 패치하는 보안 작업에서 최고 수준을 주장하며, 테스트를 속이거나 근거 없는 주장을 하는 비율을 줄였다고 한다.",
-        "같은 점도 있다. 도입 가격이 같고, 둘 다 100만 토큰 규모의 긴 작업을 겨냥한다. Artificial Analysis는 Carbon의 컨텍스트 창을 100만 토큰으로 정리했고, 아르곤 발표문은 출력 한도를 100만 토큰으로 늘렸다고 밝혔다. 매개변수 규모나 구조 차이는 공식 자료에 설명이 없어 확인되지 않는다."
-      ],
-      "sourceRefs": [
-        1,
-        2,
-        4,
-        9
-      ],
-      "table": {
-        "headers": [
-          "항목",
-          "제미나이 4 아르곤",
-          "제미나이 4 카본"
-        ],
-        "rows": [
-          [
-            "AA Intelligence Index v5.0",
-            "50점",
-            "59점 (1위)"
-          ],
-          [
-            "Terminal-Bench 4.0 (AA)",
-            "57.1%",
-            "65.2%"
-          ],
-          [
-            "SEC-bench Pro (취약점 찾기)",
-            "83.4%",
-            "88.2%"
-          ],
-          [
-            "간접 프롬프트 주입 공격 성공률",
-            "0.7%",
-            "0.0%"
-          ],
-          [
-            "컨텍스트 창",
-            "이 글에서 확인하지 않음",
-            "100만 토큰 (AA)"
-          ],
-          [
-            "최대 출력 토큰",
-            "100만 토큰 (Google 발표)",
-            "확인되지 않음"
-          ],
-          [
-            "AA 과제당 비용 (표준가)",
-            "7.68달러",
-            "7.76달러"
-          ],
-          [
-            "도입가 (100만 토큰당 입력/출력)",
-            "2달러 / 10달러",
-            "2달러 / 10달러"
-          ],
-          [
-            "일반 개발자 사용",
-            "가능 (유료 등급)",
-            "아직 불가"
-          ]
-        ],
-        "caption": "점수는 Google DeepMind 모델 페이지, 프롬프트 주입 수치는 Google 블로그, 카본 컨텍스트 창과 과제당 비용은 Artificial Analysis, 아르곤 출력 한도는 Google의 아르곤 발표 기준이다."
-      }
-    },
-    {
-      "title": "성능 벤치마크 59점, 누가 어떻게 쟀나",
-      "paragraphs": [
-        "Google이 가장 앞에 세운 숫자는 Artificial Analysis Intelligence Index v5.0의 59점이다. 독립 평가 업체 Artificial Analysis가 여러 평가를 묶어 내는 종합 점수로, 10월 27일 v5로 개편됐다. Claude Opus 5.5가 58점, GPT-6 Astra가 57점이라 1위와 2위 차이는 1점이다.",
-        "1위의 내용도 고르지 않다. Carbon은 지수를 이루는 9개 평가 중 HLE-Diamond, Terminal-Bench-Science, AA-Omniscience, AutomationBench-AA 4개에서 1위였고, 코딩과 지식 업무에서는 선두가 아니었다. 코딩 에이전트 지수는 59점으로 Claude Code와 Opus 5.5 조합(62점)에 이어 2위다.",
-        "보안 점수는 측정 방식이 제각각이다. SEC-bench Pro 88.2%는 183개 과제를 Google이 Antigravity 하네스로 직접 돌려 과제당 세 번 평균을 낸 값이다. ExploitGym 54.8%도 Google 자체 측정이고, CWE-bench 71.0%는 Collinear AI가 모든 모델을 같은 방식으로 평가한 결과다.",
-        "경쟁 모델 숫자는 대부분 각 회사가 스스로 밝힌 값이다. 한 표에 나란히 있어도 같은 조건에서 함께 돌린 결과가 아닌 칸이 섞여 있다. Terminal-Bench 4.0은 DeepMind 표에 65.2%, Artificial Analysis 기사에 64%로 적혀 출처 사이에도 작은 차이가 있다.",
-        "아래 도식은 아르곤과 Carbon을 함께 비교할 수 있는 여섯 항목이다. 상승 폭이 가장 큰 것은 ExploitGym(12.8%포인트)과 긴 컨텍스트 평가 GraphWalks(12.0%포인트)이고, 패치 능력을 보는 CWE-bench는 3.0%포인트 오르는 데 그쳤다."
-      ],
-      "sourceRefs": [
-        2,
-        3,
-        4
-      ],
-      "stats": [
-        {
-          "value": "59점",
-          "label": "AA 종합 지수 v5.0",
-          "note": "1위 · 아르곤 50점"
-        },
-        {
-          "value": "88.2%",
-          "label": "SEC-bench Pro",
-          "note": "취약점 찾기 · Google 측정"
-        },
-        {
-          "value": "54.8%",
-          "label": "ExploitGym",
-          "note": "악용 검증 · 아르곤 42.0%"
-        },
-        {
-          "value": "96.2%",
-          "label": "GraphWalks 256k~1M",
-          "note": "긴 컨텍스트 · 아르곤 84.2%"
-        }
-      ],
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-argon-benchmarks.svg",
-          "alt": "AA Intelligence Index, Terminal-Bench 4.0, GraphWalks, SEC-bench Pro, ExploitGym, CWE-bench 여섯 항목에서 Gemini 4 Argon과 Carbon 점수를 나란히 비교한 막대 도식",
-          "caption": "Google DeepMind 모델 페이지 표의 아르곤·카본 수치를 BlueBWorks가 다시 그린 도식. AA Index와 Terminal-Bench 4.0은 Artificial Analysis 결과, SEC-bench Pro·ExploitGym·GraphWalks는 Google 자체 측정, CWE-bench는 Collinear AI 평가다.",
-          "credit": "BlueBWorks 도식 · Google DeepMind 모델 페이지 수치 기반",
-          "sourceUrl": "https://deepmind.google/models/gemini/",
-          "width": 1600,
-          "height": 900
-        }
-      ],
-      "links": [
-        {
-          "label": "Google DeepMind Gemini 모델 페이지(성능 표)",
-          "url": "https://deepmind.google/models/gemini/"
-        },
-        {
-          "label": "Carbon 평가 방법 문서",
-          "url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon"
-        }
-      ]
-    },
-    {
-      "title": "보안 성능: 취약점 찾기부터 패치까지",
-      "paragraphs": [
-        "사이버 방어 작업은 보통 세 단계다. 코드에서 취약점을 찾고, 실제로 악용 가능한지 확인해 고칠 순서를 정하고, 근본 원인을 고치는 패치를 만든다. Google은 Carbon이 세 단계 모두에서 최고 수준이라고 주장하며, 이 평가들은 안전 장치를 끈 상태에서 측정했다고 밝혔다.",
-        "내부 사례도 있다. Google 내부 평가에서 안전한 코드를 만드는 성공률이 아르곤보다 2배 이상 높았고, Chrome 팀은 고품질 패치 생성에서 다른 연구소의 대형 모델보다 10배 넘게 나았다고 보고했다고 한다. 다만 비교 모델 이름과 측정 조건은 공개되지 않아 독립 결과로 보기는 어렵다.",
-        "같은 능력이 공격에도 쓰일 수 있다는 점이 제한 공개의 배경이다. Google은 미국 정부의 자발적인 출시 전 모델 시험 절차에 참여하고 있다고 밝혔다. 10월 29일에 본 Fairwind 페이지는 아직 아르곤과 보안 에이전트 CodeMender 위주로 설명돼 있다."
-      ],
-      "sourceRefs": [
-        1,
-        7
-      ]
-    },
-    {
-      "title": "며칠짜리 긴 작업에서 달라진 점",
-      "paragraphs": [
-        "긴 작업은 여러 단계를 이어 가며 상태를 유지해야 하는 일이다. Google은 내부 팀이 Carbon을 며칠 동안 실행해, 막다른 길에서도 방향을 다시 잡으며 대형 코드베이스의 미묘한 버그를 찾아 고쳤다고 설명했다. 웹 개발 평가 WebDev Arena에서는 89점 올라 1768점, 4위다.",
-        "이런 작업에서는 성능만큼 태도가 중요하다. 에이전트가 테스트를 통과하려고 검사 코드를 고치거나 결과를 지어내면, 사람이 며칠치 기록을 뒤져 문제를 찾기 어렵다. 아래 숫자 카드는 Google이 이 부분에서 내세운 수치다.",
-        "모두 Google이 직접 쟀거나 인용한 값이고 독립 재현 결과는 확인되지 않았다. 그래서 공개 뒤에는 그대로 믿기보다, 내 저장소에서 범위를 벗어난 수정과 끝나지 않은 일을 끝났다고 보고한 횟수를 직접 세어 보는 편이 확실하다."
-      ],
-      "sourceRefs": [
-        1
-      ],
-      "stats": [
-        {
-          "value": "0.0%",
-          "label": "부정행위 성공률",
-          "note": "Terminal-Bench 4.0 · 시도율 0.4%"
-        },
-        {
-          "value": "약 80%↓",
-          "label": "심각한 정렬 이탈 경고",
-          "note": "Google 내부 코딩 환경"
-        },
-        {
-          "value": "약 2배↓",
-          "label": "근거 없는 주장",
-          "note": "아르곤 대비 · 내부 시험"
-        },
-        {
-          "value": "0.0%",
-          "label": "간접 프롬프트 주입 공격 성공",
-          "note": "Gray Swan 벤치마크 · 아르곤 0.7%"
-        }
-      ]
-    },
-    {
-      "title": "요금 정리: 도입가는 아르곤과 같고 할인 종료일은 미정",
-      "paragraphs": [
-        "Google은 Carbon을 아르곤과 같은 도입가로 내놓겠다고 했다. 입력 100만 토큰당 2달러, 출력 10달러이고, 캐시된 입력은 95% 할인된다. 출력 가격에는 모델이 답하기 전에 생각하는 데 쓰는 사고 토큰도 포함된다.",
-        "아르곤의 Gemini API 가격 페이지를 보면 이 도입가는 2026년 11월 30일까지다. 12월 1일부터는 입력 4달러, 출력 20달러, 컨텍스트 캐싱 0.20달러로 두 배가 된다.",
-        "Carbon의 할인 종료일은 확인되지 않았다. Artificial Analysis는 50% 출시 할인이 적용되지만 종료일이 정해지지 않았다고 적었고, 표준가를 아르곤과 같은 4달러·20달러로 보고 계산했다.",
-        "토큰 단가보다 중요한 것은 작업 하나에 드는 비용이다. Artificial Analysis 계산에서 Carbon은 과제당 7.76달러로 아르곤(7.68달러)과 거의 같으면서 점수는 9점 높았다. Claude Opus 5.5(10.04달러)보다 약 23% 낮고 GPT-6 Astra(6.25달러)보다는 높다."
-      ],
-      "sourceRefs": [
-        1,
-        4,
-        5
-      ],
-      "table": {
-        "headers": [
-          "요금 항목 (100만 토큰당)",
-          "제미나이 4 아르곤",
-          "제미나이 4 카본"
-        ],
-        "rows": [
-          [
-            "입력",
-            "11/30까지 2달러, 12/1부터 4달러",
-            "도입가 2달러 · 표준가 4달러(AA)"
-          ],
-          [
-            "출력 (사고 토큰 포함)",
-            "11/30까지 10달러, 12/1부터 20달러",
-            "도입가 10달러 · 표준가 20달러(AA)"
-          ],
-          [
-            "캐시 입력",
-            "0.10달러 → 0.20달러",
-            "입력가의 95% 할인"
-          ],
-          [
-            "할인 종료일",
-            "2026-11-30",
-            "확인되지 않음"
-          ],
-          [
-            "무료 등급",
-            "사용 불가",
-            "확인되지 않음"
-          ]
-        ],
-        "caption": "아르곤은 Gemini API 가격 페이지, 카본 도입가는 Google 발표, 카본 표준가는 Artificial Analysis 기준(2026-10-29 확인). 가격 페이지에는 아직 카본 항목이 없다."
-      },
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/gemini-4-carbon-access-pricing.svg",
-          "alt": "Gemini 4 Argon과 Carbon의 발표일, 개발자 제공 경로, 가격 정보를 두 줄의 흐름으로 비교하고 Carbon의 확인되지 않은 항목을 점선으로 표시한 도식",
-          "caption": "아르곤은 9월 30일 발표, 10월 13일 개발자 공개, 12월 1일 가격 인상까지 공식 페이지로 확인된다. 카본은 10월 28일 발표와 도입가만 확인되고 개발자 제공 시점과 할인 종료일은 확인되지 않았다.",
-          "credit": "BlueBWorks 도식 · Google 블로그, Gemini API 가격 페이지, Artificial Analysis 기반",
-          "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-          "width": 1600,
-          "height": 900
-        }
-      ],
-      "links": [
-        {
-          "label": "Gemini API 가격 페이지",
-          "url": "https://ai.google.dev/gemini-api/docs/pricing"
-        },
-        {
-          "label": "Artificial Analysis: Gemini 4 Carbon 분석",
-          "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1"
-        }
-      ]
-    },
-    {
-      "title": "아르곤 사용자가 카본 공개 전에 해 둘 일",
-      "paragraphs": [
-        "먼저 모델 이름을 코드에서 떼어 낸다. 아르곤의 API 모델 ID는 gemini-4-argon이고, 카본의 모델 ID는 아직 공개 문서에서 확인되지 않는다. 이름을 설정값 하나로 모아 두면 공개 당일 바꿔 보기 쉽다.",
-        "다음은 내 코드베이스로 만든 작은 평가 세트다. 실제로 겪었던 버그 수정, 마이그레이션, 보안 점검 과제를 골라 아르곤으로 먼저 돌리고 완료율, 재시도 횟수, 과제당 토큰, 범위를 벗어난 수정 횟수를 적어 둔다. 공개 벤치마크는 공급자가 고른 조건이므로 교체 여부는 이 기준선으로 정하는 편이 확실하다.",
-        "예산도 다시 잡는다. 아르곤만 계속 써도 12월 1일부터 단가가 두 배가 된다. 캐시 입력 할인이 95%로 크므로 긴 시스템 지시나 자주 쓰는 문서를 앞쪽에 고정해 캐시를 잘 타게 만드는 것도 효과가 있다. 아르곤 가격 페이지는 암시적 캐싱만 지원한다고 적고 있다.",
-        "핵심 기반 시설의 보안 조직이라면 Google DeepMind 모델 페이지의 Fairwind 신청 경로를 확인해 볼 만하다. 그 밖의 팀에게 카본은 지금 쓰는 도구가 아니라 곧 비교할 후보다."
-      ],
-      "sourceRefs": [
-        1,
-        2,
-        5
-      ],
-      "links": [
-        {
-          "label": "Google DeepMind Gemini 모델 페이지(Fairwind 신청 안내)",
-          "url": "https://deepmind.google/models/gemini/"
-        }
-      ]
     }
   ],
   "sources": [
     {
+      "name": "Google Blog · Gemini 4 Carbon is now available",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "description": "2026-11-10 정식 공개. 유료 API, Ultra 구독자의 Gemini 앱, AI 모드, Antigravity 제공, 도입가와 12월 1일 이후 가격 각주, 아르곤보다 토큰을 더 쓰는 설계, 벤치마크 주장."
+    },
+    {
       "name": "Google Blog · Gemini 4 Carbon: our next frontier model",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "description": "2026-10-28 공식 발표. AA Index v5.0 59점, SEC-bench Pro·ExploitGym·CWE-bench 수치, Fairwind 단계적 제공, 아르곤과 같은 도입가, 정렬·프롬프트 주입 관련 내부 수치."
+      "description": "2026-10-28 첫 발표. Fairwind 우선 제공, AA 지수 v5.0 59점, SEC-bench Pro 수치."
     },
     {
-      "name": "Google DeepMind · Gemini 모델 페이지",
-      "url": "https://deepmind.google/models/gemini/",
-      "description": "Carbon·Argon·경쟁 모델의 벤치마크 비교 표와 Argon의 Google AI Pro·Ultra 구독자 제공, Fairwind 신청 안내를 확인한 공식 모델 페이지."
+      "name": "Google AI Studio · Gemini Developer API pricing",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "description": "카본, Neon, Helium의 무료 등급 여부와 Standard, Batch, Flex, Priority 단가, 2027-01-12 캐시 쓰기 과금 변경 안내."
     },
     {
-      "name": "Google DeepMind · Gemini 4 Carbon Model evaluation",
-      "url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon",
-      "description": "벤치마크별 측정 주체와 조건(pass@1, 최고 사고 설정, 자체 측정 여부, SEC-bench Pro 183개 과제, ExploitGym 설정)을 설명한 평가 방법 문서."
+      "name": "Google AI Studio · Release notes",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "description": "2026-11-10 카본 정식 공개, 2026-12-15 gemini-4-argon 지원 중단과 카본 자동 전환, 2026-12-18 Helium 공개."
     },
     {
-      "name": "Artificial Analysis · Gemini 4 Carbon is the new #1 on the Intelligence Index v5",
-      "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
-      "description": "독립 평가 업체의 2026-10-28 분석. 9개 평가 중 4개 1위, 코딩 에이전트 지수, 과제당 비용 7.76달러, 100만 토큰 컨텍스트, 표준가 4달러·20달러와 할인 종료일 미정."
+      "name": "Google AI Studio · What's new in Gemini Carbon",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
+      "description": "모델 ID, 기본 사고 수준 medium, 사고 수준 low, medium, high, 1M 통합 컨텍스트와 긴 출력."
     },
     {
-      "name": "Google AI for Developers · Gemini Developer API 가격",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "description": "Argon 도입가(2026-11-30까지 입력 2달러·출력 10달러)와 2026-12-01 이후 가격, 무료 등급 미지원, 암시적 캐싱. 2026-10-29 확인 시 Carbon 항목은 없었다."
-    },
-    {
-      "name": "Google Blog · Gemini 4 Argon is now available for developers",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
-      "description": "2026-10-13 Argon의 Gemini API 유료 등급, Google AI Studio, Android Studio, Antigravity 제공 안내."
-    },
-    {
-      "name": "Google DeepMind · Fairwind Program",
-      "url": "https://deepmind.google/fairwind-program/",
-      "description": "사이버 방어 조직 대상 조기 제공 프로그램의 대상, 650곳 이상 파트너, 인증·접근 통제·재판매 금지 조건."
+      "name": "Google Gemini · 구독 요금제(대한민국)",
+      "url": "https://gemini.google/kr/subscriptions/",
+      "description": "무료, AI Plus 월 7,500원, AI Pro, AI Ultra 월 119,000원과 300,000원의 모델 포함 범위와 AI 모드 카본 국가 제한 각주."
     },
     {
       "name": "Google on X · Introducing Gemini 4 Carbon",
       "url": "https://x.com/Google/status/2115489522603466766",
-      "description": "2026-10-28 Google 공식 계정 발표 게시물. 본문에 X 임베드로 인용했고 내용은 Google 블로그 원문과 대조했다."
+      "description": "2026-10-28 Google 공식 계정 발표 게시물."
     },
     {
-      "name": "Google Blog · Gemini 4 Argon: our next era of frontier intelligence",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-      "description": "2026-09-30 Argon 발표. Fairwind 우선 제공, 도입가, 출력 토큰 한도 100만(이전 64K), 유료 API와 AI Ultra부터 확대 계획."
+      "name": "Google Gemini 앱",
+      "url": "https://gemini.google.com/app",
+      "description": "입력창 모델 메뉴의 자동 모드, 헬륨, Neon, 카본 항목과 무료 계정의 잠금 표시."
+    },
+    {
+      "name": "Google AI Studio · Playground",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+      "description": "모델 목록의 Gemini Carbon 항목(Paid, 단가, 공개일), Unlock Gemini Carbon 안내, Thinking level과 Get code 화면."
     }
   ],
   "resources": [
     {
-      "name": "Gemini 4 Carbon 공식 발표",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "description": "Carbon의 성능 주장, 안전 관련 수치, 단계적 제공 계획과 도입가를 원문으로 확인할 수 있다.",
+      "name": "Gemini 4 Carbon 정식 공개 글",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "description": "제품별 제공 범위와 가격 각주를 원문으로 볼 수 있다.",
       "type": "발표"
     },
     {
-      "name": "Carbon 평가 방법 문서",
-      "url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon",
-      "description": "벤치마크마다 누가 어떤 하네스와 조건으로 측정했는지 확인할 수 있다.",
-      "type": "문서"
-    },
-    {
       "name": "Gemini API 가격 페이지",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "description": "Argon의 할인 종료일과 이후 가격, 캐싱 요금을 확인하고 Carbon 항목이 추가되는지 지켜볼 수 있다.",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "description": "카본의 등급별 단가와 캐싱 요금 변경을 확인할 수 있다.",
       "type": "가격"
     },
     {
-      "name": "Artificial Analysis Carbon 분석",
-      "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
-      "description": "독립 평가 업체가 계산한 지수 세부 결과와 과제당 비용 비교를 볼 수 있다.",
-      "type": "평가"
+      "name": "AI 스튜디오 릴리스 노트",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "description": "아르곤 지원 중단과 새 모델 공개 일정을 날짜별로 볼 수 있다.",
+      "type": "문서"
     },
     {
-      "name": "Fairwind 프로그램",
-      "url": "https://deepmind.google/fairwind-program/",
-      "description": "사이버 방어 조직의 조기 접근 조건과 거버넌스 기준을 확인할 수 있다.",
-      "type": "프로그램"
+      "name": "Gemini 구독 요금제(대한민국)",
+      "url": "https://gemini.google/kr/subscriptions/",
+      "description": "요금제별로 들어 있는 모델과 원화 가격을 볼 수 있다.",
+      "type": "요금제"
     }
   ],
   "mediaReview": {
-    "checkedAt": "2026-10-29T17:59:43+09:00",
+    "checkedAt": "2026-12-20T04:41:00+09:00",
     "status": "included",
     "candidates": [
       {
-        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-thumb.png",
+        "sourceUrl": "https://gemini.google.com/app",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-thumb-1220.png",
         "decision": "included",
-        "reason": "BlueBWorks가 직접 디자인한 1600x900 PNG 썸네일이다. 배경은 이 글을 위해 이미지 생성 모델로 만든 추상 일러스트이고, 그 위에 공식 발표로 확인한 사실(AA 지수 v5.0 59점 1위, 일반 공개 전)만 한글 문구로 얹었다. SNS 미리보기를 위해 SVG가 아닌 PNG로 만들었다.",
-        "rightsBasis": "BlueBWorks original thumbnail design over an AI-generated abstract background created for BlueBWorks; no third-party image, logo or real person included. The Google page is used only as the factual source."
+        "rightsBasis": "BlueBWorks original thumbnail with a screenshot of the Gemini app model menu, quoted with attribution",
+        "reason": "카본이 잠긴 Gemini 앱 모델 메뉴와 요금을 담은 썸네일이라 포함."
+      },
+      {
+        "sourceUrl": "https://gemini.google.com/app",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-app-menu-1220.webp",
+        "decision": "included",
+        "rightsBasis": "Screenshot of the Gemini app interface, quoted with attribution",
+        "reason": "무료 계정에서 카본이 잠겨 있는 모델 메뉴 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://gemini.google/kr/subscriptions/",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-plans-1220.webp",
+        "decision": "included",
+        "rightsBasis": "Screenshot of the public Google subscription page, quoted with attribution and link",
+        "reason": "카본이 들어간 요금제와 원화 가격을 보여 주는 공식 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-aistudio-picker-1220.webp",
+        "decision": "included",
+        "rightsBasis": "Screenshot of the Google AI Studio interface, quoted with attribution",
+        "reason": "AI 스튜디오 모델 목록의 카본 항목과 단가를 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-carbon",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-2026-aistudio-unlock-1220.webp",
+        "decision": "included",
+        "rightsBasis": "Screenshot of the Google AI Studio interface, quoted with attribution",
+        "reason": "결제가 없는 계정에 뜨는 카본 사용 조건 안내 화면이라 포함."
       },
       {
         "sourceUrl": "https://deepmind.google/models/gemini/",
-        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-argon-benchmarks.svg",
-        "decision": "included",
-        "reason": "DeepMind 모델 페이지 표의 Argon·Carbon 수치 여섯 항목을 BlueBWorks가 막대 도식으로 새로 그렸다. 원 표의 디자인이나 이미지를 복제하지 않았다.",
-        "rightsBasis": "BlueBWorks original editorial diagram; third-party visual assets were not copied. The DeepMind page supplies only the numeric facts."
+        "assetUrl": null,
+        "decision": "excluded",
+        "rightsBasis": "BlueBWorks original editorial diagram",
+        "reason": "발표 당시 벤치마크 도식은 지금 고르는 법과 거리가 있어 본문에서 뺌."
       },
       {
         "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-4-carbon-access-pricing.svg",
-        "decision": "included",
-        "reason": "가격 페이지, Google 블로그, Artificial Analysis에서 확인한 제공 경로와 가격 정보를 BlueBWorks가 두 줄 흐름도로 새로 그렸다. 확인되지 않은 항목은 점선과 '확인되지 않음'으로 표시했다.",
-        "rightsBasis": "BlueBWorks original editorial diagram; no third-party screenshot or logo reused. Linked pages supply only the factual content."
+        "assetUrl": null,
+        "decision": "excluded",
+        "rightsBasis": "BlueBWorks original editorial diagram",
+        "reason": "공개 전 제공 경로 도식은 지금 상태와 달라 본문에서 뺌."
       },
       {
         "sourceUrl": "https://x.com/Google/status/2115489522603466766",
         "decision": "excluded",
-        "reason": "게시물 첨부 이미지는 Google 소유 자료라 파일로 복사하지 않았다. 대신 X 약관이 허용하는 공식 임베드(blockquote와 widgets.js)로 게시물 자체를 인용했고, 스크립트가 없을 때도 인용문과 원문 링크가 보이게 했다."
-      },
-      {
-        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-        "decision": "excluded",
-        "reason": "발표 페이지의 키아트와 영상은 별도 재사용 허가나 라이선스 표시를 확인하지 못해 복제하지 않고 원문 링크로만 제공했다. 처음 발행 때 쓴 AI 생성 대표 이미지는 썸네일 배경으로만 재사용하고 본문에서는 뺐다."
-      },
-      {
-        "sourceUrl": "https://deepmind.google/fairwind-program/",
-        "decision": "excluded",
-        "reason": "프로그램 페이지의 파트너 로고 슬라이드는 타사 상표라 재사용 대상이 아니며, Carbon 자체를 설명하는 화면도 아니어서 제외했다."
+        "reason": "게시물 첨부 이미지는 파일로 복사하지 않고 공식 임베드로만 인용했다."
       }
     ]
   },
