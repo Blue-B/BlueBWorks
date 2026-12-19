@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:41:00 GMT</lastBuildDate>
     <item>
       <title>제미나이 스킬 사용법, 젬스 대신 만드는 법</title>
       <link>https://bluebworks.com/articles/gemini-skills-how-to/</link>
@@ -620,7 +620,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/cursor-claude-code-extension-backdoor-2026/</guid>
       <pubDate>Sat, 31 Oct 2026 10:10:52 GMT</pubDate>
       <category>AI 소식</category>
-      <description>커서 확장 마켓플레이스에 클로드 코드 확장 변조본 2.1.312와 2.1.313이 약 11시간 올라와 최대 5천 명이 영향을 받았습니다. 내 PC에 남은 SSH 키를 찾는 명령과 제거 순서, 다음 사고를 줄이는 설치 대기 설정을 정리했습니다.</description>
+      <description>커서 확장 마켓플레이스에 클로드 코드 확장 변조본 2.1.312와 2.1.313이 약 11시간 올라와 최대 5천 명이 영향을 받았습니다. 11월 13일 커서 조사 결과, 윈도우 PC에서 관리자 권한으로 키를 찾아야 하는 이유, 흔적 파일 점검 명령과 설치 대기 설정을 정리했습니다.</description>
     </item>
     <item>
       <title>클로드 울트라(Claude Ultra) 요금제: 월 200달러 유지와 5시간 제한 해제 조건</title>
@@ -684,7 +684,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-carbon-2026/</guid>
       <pubDate>Thu, 29 Oct 2026 08:36:43 GMT</pubDate>
       <category>AI 소식</category>
-      <description>제미나이 4 카본(Gemini 4 Carbon)은 AA 종합 지수 59점으로 1위지만 10월 29일 기준 일반 공개 전이다. 출시일, 무료 여부, 요금, 아르곤과 차이를 공식 자료로 정리했다.</description>
+      <description>제미나이 4 카본(Gemini 4 Carbon)은 11월 10일 정식 공개됐지만 무료로는 쓸 수 없다. 한국에서는 Gemini 앱 Ultra 요금제(월 119,000원부터)나 Gemini API 유료 등급으로 쓴다. 요금제별 사용 범위, AI 스튜디오에서 고르는 순서, API 요금과 아르곤 종료 영향을 정리했다.</description>
     </item>
   </channel>
 </rss>
