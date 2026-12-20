@@ -80,13 +80,13 @@
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-pc.webp",
-          "alt": "디스코드 고객센터 한국어 문서의 PC 전환 순서. 톱니바퀴 아이콘으로 사용자 설정 열기, 설정 검색 창에 Phoenix 입력, 결과에서 Phoenix 선택, Phoenix로 전환 선택, 디스코드가 다시 시작되고 Phoenix로 전환, 시스템 > Phoenix에서도 확인 가능",
-          "caption": "공식 문서의 PC 전환 순서. 시스템 메뉴 아래에도 Phoenix 항목이 있다.",
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-pc-1221.webp",
+          "alt": "디스코드 고객센터 한국어 문서의 PC 전환 순서. 톱니바퀴 아이콘으로 사용자 설정 열기, 설정 검색 창에 Phoenix 입력, 결과에서 Phoenix 선택, Phoenix로 전환 선택, 디스코드가 다시 시작되고 Phoenix로 전환",
+          "caption": "공식 문서의 PC 전환 다섯 단계.",
           "credit": "Discord 고객센터",
           "sourceUrl": "https://support.discord.com/hc/ko/articles/45653406599575",
           "width": 493,
-          "height": 522
+          "height": 492
         }
       ]
     },
@@ -504,7 +504,7 @@
       },
       {
         "sourceUrl": "https://support.discord.com/hc/ko/articles/45653406599575",
-        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-pc.webp",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-pc-1221.webp",
         "decision": "included",
         "rightsBasis": "Screenshot of public official page for commentary",
         "reason": "PC에서 피닉스로 바꾸는 순서가 적힌 공식 도움말 화면이라 포함."
