@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:41:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:05:00 GMT</lastBuildDate>
     <item>
       <title>제미나이 스킬 사용법, 젬스 대신 만드는 법</title>
       <link>https://bluebworks.com/articles/gemini-skills-how-to/</link>
@@ -324,7 +324,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/starlink-mini-2-battery-korea-release-2026/</guid>
       <pubDate>Wed, 11 Nov 2026 12:28:00 GMT</pubDate>
       <category>AI 소식</category>
-      <description>스타링크가 배터리를 넣은 휴대용 위성 인터넷 단말 미니 2를 공개했습니다. 배터리 사용 시간과 크기, 와이파이 범위를 미니 1과 비교하고, 지금 누가 주문할 수 있는지와 한국에서 쓸 수 있는 요금제를 정리했습니다.</description>
+      <description>스타링크 미니 2는 12월 21일 현재 한국에서 주문할 수 없습니다. 미국에 이어 영국, 유럽, 호주, 뉴질랜드의 레지덴셜 맥스 고객까지 사전 주문이 열린 과정과 한국에서 알림을 걸어 두는 순서, 배터리 사양, 미니 1과 차이, 지금 국내에서 쓸 수 있는 로밍 요금을 정리했습니다.</description>
     </item>
     <item>
       <title>ha-mcp 사용법: 홈 어시스턴트를 클로드, 챗GPT로 설정하는 오픈소스 MCP 서버, 설치 방법과 관리자 토큰 주의점</title>
@@ -412,7 +412,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/discord-memory-usage-rust-client-2026/</guid>
       <pubDate>Sun, 08 Nov 2026 12:26:00 GMT</pubDate>
       <category>AI 소식</category>
-      <description>디스코드 PC 앱이 램을 많이 먹는다는 불만에 디스코드가 답을 내놨습니다. 앱 전체를 러스트로 다시 만들고 Electron을 걷어 내겠다고 했고, CTO가 공개한 작업 관리자 화면에서 새 앱은 계정 2개를 켠 상태로 290.2MB였습니다. 출시일은 아직 없으니, 지금 앱에서 공식 도움말대로 부담을 줄이는 설정과 새 앱에서 바뀌는 점을 함께 정리했습니다.</description>
+      <description>러스트로 다시 만든 디스코드 새 앱 피닉스가 12월 10일부터 니트로 얼리 액세스로 풀렸습니다. 누가 쓸 수 있는지, PC에서 바꾸고 되돌리는 순서, 한국어 도움말과 영어 원문이 다른 부분, 내 PC에서 메모리를 재는 법과 지금 앱에서 부담을 줄이는 설정을 정리했습니다.</description>
     </item>
     <item>
       <title>메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리</title>
