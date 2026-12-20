@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:28:00 GMT</lastBuildDate>
     <item>
       <title>제미나이 스킬 사용법, 젬스 대신 만드는 법</title>
       <link>https://bluebworks.com/articles/gemini-skills-how-to/</link>
@@ -332,7 +332,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/ha-mcp-home-assistant-claude-chatgpt-install-2026/</guid>
       <pubDate>Wed, 11 Nov 2026 06:38:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>홈 어시스턴트의 자동화, 대시보드, 기기 상태를 클로드나 챗GPT 같은 AI 비서에게 말로 맡기게 해 주는 오픈소스 ha-mcp를 공식 데모 서버에 연결해 도구를 직접 호출해 본 결과와, HACS 통합구성요소로 설치하는 순서, 관리자 토큰을 넘길 때 알아 둘 점, 챗GPT에 붙일 때 필요한 것을 정리했습니다.</description>
+      <description>홈 어시스턴트의 자동화, 대시보드, 기기 상태를 클로드나 챗GPT 같은 AI 비서에게 말로 맡기게 해 주는 오픈소스 ha-mcp의 지금 설치 조건(홈 어시스턴트 2026.12.1 이상)과 순서, 윈도우에서 데모 서버로 띄워 본 결과, 한국어로 나오는 설정 화면의 안전장치, 관리자 토큰을 넘길 때 알아 둘 점을 정리했습니다.</description>
     </item>
     <item>
       <title>제미나이 4 카본 사용법과 한국 가격: 울트라 월 11만 9천 원부터, 프로 요금제는 아르곤까지</title>
@@ -492,7 +492,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/agent-desktop-computer-use-windows-install-2026/</guid>
       <pubDate>Thu, 05 Nov 2026 06:45:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>버셀 랩스가 공개한 agent-desktop은 AI 에이전트가 화면을 찍지 않고 버튼 이름으로 데스크톱 앱을 조작하게 해 주는 무료 도구입니다. 윈도우 11에서 설치하고 계산기와 메모장을 움직여 본 결과, 막히는 명령과 클로드 코드에 붙이는 방법을 정리했습니다.</description>
+      <description>버셀 랩스의 agent-desktop은 AI 에이전트가 화면을 찍지 않고 버튼 이름으로 데스크톱 앱을 조작하게 해 주는 무료 도구입니다. 윈도우 11에서 설치하는 순서, 계산기와 메모장을 움직여 본 결과, 12월 1.4.1에서 헤드리스 글 입력이 되기까지 달라진 점과 클로드 코드에 붙이는 방법을 정리했습니다.</description>
     </item>
     <item>
       <title>챗GPT GIF 만들기: Images 2.6 움짤 만드는 법과 재생 속도, 프레임 하나만 고치는 편집</title>
