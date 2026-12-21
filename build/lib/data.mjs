@@ -178,10 +178,56 @@ export function categoryKey(category) {
   return key;
 }
 
+// Topic families let a Gemini how-to find other Gemini posts before unrelated ones in the same shelf.
+const TOPICS = [
+  ["chatgpt", /챗gpt|챗지피티|chatgpt|openai|코덱스|codex/u],
+  ["claude", /클로드|claude|anthropic/u],
+  ["gemini", /제미나이|gemini|구글|google/u],
+  ["copilot", /코파일럿|copilot|github|깃허브/u],
+  ["perplexity", /퍼플렉시티|perplexity/u],
+  ["pickle", /피클|pickle/u],
+  ["mcp", /mcp/u],
+  ["browser", /브라우저|browser|크롬|chrome/u],
+  ["localllm", /로컬 llm|llama|gguf|qwen|오픈웨이트/u],
+  ["linux", /리눅스|linux|bash|wsl|우분투|ubuntu/u],
+  ["windows", /윈도우|windows/u],
+  ["cloudflare", /cloudflare/u],
+  ["security", /보안|취약점|cve|백도어|공급망|유출/u],
+  ["git", /(?:^|[\s,-])git(?:[\s,-]|$)|커밋/u],
+];
+
+export function topicKeys(post) {
+  const text = [post.title, post.slug, ...(post.tags || [])].join(" ").toLowerCase();
+  return new Set(TOPICS.filter(([, pattern]) => pattern.test(text)).map(([key]) => key));
+}
+
 export function relatedPosts(post, posts, limit = 3) {
   const own = categoryKey(post.category);
-  return posts.filter(item => item.slug !== post.slug && isSearchIndexed(item)).map(item => ({
-    item,
-    score: (categoryKey(item.category) === own ? 3 : 0) + (item.tags || []).filter(tag => (post.tags || []).includes(tag)).length * 2,
-  })).sort((a, b) => b.score - a.score || sortKey(b.item.publishedAt) - sortKey(a.item.publishedAt)).slice(0, limit).map(({ item }) => item);
+  const ownTopics = topicKeys(post);
+  const ownTags = new Set(post.tags || []);
+  return posts.filter(item => item.slug !== post.slug && isSearchIndexed(item)).map(item => {
+    const sameCategory = categoryKey(item.category) === own ? 3 : 0;
+    const sharedTopics = [...topicKeys(item)].filter(key => ownTopics.has(key)).length * 2;
+    const sharedTags = (item.tags || []).filter(tag => ownTags.has(tag)).length * 2;
+    return { item, score: sameCategory + sharedTopics + sharedTags };
+  }).filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score || sortKey(b.item.publishedAt) - sortKey(a.item.publishedAt)).slice(0, limit).map(({ item }) => item);
+}
+
+// Links to pages kept out of search (noindex) are not offered as related reading.
+export function hiddenArticlePaths(posts) {
+  return new Set(posts.filter(item => !isSearchIndexed(item)).map(item => `/articles/${item.slug}/`));
+}
+
+export function linksToHiddenArticle(url, hiddenPaths, baseUrl) {
+  if (!url || !hiddenPaths.size) return false;
+  try {
+    const target = new URL(url, baseUrl);
+    const site = new URL(baseUrl);
+    if (target.hostname.replace(/^www\./, "") !== site.hostname.replace(/^www\./, "")) return false;
+    const pathname = target.pathname.endsWith("/") ? target.pathname : `${target.pathname}/`;
+    return hiddenPaths.has(pathname);
+  } catch {
+    return false;
+  }
 }

@@ -14,7 +14,7 @@ import {
   formatKoreanDate,
   unique,
 } from "./util.mjs";
-import { isIndexable, isSearchIndexed, relatedPosts, sortPosts, showsKeyPoints } from "./data.mjs";
+import { hiddenArticlePaths, isIndexable, isSearchIndexed, linksToHiddenArticle, relatedPosts, sortPosts, showsKeyPoints } from "./data.mjs";
 import { articleCover, articleExtras, hasEmbeds } from "./rich.mjs";
 
 export const X_WIDGETS_SRC = "https://platform.twitter.com/widgets.js";
@@ -280,7 +280,7 @@ function mascotNotes(config, base) {
 }
 
 export function renderHome({ config, base, posts, generatedAt, heroImageUrl = "" }) {
-  return layout({ config, base, active: "home", title: config.homeTitle || config.siteName, description: config.description, canonicalPath: "/", ogType: "website", ogImage: heroImageUrl, bodyClass: "page-home", content: journalHome({ config, base, posts: posts.filter(isIndexable), notes: mascotNotes(config, base) }), jsonLd: [websiteJsonLd(config), orgJsonLd(config)], generatedAt });
+  return layout({ config, base, active: "home", title: config.homeTitle || config.siteName, description: config.description, canonicalPath: "/", ogType: "website", ogImage: heroImageUrl, bodyClass: "page-home", content: journalHome({ config, base, posts: posts.filter(isSearchIndexed), notes: mascotNotes(config, base) }), jsonLd: [websiteJsonLd(config), orgJsonLd(config)], generatedAt });
 }
 
 function citationMarks(refs, sources) {
@@ -296,9 +296,10 @@ function citations(refs, sources) {
   return marks ? `<p class="source-refs fn-only">${marks}</p>` : "";
 }
 
-function renderSections(post) {
+function renderSections(post, isHiddenLink = () => false) {
   return post.sections
-    .map((section, index) => {
+    .map((raw, index) => {
+      const section = raw.links?.length ? { ...raw, links: raw.links.filter((link) => !isHiddenLink(link.url)) } : raw;
       const id = `sec-${index + 1}`;
       const paragraphs = sectionParagraphs(section);
       const marks = citationMarks(section.sourceRefs, post.sources);
@@ -462,8 +463,9 @@ function renderRelated(post, posts, base) {
     </section>`;
 }
 
-function renderArticleRail(post, posts, base, config, canonical) {
-  const resources = post.resources.length ? post.resources : config.resources.slice(0, 5);
+function renderArticleRail(post, posts, base, config, canonical, isHiddenLink = () => false) {
+  const own = post.resources.filter((resource) => !isHiddenLink(resource.url));
+  const resources = own.length ? own : config.resources.slice(0, 5);
   if (!resources.length) return '';
   return `<aside class="article-aside aside-right" aria-labelledby="resources-title">
       <h2 class="rail-title" id="resources-title">참고 자료</h2>
@@ -506,6 +508,8 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
   ]);
   // A missing product image must not become an unrelated site illustration in shares.
   const imageUrl = post.image || '';
+  const hiddenPaths = hiddenArticlePaths(posts || []);
+  const isHiddenLink = (url) => linksToHiddenArticle(url, hiddenPaths, config.baseUrl);
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -524,7 +528,8 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
     ...(imageUrl ? { image: imageUrl } : {}),
   };
 
-  const content = `<main id="main">
+  // email_off keeps Cloudflare from rewriting package@version strings in code and prose as e-mail links.
+  const content = `<!--email_off--><main id="main">
     <div class="progress" id="reading-progress" aria-hidden="true"><span></span></div>
     ${articleCover(post, base)}
     <div class="wrap article-wrap">
@@ -549,7 +554,7 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
           ${renderKeyPoints(post)}
           ${renderEditorNote(post)}
           <div class="article-body" itemprop="articleBody">
-            ${renderSections(post)}
+            ${renderSections(post, isHiddenLink)}
           </div>
           ${post.sourceRefs.length ? `<p class="source-refs body-refs">전체 근거 ${post.sourceRefs
             .filter((ref) => ref >= 1 && ref <= post.sources.length)
@@ -562,10 +567,10 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
           ${renderRelated(post, posts, base)}
           <p class="article-back"><a href="${pageHref(base, "articles/")}">글 목록으로</a></p>
         </article>
-        ${renderArticleRail(post, posts, base, config, canonical)}
+        ${renderArticleRail(post, posts, base, config, canonical, isHiddenLink)}
       </div>
     </div>
-  </main>`;
+  </main><!--email_on-->`;
 
   return layout({
     config,
@@ -589,7 +594,7 @@ export function renderArticle({ config, base, post, posts, generatedAt, heroImag
 }
 
 export function renderArticlesIndex({ config, base, posts, generatedAt }) {
-  const sorted = sortPosts(posts);
+  const sorted = sortPosts(posts.filter(isSearchIndexed));
   const categories = unique(sorted.map((post) => post.category));
   const rows = sorted
     .map((post) => {
@@ -705,7 +710,27 @@ export function renderAbout({ config, base, generatedAt }) {
       </section>
       <section>
         <h2>운영자</h2>
-        <p id="author">BlueBWorks는 개인이 운영하는 사이트입니다. 연락은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지의 이메일로 받습니다.</p>
+        <p id="author">BlueBWorks는 1인 개발자 BSH가 운영하는 개인 사이트입니다. 모든 글의 글쓴이는 BSH (BlueBWorks 운영)입니다.</p>
+        <p>직접 써 본 AI 도구와 개발 도구를 골라 설치하는 법, 설정 위치, 요금과 한도, 실제로 막혔던 지점을 정리합니다. 써 보지 않은 서비스는 사용 후기처럼 쓰지 않습니다.</p>
+      </section>
+      <section>
+        <h2>테스트 환경</h2>
+        <p>글에 실은 화면과 명령 출력은 아래 환경에서 확인했습니다.</p>
+        <ul class="fact-list">
+          <li>PC: Windows 11</li>
+          <li>리눅스 명령어와 개발 도구: Windows 11의 WSL 우분투</li>
+          <li>웹 서비스와 AI 도구 화면: 크롬 브라우저</li>
+        </ul>
+      </section>
+      <section>
+        <h2>글 쓰는 방식</h2>
+        <p>초안 작성과 자료 정리에는 AI 도구의 도움을 받습니다. 글에 넣는 설치 결과, 설정 화면, 명령 출력은 운영자가 직접 실행하고 확인한 것만 씁니다.</p>
+        <p>가격, 한도, 지원 범위 같은 사실은 회사 공식 문서와 대조하고, 각 글 끝에 출처를 남깁니다.</p>
+      </section>
+      <section>
+        <h2>오류 제보</h2>
+        <p>틀린 내용, 바뀐 가격, 깨진 링크를 보셨다면 글 주소와 잘못된 부분을 이메일${config.contactEmail ? `(<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>)` : ""}로 보내 주세요. 확인할 수 있는 공식 링크를 함께 적어 주시면 더 빨리 고칠 수 있습니다. 자세한 방법은 <a href="${pageHref(base, "contact.html")}">문의</a> 페이지에 있습니다.</p>
+        <p>확인되면 글을 고치고, 글 머리에 수정일을 함께 표시합니다.</p>
       </section>
       <section>
         <h2>운영 원칙</h2>
@@ -719,7 +744,7 @@ export function renderAbout({ config, base, generatedAt }) {
       <section>
         <h2>사이트 상태</h2>
         <ul class="fact-list">
-          <li>운영 형태: 개인 프로젝트</li>
+          <li>운영 형태: 1인 개발자 BSH의 개인 프로젝트</li>
           <li>호스팅: 정적 파일 호스팅</li>
           <li>구독자 수나 방문자 통계는 이 사이트가 수집하거나 공개하지 않습니다.</li>
           <li>문의와 오류 제보: ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>` : ""}</li>
@@ -750,7 +775,7 @@ export function renderContact({ config, base }) {
         <h2>보내는 곳</h2>
         ${config.contactEmail ? `<p>이메일: <a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a></p>
         ` : `<p>이 사이트는 별도 이메일 주소를 운영하지 않습니다.</p>`}
-        <p>이슈에는 글 주소, 잘못된 부분, 확인할 수 있는 공식 링크를 적어 주시면 확인이 빠릅니다.</p>
+        <p>메일에 글 주소, 잘못된 부분, 확인할 수 있는 공식 링크를 적어 주시면 확인이 빠릅니다.</p>
       </section>
       <section>
         <h2>응답 범위</h2>
@@ -774,7 +799,7 @@ export function renderPrivacy({ config, base }) {
       </section>
       <section>
         <h2>브라우저에 남는 값</h2>
-        <p>동작 줄이기 설정을 기억하기 위해 브라우저의 로컬 저장소에 값 하나를 저장합니다. 이 값은 서버로 전송되지 않고 브라우저에서 지우면 사라집니다.</p>
+        <p>동작 줄이기 설정을 기억하기 위해 브라우저 저장 공간(localStorage)에 값 하나를 남깁니다. 이 값은 서버로 전송되지 않고 브라우저에서 지우면 사라집니다.</p>
       </section>
       <section>
         <h2>외부 요청</h2>
@@ -795,8 +820,8 @@ export function renderPrivacy({ config, base }) {
       </section>
       <section>
         <h2>바뀌면</h2>
-        <p>수집 항목이나 외부 요청이 바뀌면 이 페이지를 먼저 고칩니다. 이 페이지의 변경 내용은 저장소의 공개 기록으로 확인할 수 있습니다.</p>
-        <p>최종 수정: 2026년 11월 12일</p>
+        <p>수집 항목이나 외부 요청이 바뀌면 이 페이지를 먼저 고치고, 고친 날짜를 아래에 적습니다.</p>
+        <p>최종 수정: 2026년 12월 22일</p>
       </section>`;
   return simplePage({
     config,

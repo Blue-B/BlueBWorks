@@ -211,17 +211,18 @@ export function runChecks({ outDir, config, base, posts, assetsDir }) {
     }
   }
 
-  // 4. Homepage lists every indexable article and hides review-only posts.
+  // 4. Homepage and article list carry every search-indexed article and leave out noindex ones.
   const homeHtml = read(path.join(outDir, "index.html"));
-  for (const post of indexable) {
+  const listPath = path.join(outDir, "articles", "index.html");
+  const listHtml = fs.existsSync(listPath) ? read(listPath) : "";
+  for (const post of posts.filter(isSearchIndexed)) {
     if (!homeHtml.includes(`articles/${post.slug}/`)) {
       errors.push(`homepage missing indexable article ${post.slug}`);
     }
   }
-  for (const post of excluded) {
-    if (homeHtml.includes(`articles/${post.slug}/`)) {
-      errors.push(`homepage lists review-only article ${post.slug}`);
-    }
+  for (const post of posts.filter((item) => !isSearchIndexed(item))) {
+    if (homeHtml.includes(`articles/${post.slug}/`)) errors.push(`homepage lists noindex article ${post.slug}`);
+    if (listHtml.includes(`articles/${post.slug}/`)) errors.push(`article list links noindex article ${post.slug}`);
   }
 
   // 5. Sitemap and feed agree with the indexable set.

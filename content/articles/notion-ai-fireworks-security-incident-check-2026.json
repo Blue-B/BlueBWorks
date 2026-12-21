@@ -2,7 +2,7 @@
   "slug": "notion-ai-fireworks-security-incident-check-2026",
   "title": "노션 보안 이슈 확인 방법: 파이어웍스 AI 해킹으로 노션 AI 대화 일부 노출, 워크스페이스 1% 미만",
   "summary": "노션이 쓰던 AI 인프라 업체 파이어웍스(Fireworks AI) 사고로 노션 AI 대화 기록 일부가 노출됐을 수 있습니다. 전체 워크스페이스의 1% 미만이 해당됩니다. 노출된 범위, 보안 사고 검토 메뉴에서 내 데이터를 보는 순서, 노션이 폐기한 API 키와 직접 바꿔야 할 것을 정리했습니다.",
-  "category": "AI 소식",
+  "category": "AI·IT 소식",
   "announcedAt": "2026-11-09",
   "publishedAt": "2026-11-10T21:40:41+09:00",
   "verifiedAt": "2026-12-19T02:40:00+09:00",

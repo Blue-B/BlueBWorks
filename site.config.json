@@ -58,9 +58,14 @@
   "adsensePublisherId": "pub-3336895189172465",
   "indexNowKey": "a7e036995772ae3ba881c9078b1c2a88",
   "author": {
-    "name": "BlueBWorks",
+    "name": "BSH (BlueBWorks 운영)",
     "path": "/about.html",
     "sameAs": [],
-    "bio": "BlueBWorks는 소개하는 AI 도구와 개발 명령을 직접 설치하거나 실행해 보고, 그때 본 화면과 출력을 글에 싣습니다."
+    "bio": "1인 개발자 BSH가 운영합니다. 직접 써 본 AI 도구와 개발 도구의 설치 방법과 설정을 Windows 11 PC, WSL 우분투, 크롬에서 확인한 화면과 함께 정리합니다."
+  },
+  "pageUpdatedAt": {
+    "/about.html": "2026-12-22",
+    "/contact.html": "2026-12-22",
+    "/privacy.html": "2026-12-22"
   }
 }

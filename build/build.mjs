@@ -98,10 +98,10 @@ function sitemapPaths(config, posts) {
     { path: "/", lastmod: latest },
     { path: "/articles/", lastmod: latest },
     { path: "/guides.html", lastmod: latest },
-    { path: "/about.html" },
-    { path: "/contact.html" },
-    { path: "/privacy.html" },
-    { path: "/terms.html" },
+    ...["/about.html", "/contact.html", "/privacy.html", "/terms.html"].map((page) => ({
+      path: page,
+      ...(config.pageUpdatedAt?.[page] ? { lastmod: kstDate(config.pageUpdatedAt[page]) } : {}),
+    })),
   ];
   for (const post of indexable) {
     paths.push({
