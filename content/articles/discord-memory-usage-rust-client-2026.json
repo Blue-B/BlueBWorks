@@ -1,11 +1,11 @@
 {
   "slug": "discord-memory-usage-rust-client-2026",
   "title": "디스코드 메모리 사용량 줄이기: 지금 앱 설정과 러스트로 다시 만든 새 앱 290MB 정리",
-  "summary": "러스트로 다시 만든 디스코드 새 앱 피닉스가 12월 10일부터 니트로 얼리 액세스로 풀렸습니다. 누가 쓸 수 있는지, PC에서 바꾸고 되돌리는 순서, 한국어 도움말과 영어 원문이 다른 부분, 내 PC에서 메모리를 재는 법과 지금 앱에서 부담을 줄이는 설정을 정리했습니다.",
+  "summary": "러스트로 다시 만든 디스코드 새 앱 피닉스는 12월 10일부터 니트로 얼리 액세스로 풀렸습니다. 윈도우 11 PC에서 작업 관리자와 PowerShell로 잰 메모리, 창을 닫아도 남는 프로세스, 시작 프로그램 끄기, 앱 안 설정과 피닉스 전환 순서를 정리했습니다.",
   "category": "AI·IT 소식",
   "announcedAt": "2026-11-04",
   "publishedAt": "2026-11-08T21:26:00+09:00",
-  "verifiedAt": "2026-12-21T02:05:00+09:00",
+  "verifiedAt": "2026-12-22T03:40:00+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -14,69 +14,231 @@
     "디스코드 메모리",
     "디스코드 렉",
     "러스트",
-    "Electron"
+    "Electron",
+    "윈도우",
+    "작업 관리자"
   ],
   "keyPoints": [
-    "지금 상황: 디스코드 피닉스는 12월 10일부터 니트로 얼리 액세스로 배포 중이고, 니트로 베이직과 클래식, 브라우저 버전은 대상이 아닙니다. 전체 무료 공개 날짜는 없습니다",
-    "바꾸는 법: 사용자 설정 검색 창에 Phoenix를 입력하고 Phoenix로 전환을 누르면 다시 시작됩니다. 기기마다 따로 바꾸고 뒤로 전환으로 언제든 되돌립니다",
-    "메모리: 공식 숫자는 11월 개발 빌드의 290.2MB(계정 2개)뿐이라 작업 관리자로 전환 전후를 직접 재는 게 정확하고, 지금 앱은 GIF 자동 재생, 움직이는 이모지, 하드웨어 가속 설정으로 부담을 줄입니다"
+    "지금 상황: 러스트로 다시 만든 새 앱 피닉스는 12월 10일부터 니트로 얼리 액세스로만 바꿀 수 있고, 니트로 베이직과 클래식, 브라우저 버전은 대상이 아닙니다",
+    "직접 잰 값: 윈도우 11에서 로그인 화면만 띄워도 Discord(6) 285.8MB였고, 창을 X로 닫아도 프로세스 6개가 그대로 남습니다",
+    "줄이는 법: 시작 프로그램에서 자동 실행을 끄고, 알림 영역에서 Discord 종료로 완전히 끄고, GIF와 이모티콘, 하드웨어 가속 설정을 바꾼 뒤 작업 관리자로 전후를 비교합니다"
   ],
   "sections": [
     {
-      "title": "디스코드 피닉스 출시 상황과 지금 쓸 수 있는 사람",
+      "title": "디스코드 새 앱 피닉스, 지금 바꿀 수 있는 사람",
       "paragraphs": [
-        "러스트로 다시 만든 디스코드 새 앱의 이름은 디스코드 피닉스(Phoenix)입니다. 디스코드는 미국 시간 12월 10일 니트로 얼리 액세스로 배포를 시작했고, 12월 14일 패치 노트에도 같은 내용을 적었습니다.",
-        "지금 바꿀 수 있는 사람은 니트로 구독자입니다. 영어 도움말 기준으로 니트로 베이직과 니트로 클래식 구독자는 얼리 액세스 대상이 아니고, 웹 브라우저로 쓰는 디스코드에서는 피닉스로 바꿀 수 없습니다.",
-        "무료 사용자도 결국 받습니다. 공식 도움말은 피닉스가 안정되면 모든 사용자에게 무료 업데이트로 나간다고 적었고, 니트로가 아닌 일부 사용자에게도 평소 하는 A/B 테스트로 먼저 배포한다고 밝혔습니다. 전체 공개 날짜는 아직 없습니다.",
-        "피닉스는 따로 내려받는 앱이 아닙니다. 지금 쓰는 디스코드 앱 안에서 설정으로 바꾸는 다음 버전이고, 모두에게 풀리면 그대로 디스코드가 된다는 설명입니다. 서버, 메시지, 설정은 자동으로 넘어갑니다.",
-        "니트로에 먼저 연 이유도 공지에 있습니다. 전체 공개 전에 시연하고 버그를 잡을 테스트 그룹이 필요했다는 설명이고, 준비가 끝나면 모두에게 배포한다고 덧붙였습니다.",
-        "배포 첫날 공지에는 알려진 문제도 하나 적혀 있었습니다. 안드로이드에서 Go Live 방송이 이 빌드에서 동작하지 않았고, 며칠 안에 나가는 다음 배포에서 고친다고 했습니다."
+        "디스코드는 앱을 러스트로 다시 만든 새 버전 피닉스(Phoenix)를 미국 시간 12월 10일 니트로 얼리 액세스로 내놨습니다. 따로 내려받는 앱이 아니라 지금 앱의 설정에서 켜는 다음 버전입니다.",
+        "영어 도움말 기준으로 니트로 구독자는 윈도우, 맥, 리눅스, iOS, 안드로이드에서 바꿀 수 있습니다. 니트로 베이직과 니트로 클래식, 브라우저로 쓰는 디스코드는 대상이 아닙니다.",
+        "무료 사용자는 아직 기다려야 합니다. 도움말은 안정되면 모두에게 무료 업데이트로 준다고 적었고, 니트로가 아닌 일부 사용자에게는 A/B 테스트로 먼저 나간다고 했습니다. 전체 공개 날짜는 정해지지 않았습니다.",
+        "메모리 숫자는 11월 4일(미국 시간) CTO가 올린 작업 관리자 화면 하나뿐입니다. 개발 중인 새 앱이 290.2MB였고, CTO는 계정 2개를 동시에 켠 상태라고 답했습니다. 같은 PC에서 지금 앱과 나란히 잰 공식 비교는 아직 없습니다.",
+        "지금 PC 앱은 Electron 위에서 돕니다. 9월 8일 패치 노트에는 Electron 42로 올린 뒤 CPU 사용량 중앙값이 약 17% 줄고, 메모리 사용량 중앙값은 약 4% 늘었다고 적혀 있습니다. 피닉스 전까지는 아래처럼 내 PC에서 직접 재고 줄이는 수밖에 없습니다."
       ],
       "sourceRefs": [
-        16,
-        18,
-        19,
-        20
+        6,
+        8,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "title": "작업 관리자로 메모리 재는 순서",
+      "paragraphs": [
+        "1. Ctrl, Shift, Esc를 함께 눌러 작업 관리자를 엽니다.",
+        "2. 프로세스 탭의 앱 묶음에서 Discord 줄을 찾습니다. 이름 옆 괄호 숫자는 함께 도는 프로세스 수이고, 메모리 칸 값은 그 묶음을 합친 값입니다.",
+        "3. 켜고 몇 분 지난 뒤, 평소처럼 서버 몇 곳을 둘러본 상태에서 숫자를 적어 둡니다. 켠 직후에는 숫자가 계속 움직입니다.",
+        "4. 설정을 하나 바꾸고 앱을 다시 켠 다음 같은 순서로 다시 잽니다. 서버 수, 열어 둔 채널, 음성 채널 참여 여부를 맞춰야 비교가 됩니다.",
+        "램 16GB 윈도우 11 PC에 디스코드 1.0.9275를 새로 설치하고 로그인 화면만 띄워 둔 채 재 보니 Discord(6), 285.8MB였습니다.",
+        "서버에 들어가기 전인데도 프로세스 6개가 300MB 가까이 쓰는 셈입니다. 로그인하고 서버와 채널을 열면 이보다 늘어나므로, 내 계정 상태에서 다시 잰 숫자를 기준으로 삼는 편이 맞습니다."
       ],
-      "embeds": [
-        {
-          "type": "x",
-          "url": "https://x.com/discord/status/2131136827193229591",
-          "author": "Discord",
-          "handle": "discord",
-          "text": "Discord Phoenix is rolling out NOW to Nitro Early Access. We expect it to reach everyone within a few days\n\nCheck Settings > Phoenix to switch it on",
-          "postedAt": "2026-12-10T21:19:48Z"
-        }
+      "sourceRefs": [
+        4,
+        9
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-patch-1214.webp",
-          "alt": "디스코드 12월 14일 패치 노트 Highlights 첫 항목. On Thursday, December 10th, we released Discord Phoenix to Nitro Early Access, 설정에서 Phoenix를 검색해 새 클라이언트로 바꾸고, 확인 전에 앱을 업데이트하라는 안내",
-          "caption": "12월 14일 패치 노트 첫 항목. 확인 전에 앱부터 업데이트하라고 적었다.",
-          "credit": "Discord Blog",
-          "sourceUrl": "https://discord.com/blog/discord-patch-notes-december-14-2026",
-          "width": 493,
-          "height": 340
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr-1222.webp",
+          "alt": "윈도우 11 작업 관리자 프로세스 탭. 이름 열과 메모리 열만 잘라 붙인 화면. 앱 묶음의 Discord(6) 줄 메모리 칸에 285.8MB",
+          "caption": "로그인 화면만 띄운 상태. Discord(6) 묶음이 285.8MB다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://discord.com/download",
+          "width": 306,
+          "height": 81
         }
       ]
     },
     {
-      "title": "디스코드 피닉스로 바꾸는 법과 되돌리는 법",
+      "title": "PowerShell 숫자가 작업 관리자와 다른 이유",
       "paragraphs": [
-        "1. 디스코드 PC 앱을 최신 버전으로 업데이트합니다. 앱을 완전히 껐다 켜면 업데이트를 받습니다.",
-        "2. 왼쪽 아래 톱니바퀴 아이콘을 눌러 사용자 설정을 엽니다.",
-        "3. 설정 검색 창에 Phoenix를 입력하고 결과에서 Phoenix를 고릅니다. 설정 목록의 시스템 아래 Phoenix 항목으로 들어가도 같은 화면입니다.",
-        "4. Phoenix로 전환을 누릅니다. 디스코드가 다시 시작되면서 새 앱으로 열립니다.",
-        "5. 되돌리려면 같은 Phoenix 설정에서 뒤로 전환을 누릅니다. 다시 시작되면 이전 앱으로 돌아옵니다.",
-        "전환은 기기마다 따로 적용됩니다. PC에서 바꿔도 휴대폰은 그대로라서, 모바일에서도 쓰려면 휴대폰 앱에서 한 번 더 바꿔야 합니다.",
-        "휴대폰에서는 설정을 열고 설정 검색 창에 Phoenix를 입력한 뒤, 결과 맨 위에 나오는 Phoenix를 고르고 Phoenix로 전환을 누릅니다. 앱이 다시 시작되면 새 앱으로 열립니다.",
-        "니트로인데 항목이 안 보이면 배포가 아직 닿지 않은 것일 수 있습니다. 공식 도움말은 며칠 걸릴 수 있다고 하고, 며칠이 지나도 안 보이면 고객지원에 문의하라고 안내합니다.",
-        "새 앱에서 문제가 생기면 오른쪽 위 물음표 아이콘의 피드백 보내기로 신고합니다. 로그 첨부가 기본으로 켜져 있는데, 로그에 최근 들어간 서버와 채널이 담길 수 있으니 원치 않으면 보내기 전에 끄면 됩니다."
+        "작업 관리자 말고 PowerShell로도 잴 수 있습니다. 같은 로그인 화면 상태에서 아래 두 줄을 실행하니 WS 합계는 약 730MB, PM 합계는 약 342MB가 나왔습니다.",
+        "숫자가 셋이나 다른 건 재는 대상이 달라서입니다. WS(작업 집합)는 여러 프로세스가 같이 쓰는 메모리를 프로세스마다 따로 셉니다. 그래서 6개를 더하면 실제보다 크게 나옵니다.",
+        "PM은 각 프로세스가 혼자 잡아 둔 메모리입니다. 작업 관리자의 메모리 칸은 그중 지금 램에 올라와 있는 몫이라 셋 중 가장 작습니다.",
+        "어느 숫자가 맞고 틀린 게 아니라 기준이 다를 뿐입니다. 설정을 바꾸기 전과 뒤를 비교할 때는 한 가지 숫자만 골라 같은 방법으로 재면 됩니다. 작업 관리자 메모리 칸이 가장 손이 덜 갑니다."
       ],
       "sourceRefs": [
-        16,
-        17,
-        18
+        9
+      ],
+      "code": {
+        "language": "powershell",
+        "text": "PS> (ps discord | measure WS -Sum).Sum/1MB\n730.4609375\nPS> (ps discord | measure PM -Sum).Sum/1MB\n342.31640625",
+        "caption": "관리자 권한 없이 실행. ps는 Get-Process의 줄임말이다."
+      },
+      "table": {
+        "headers": [
+          "재는 방법",
+          "값",
+          "뜻"
+        ],
+        "rows": [
+          [
+            "작업 관리자 메모리 칸",
+            "285.8MB",
+            "혼자 쓰는 메모리 중 램에 있는 몫"
+          ],
+          [
+            "PowerShell PM 합계",
+            "약 342MB",
+            "혼자 잡아 둔 메모리 전체"
+          ],
+          [
+            "PowerShell WS 합계",
+            "약 730MB",
+            "같이 쓰는 메모리를 겹쳐 셈"
+          ]
+        ],
+        "caption": "같은 PC에서 로그인 화면만 띄운 디스코드를 잰 값."
+      }
+    },
+    {
+      "title": "창을 닫아도 메모리가 그대로인 이유",
+      "paragraphs": [
+        "디스코드 창 오른쪽 위 X를 눌러도 앱은 꺼지지 않습니다. 창만 숨기고 작업 표시줄 오른쪽 알림 영역에 남아 메시지와 음성 연결을 계속 받습니다.",
+        "창을 닫고 20초 뒤 다시 세어 보니 프로세스 6개가 그대로였고, PM 합계도 약 337MB로 닫기 전과 거의 같았습니다. 게임할 때 램을 비우려고 창만 닫으면 효과가 없다는 뜻입니다.",
+        "1. 작업 표시줄 오른쪽의 위쪽 화살표(숨겨진 아이콘 표시)를 누릅니다.",
+        "2. 디스코드 아이콘을 마우스 오른쪽 버튼으로 누릅니다.",
+        "3. 메뉴 맨 아래 Discord 종료를 누릅니다. 누른 뒤 다시 세면 Discord 프로세스가 0개입니다.",
+        "같은 메뉴의 업데이트 확인은 앱을 최신으로 맞출 때 씁니다. 공식 지연 문제 해결 목록이 맨 먼저 권하는 것도 최신 버전 업데이트입니다."
+      ],
+      "sourceRefs": [
+        10,
+        9
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-tray-1222.webp",
+          "alt": "윈도우 11 작업 표시줄 알림 영역의 디스코드 아이콘 메뉴. Discord, 업데이트 확인, 감사, 구분선 아래 Discord 종료 항목",
+          "caption": "알림 영역 아이콘 메뉴. 맨 아래 Discord 종료를 눌러야 완전히 꺼진다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://discord.com/download",
+          "width": 224,
+          "height": 198
+        }
+      ]
+    },
+    {
+      "title": "윈도우 시작할 때 자동 실행 끄기",
+      "paragraphs": [
+        "PC용 디스코드는 설치하면 윈도우 시작 프로그램에 스스로 등록됩니다. 새로 설치한 직후 시작 프로그램 목록에서 Discord는 켬 상태였습니다.",
+        "등록된 실행 명령에는 --start-inactive 옵션이 붙어 있습니다. 부팅하면 창 없이 알림 영역에서 조용히 켜진다는 뜻이라, 디스코드를 연 적이 없는데 메모리를 쓰고 있다면 이 항목 때문입니다.",
+        "1. 시작 버튼을 누르고 설정을 엽니다.",
+        "2. 왼쪽 메뉴에서 앱을 누르고 시작 프로그램을 고릅니다.",
+        "3. 목록에서 Discord 오른쪽 스위치를 눌러 끔으로 바꿉니다. 다음 부팅부터 적용됩니다.",
+        "작업 관리자 왼쪽 메뉴의 시작 앱 화면에서도 같은 항목을 끌 수 있습니다. 끈 뒤에도 필요할 때 디스코드를 직접 열면 평소처럼 씁니다."
+      ],
+      "sourceRefs": [
+        9
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup-1222.webp",
+          "alt": "윈도우 11 설정의 앱, 시작 프로그램 화면. Discord, Discord Inc., 측정되지 않음 항목 오른쪽 스위치가 켬",
+          "caption": "설치 직후 켬으로 등록돼 있다. 스위치를 누르면 끔으로 바뀐다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://discord.com/download",
+          "width": 405,
+          "height": 116
+        }
+      ]
+    },
+    {
+      "title": "로그인한 뒤 앱 안에서 줄이는 설정",
+      "paragraphs": [
+        "로그인한 뒤에는 앱 설정으로 부담을 줄입니다. 한국어 고객센터의 지연 문제 해결 목록에 나온 메뉴 이름 그대로 옮기면 다음 순서입니다.",
+        "1. 사용자 설정의 접근성 메뉴에서 Discord가 포커스될 때 자동으로 GIF 재생 옵션을 끕니다.",
+        "2. 같은 접근성 메뉴에서 애니메이션 이모티콘 재생을 끕니다. 움직이는 그림은 눌렀을 때만 움직입니다.",
+        "3. PC 앱이라면 사용자 설정의 고급 메뉴에서 하드웨어 가속을 끕니다. 화면 그리기를 그래픽 카드 대신 CPU가 맡게 됩니다.",
+        "4. 방송 중이라면 방송 화면 아래 점 세 개 메뉴의 스트리밍 품질에서 프레임 속도와 해상도를 낮춥니다.",
+        "하드웨어 가속은 PC마다 결과가 갈립니다. 게임과 그래픽 카드를 나눠 쓰는 부담은 줄지만 CPU 일이 늘어서, 바꾼 뒤 앱을 다시 켜고 작업 관리자 숫자와 게임 프레임을 같이 보는 편이 확실합니다.",
+        "게임 중 렉이나 튕김이 생기면 그 게임만 오버레이를 끄라는 것도 공식 안내입니다. 게임 오버레이는 윈도우에서만 동작합니다. 이 설정들로 메모리가 얼마나 줄어드는지 디스코드가 밝힌 수치는 없습니다."
+      ],
+      "sourceRefs": [
+        10,
+        4,
+        5
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-support.png",
+          "alt": "디스코드 고객센터 문서의 렉 해결 목록. GIF 자동 재생 끄기, 움직이는 이모지 끄기 항목 아래 빨간 테두리 안에 PC 앱에서 사용자 설정, 고급, 하드웨어 가속 끄기 경로가 적혀 있다.",
+          "caption": "공식 도움말의 렉 해결 목록. 하드웨어 가속은 사용자 설정의 고급 메뉴에 있다",
+          "credit": "Discord Support",
+          "sourceUrl": "https://support.discord.com/hc/en-us/articles/213491697",
+          "width": 1115,
+          "height": 880
+        }
+      ],
+      "links": [
+        {
+          "label": "디스코드 지연 문제 해결 방법(공식 도움말)",
+          "url": "https://support.discord.com/hc/ko/articles/213491697"
+        },
+        {
+          "label": "디스코드 게임 오버레이 설정(공식 도움말)",
+          "url": "https://support.discord.com/hc/en-us/articles/217659737-Game-Overlay-101"
+        }
+      ]
+    },
+    {
+      "title": "업데이트로 안 되면 다시 설치하는 법",
+      "paragraphs": [
+        "공식 문서는 업데이트로도 나아지지 않으면 앱을 다시 설치해 보라고 권합니다. 윈도우에서는 설정 앱에서 지우고 공식 다운로드 페이지에서 다시 받으면 됩니다.",
+        "1. 설정을 열고 앱, 설치된 앱 순서로 들어갑니다.",
+        "2. 앱 검색 칸에 Discord를 입력합니다. 이름 아래에 버전과 게시자가, 오른쪽에 차지하는 용량이 나옵니다.",
+        "3. 오른쪽 점 세 개를 누르고 제거를 고릅니다. 수정 항목은 눌리지 않게 흐리게 나옵니다.",
+        "4. discord.com/download에서 윈도우용 설치 파일을 받아 실행합니다. 설치가 끝나면 바로 로그인 화면이 뜹니다.",
+        "12월 22일 공식 페이지에서 받은 윈도우 x64 설치본은 1.0.9275였고, 설치된 앱 목록에는 156MB로 나왔습니다. 제거한 뒤에도 바탕 화면과 시작 메뉴 바로 가기는 남아 있어서 따로 지워야 했습니다."
+      ],
+      "sourceRefs": [
+        10,
+        9
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-installed-1222.webp",
+          "alt": "윈도우 11 설정의 앱, 설치된 앱 화면. 검색 결과 Discord 1.0.9275, Discord Inc., 156MB, 점 세 개 메뉴를 펼쳐 흐린 수정과 제거 항목",
+          "caption": "설치된 앱 목록의 Discord. 점 세 개 메뉴에서 제거를 고른다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://discord.com/download",
+          "width": 350,
+          "height": 196
+        }
+      ]
+    },
+    {
+      "title": "피닉스로 바꾸고 되돌리는 순서",
+      "paragraphs": [
+        "니트로 구독자라면 다음 순서로 바꿉니다. 바꾸기 전에 앱을 최신 버전으로 업데이트하라는 것이 12월 14일 패치 노트의 안내입니다.",
+        "1. 왼쪽 아래 톱니바퀴 아이콘을 눌러 사용자 설정을 엽니다.",
+        "2. 설정 검색 창에 Phoenix를 입력하고 결과에서 Phoenix를 고릅니다. 설정 목록의 시스템 아래 Phoenix 항목으로 들어가도 같은 화면입니다.",
+        "3. Phoenix로 전환을 누릅니다. 디스코드가 다시 시작되면서 새 앱으로 열립니다.",
+        "4. 되돌리려면 같은 Phoenix 설정에서 뒤로 전환을 누릅니다. 다시 시작되면 이전 앱으로 돌아옵니다.",
+        "전환은 기기마다 따로 적용됩니다. PC에서 바꿔도 휴대폰은 그대로라서, 모바일에서 쓰려면 휴대폰 앱 설정에서 같은 순서로 한 번 더 바꿔야 합니다. 서버와 메시지, 설정은 자동으로 넘어갑니다.",
+        "니트로인데 항목이 안 보이면 배포가 아직 닿지 않은 것일 수 있습니다. 문제가 생겨 오른쪽 위 물음표 아이콘의 피드백 보내기로 신고할 때는 로그 첨부가 기본으로 켜져 있고, 로그에 최근 들어간 서버와 채널이 담길 수 있습니다."
+      ],
+      "sourceRefs": [
+        7,
+        6,
+        8
       ],
       "figures": [
         {
@@ -91,16 +253,16 @@
       ]
     },
     {
-      "title": "디스코드 피닉스 한국어 도움말과 영어 원문 차이",
+      "title": "한국어 도움말과 영어 원문이 다른 곳",
       "paragraphs": [
-        "같은 피닉스 안내 문서라도 12월 21일 현재 한국어판과 영어판 내용이 다릅니다. 영어판은 12월 15일(UTC)에 수정됐고, 한국어판에는 그 수정이 들어가 있지 않습니다.",
-        "가장 큰 차이는 리눅스입니다. 한국어판은 얼리 액세스 기간에 리눅스에서는 쓸 수 없다고 적었고, 영어판은 윈도우, 맥, 리눅스, iOS, 안드로이드에서 쓸 수 있다고 적었습니다.",
-        "제외 대상도 다릅니다. 한국어판은 니트로 베이직만 적었지만 영어판은 니트로 베이직과 니트로 클래식을 함께 적었습니다. 브라우저 버전에서 못 쓴다는 점은 두 판이 같습니다.",
-        "리눅스로 디스코드를 쓰거나 예전 니트로 클래식 구독을 이어 온 사람은 영어 원문을 기준으로 보는 편이 정확합니다. 한국어 문서 주소의 /hc/ko/를 /hc/en-us/로 바꾸면 같은 문서의 영어판이 열립니다."
+        "같은 피닉스 안내 문서라도 12월 22일 현재 한국어판과 영어판 내용이 다릅니다. 영어판은 12월 15일(UTC)에 고쳐졌고, 한국어판에는 그 수정이 들어가 있지 않습니다.",
+        "가장 큰 차이는 리눅스입니다. 한국어판은 얼리 액세스 기간에 리눅스에서 쓸 수 없다고 적었고, 영어판은 리눅스를 쓸 수 있는 운영체제에 넣었습니다.",
+        "제외 대상도 다릅니다. 한국어판은 니트로 베이직만 적었지만 영어판은 니트로 클래식까지 함께 적었습니다. 리눅스로 디스코드를 쓰거나 예전 니트로 클래식을 이어 온 사람은 영어 원문을 기준으로 보는 편이 정확합니다.",
+        "한국어 문서 주소의 /hc/ko/를 /hc/en-us/로 바꾸면 같은 문서의 영어판이 열립니다."
       ],
       "sourceRefs": [
-        16,
-        17
+        7,
+        6
       ],
       "table": {
         "headers": [
@@ -130,196 +292,21 @@
             "이용 불가"
           ]
         ],
-        "caption": "12월 21일 디스코드 고객센터 같은 문서의 한국어판과 영어판 비교."
-      },
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-ko.webp",
-          "alt": "디스코드 고객센터 한국어 문서의 Nitro 얼리 액세스에 누가 참가할 수 있나요 항목. Windows, Mac, iOS 및 Android에서 체험 가능, 브라우저 버전 또는 Linux에서는 이용할 수 없음, Nitro Basic 구독자는 이용 불가",
-          "caption": "한국어판은 리눅스를 제외하고 니트로 베이직만 적었다.",
-          "credit": "Discord 고객센터",
-          "sourceUrl": "https://support.discord.com/hc/ko/articles/45653406599575",
-          "width": 493,
-          "height": 654
-        },
-        {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-en.webp",
-          "alt": "디스코드 고객센터 영어 문서의 Who Can Join Nitro Early Access 항목. Windows, Mac, Linux, iOS, and Android, 브라우저 버전은 제외, Nitro Basic or Nitro Classic subscribers 제외",
-          "caption": "영어판은 리눅스를 넣고 니트로 클래식까지 제외 대상으로 적었다.",
-          "credit": "Discord Support",
-          "sourceUrl": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access",
-          "width": 493,
-          "height": 654
-        }
-      ]
-    },
-    {
-      "title": "디스코드 새 앱 메모리 290MB, 지금까지 나온 공식 숫자",
-      "paragraphs": [
-        "메모리에 대해 회사가 내놓은 숫자는 아직 11월 발표 때의 것뿐입니다. CTO 스타니슬라프 비시넵스키가 11월 4일(미국 시간) 올린 작업 관리자 화면에서 개발 중인 새 앱은 Discord Phoenix라는 이름으로 290.2MB였습니다.",
-        "CTO는 이 화면이 계정 2개를 동시에 켠 상태라고 답했습니다. 같은 화면의 크롬과 노션 숫자는 열어 둔 상태가 제각각이라 일대일로 비교할 수 없고, 지금 앱과 같은 PC, 같은 조건으로 잰 공식 비교 수치도 나오지 않았습니다.",
-        "공식 도움말의 표현도 지금 앱이 쓰는 RAM과 CPU의 일부만 쓴다는 정도입니다. 내 PC에서 얼마나 줄어드는지는 전환 전후를 직접 재 보는 수밖에 없습니다.",
-        "화면은 Zed 편집기 팀이 만든 러스트용 화면 프레임워크 GPUI로 그립니다. 그래픽 카드를 써서 화면을 직접 그리는 방식이고, 모바일은 운영체제 기본 화면 부품을 쓰되 동작 코드는 PC 앱과 같은 러스트 코드를 나눠 씁니다.",
-        "실행 속도 비교 영상도 있습니다. 11월 5일 디스코드 공식 계정은 노트북 두 대에서 지금 앱과 새 앱을 나란히 켜는 영상을 올렸고, CTO는 메모리보다 눌렀을 때 바로 반응하는 점이 더 큰 변화라고 적었습니다."
-      ],
-      "sourceRefs": [
-        1,
-        4,
-        16,
-        8,
-        9,
-        2,
-        3
-      ],
-      "embeds": [
-        {
-          "type": "x",
-          "url": "https://x.com/svishnevskiy/status/2118081920194203799",
-          "author": "Stanislav",
-          "handle": "svishnevskiy",
-          "text": "We've been early adopters of Rust since 2018 and a lot of our infra, voice tech, and even some of the current client is already Rust, the holy grail was getting the whole client there. That means Electron goes away, and so does React Native, mobile keeps native UI but shares app code with desktop through Rust.",
-          "postedAt": "2026-11-04T20:44:16Z"
-        }
-      ]
-    },
-    {
-      "title": "내 PC에서 디스코드 메모리 사용량 확인하는 법",
-      "paragraphs": [
-        "1. 윈도우에서 Ctrl, Shift, Esc를 함께 눌러 작업 관리자를 엽니다.",
-        "2. 프로세스 탭에서 Discord 항목을 찾습니다. 항목에 적힌 메모리 값이 여러 하위 프로세스를 합친 값이고, 왼쪽 화살표로 펼치면 나뉜 프로세스가 보입니다.",
-        "3. 디스코드를 켜고 몇 분 지난 뒤, 평소 들어가는 서버 몇 곳을 둘러본 상태에서 숫자를 적어 둡니다. 막 켠 직후에는 숫자가 계속 움직입니다.",
-        "4. 피닉스로 바꾸거나 아래 설정을 바꾼 다음 같은 순서로 다시 재서 비교합니다. 서버 수, 열어 둔 채널, 음성 채널 참여 여부를 맞춰야 비교가 됩니다.",
-        "피닉스로 바꾼 PC에서는 작업 관리자에 표시되는 앱 이름이 달라질 수 있습니다. 11월 CTO 화면에서는 개발 중인 새 앱이 Discord Phoenix라는 이름으로 떠 있었습니다.",
-        "이 방법은 니트로가 없어도 지금 앱의 부담을 확인할 때 그대로 씁니다. 게임과 같이 켜 둔 상태에서 게임 프레임이 떨어진다면 메모리 숫자와 함께 CPU 칸도 같이 보는 편이 원인을 찾기 쉽습니다."
-      ],
-      "sourceRefs": [
-        6,
-        16,
-        1
-      ]
-    },
-    {
-      "title": "지금 디스코드 앱이 무거운 이유와 9월 패치 결과",
-      "paragraphs": [
-        "지금 디스코드 PC 앱은 Electron 위에서 돌아갑니다. 웹 기술로 만든 화면을 데스크톱 앱처럼 띄우는 도구라서 앱마다 크롬과 같은 브라우저 엔진을 통째로 싣고 다니고, 그만큼 메모리를 씁니다. 작업 관리자에서 디스코드 항목이 프로세스 여러 개로 나뉘어 보이는 것도 이 구조 때문입니다.",
-        "9월 8일 패치 노트를 보면 PC 앱의 Electron을 42 버전으로 올린 뒤 CPU 사용량 중앙값은 약 17% 줄었지만 메모리 사용량 중앙값은 약 4% 늘었습니다. 회사가 자체 측정 도구로 잰 값입니다.",
-        "Electron 안에서 고쳐 CPU는 아꼈지만 메모리는 오히려 조금 늘었고, 결국 바탕 자체를 러스트로 바꾸는 쪽으로 간 흐름입니다."
-      ],
-      "sourceRefs": [
-        5,
-        1
-      ],
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-patchnotes.png",
-          "alt": "디스코드 9월 8일 패치 노트의 Highlights 목록. 빨간 테두리 안에 Electron 42 업그레이드로 p50 CPU 사용량이 약 17% 개선되고 p50 메모리 사용량이 약 4% 늘었다는 문장이 있다.",
-          "caption": "Electron 42로 올린 뒤 CPU는 약 17% 줄고 메모리는 약 4% 늘었다는 9월 패치 노트 항목",
-          "credit": "Discord Blog",
-          "sourceUrl": "https://discord.com/blog/discord-patch-notes-september-8-2026",
-          "width": 1255,
-          "height": 870
-        }
-      ]
-    },
-    {
-      "title": "지금 앱에서 디스코드 메모리와 렉 줄이는 설정",
-      "paragraphs": [
-        "피닉스를 못 쓰는 동안에는 지금 앱 설정으로 부담을 줄입니다. 디스코드 시스템 요구 사항 문서가 가장 먼저 권하는 건 앱을 최신 버전으로 업데이트하고, 그래도 이상하면 다시 설치해 보는 것입니다.",
-        "그다음은 움직이는 그림 줄이기입니다. 사용자 설정의 접근성 메뉴에서 디스코드 창이 활성화됐을 때 GIF 자동 재생 항목과 움직이는 이모지 재생 항목을 끕니다. 그림은 눌렀을 때만 움직입니다.",
-        "PC 앱이라면 사용자 설정의 고급 메뉴에서 하드웨어 가속을 끌 수 있습니다. 화면 그리기를 그래픽 카드에 맡기는 기능이라, 끄면 게임과 그래픽 카드를 나눠 쓰는 부담이 줄어드는 대신 CPU가 일을 더 합니다.",
-        "어느 쪽이 나은지는 PC마다 다릅니다. 바꾼 뒤 앱을 다시 시작하고 작업 관리자 숫자와 게임 프레임을 전후로 비교하면 됩니다. 방송 중이라면 화면 공유 창 점 세 개 메뉴에서 방송 화질을 낮추는 방법도 공식 안내에 있습니다.",
-        "게임 오버레이도 볼 만합니다. 디스코드는 2024년 4월 새 오버레이를 모든 게임에서 기본으로 켜지게 했고, 렉이나 게임 튕김이 생기면 그 게임만 오버레이를 끄라고 안내합니다. 오버레이는 윈도우에서만 동작합니다.",
-        "이 설정들로 메모리가 얼마나 줄어드는지 디스코드가 밝힌 수치는 없습니다. 바꾸기 전에 작업 관리자 숫자를 적어 두면 무엇이 효과가 있었는지 바로 보입니다."
-      ],
-      "sourceRefs": [
-        6,
-        7,
-        14
-      ],
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-support.png",
-          "alt": "디스코드 고객센터 문서의 렉 해결 목록. GIF 자동 재생 끄기, 움직이는 이모지 끄기 항목 아래 빨간 테두리 안에 PC 앱에서 사용자 설정, 고급, 하드웨어 가속 끄기 경로가 적혀 있다.",
-          "caption": "공식 도움말의 렉 해결 목록. 하드웨어 가속은 사용자 설정의 고급 메뉴에 있다",
-          "credit": "Discord Support",
-          "sourceUrl": "https://support.discord.com/hc/en-us/articles/213491697",
-          "width": 1115,
-          "height": 880
-        }
-      ],
-      "links": [
-        {
-          "label": "디스코드 시스템 요구 사항과 렉 해결 방법(공식 도움말)",
-          "url": "https://support.discord.com/hc/en-us/articles/213491697"
-        },
-        {
-          "label": "디스코드 게임 오버레이 설정(공식 도움말)",
-          "url": "https://support.discord.com/hc/en-us/articles/217659737-Game-Overlay-101"
-        }
-      ]
-    },
-    {
-      "title": "지금 디스코드 앱과 피닉스 비교",
-      "paragraphs": [
-        "겉모습은 거의 같습니다. CTO는 새 앱이 지금 앱과 똑같이 생기고 똑같이 동작한다고 답했고, 공식 도움말도 이미 쓰던 디스코드와 같은 기능에 몇 가지 개선이 더해졌다고 설명합니다.",
-        "달라지는 곳은 바탕 기술, 이용 대상, 되돌리기 같은 부분입니다. 아래 표는 공식 도움말과 패치 노트, CTO 게시물에 적힌 내용만 맞춘 것입니다.",
-        "쓰는 사람 입장에서 판단이 갈리는 줄은 메모리와 브라우저 버전입니다. 메모리는 같은 조건 비교 수치가 아직 없어서 직접 재 봐야 하고, 브라우저로만 쓰는 사람은 얼리 액세스 기간에는 피닉스를 고를 수 없습니다."
-      ],
-      "sourceRefs": [
-        12,
-        16,
-        5,
-        1
-      ],
-      "table": {
-        "headers": [
-          "항목",
-          "지금 앱",
-          "피닉스"
-        ],
-        "rows": [
-          [
-            "바탕 기술",
-            "PC는 Electron, 모바일은 React Native",
-            "러스트, PC 화면은 GPUI"
-          ],
-          [
-            "이용 대상",
-            "모든 사용자",
-            "니트로 얼리 액세스, 일부 A/B 테스트"
-          ],
-          [
-            "브라우저 버전",
-            "있음",
-            "얼리 액세스 기간에는 없음"
-          ],
-          [
-            "바꾸는 범위",
-            "해당 없음",
-            "기기마다 따로, 언제든 되돌림"
-          ],
-          [
-            "메모리 공식 숫자",
-            "9월 패치 뒤 중앙값 약 4% 증가",
-            "11월 개발 빌드 290.2MB, 계정 2개"
-          ]
-        ],
-        "caption": "디스코드 공식 도움말, 9월 8일 패치 노트, CTO X 게시물 기준."
+        "caption": "12월 22일 디스코드 고객센터 같은 문서의 한국어판과 영어판."
       }
     },
     {
-      "title": "피닉스가 필요한 사람과 아직 기다려도 되는 경우",
+      "title": "니트로 구독 여부에 따라 지금 할 일",
       "paragraphs": [
-        "이미 니트로를 쓰고 있다면 지금 바꿔 볼 만합니다. 추가 비용이 없고, 기기마다 따로 바꾸며 언제든 되돌릴 수 있어서 PC 한 대에서 먼저 써 보는 부담이 적습니다. 램 16GB 이하 PC에서 게임과 음성 채팅을 같이 켜는 사람에게 특히 맞습니다.",
-        "여러 계정을 오가는 사람에게도 맞습니다. 공식 도움말은 PC와 모바일 모두에서 계정 전환을 지원하는 것을 피닉스의 개선점으로 꼽았습니다.",
-        "반대로 브라우저로만 디스코드를 쓰는 사람은 얼리 액세스 대상이 아닙니다. 니트로 베이직이나 무료 사용자도 지금은 기다려야 하고, 피닉스만 보고 니트로를 결제하기에는 전체 공개 날짜가 정해지지 않았다는 점을 같이 봐야 합니다.",
-        "BetterDiscord나 Vencord처럼 지금 앱 위에 얹어 쓰는 꾸미기 도구를 쓰는 사람도 서두를 이유가 적습니다. 새 앱에서 이런 도구가 어떻게 되는지 디스코드가 밝힌 내용은 없습니다.",
-        "안드로이드에서 Go Live로 방송하는 사람은 첫 빌드에서 이 기능이 동작하지 않았다는 점을 기억해 두면 됩니다. 바꾼 뒤 방송이 안 되면 뒤로 전환으로 이전 앱에 돌아가면 됩니다."
+        "이미 니트로를 쓰고 있다면 피닉스를 PC 한 대에서 먼저 켜 볼 만합니다. 추가 비용이 없고 언제든 되돌릴 수 있어서, 전환 전후 작업 관리자 숫자를 같은 조건으로 재 보면 내 PC에서 얼마나 가벼워지는지 바로 나옵니다.",
+        "램 16GB 이하 PC에서 게임과 음성 채팅을 같이 켜는 사람이 효과를 가장 크게 느낄 쪽입니다. 여러 계정을 오가는 사람에게도 PC와 모바일 계정 전환 지원이 도움이 됩니다.",
+        "니트로가 없다면 피닉스만 보고 결제할 이유는 크지 않습니다. 전체 공개 날짜가 없고, 자동 실행 끄기와 알림 영역에서 완전히 종료하기, GIF와 이모티콘 재생 끄기만으로도 지금 앱이 쉬는 시간의 메모리를 줄일 수 있습니다.",
+        "브라우저로만 디스코드를 쓰는 사람은 얼리 액세스 대상이 아닙니다. 공식 문서는 이 경우 브라우저를 최신으로 맞추고 열어 둔 탭과 창 수를 줄이라고 안내합니다.",
+        "BetterDiscord나 Vencord처럼 지금 앱 위에 얹어 쓰는 꾸미기 도구를 쓰는 사람도 서두를 이유가 적습니다. 새 앱에서 이런 도구가 어떻게 되는지 디스코드가 밝힌 내용은 없습니다."
       ],
       "sourceRefs": [
-        16,
-        11,
-        19
+        6,
+        10
       ]
     }
   ],
@@ -327,17 +314,7 @@
     {
       "name": "X: @svishnevskiy 러스트 전환 발표",
       "url": "https://x.com/svishnevskiy/status/2118081920194203799",
-      "description": "디스코드 CTO가 앱 전체를 러스트로 옮기고 Electron과 React Native를 걷어 낸다고 밝힌 글. 작업 관리자 화면 첨부"
-    },
-    {
-      "name": "X: @discord 실행 속도 비교 영상",
-      "url": "https://x.com/discord/status/2118401057571369252",
-      "description": "지금 앱과 러스트로 다시 만든 새 버전을 나란히 실행한 디스코드 공식 계정 영상"
-    },
-    {
-      "name": "X: @svishnevskiy 실행 속도 영상",
-      "url": "https://x.com/svishnevskiy/status/2118398632236073156",
-      "description": "메모리보다 반응 속도가 더 큰 변화라고 설명한 CTO 글과 영상"
+      "description": "디스코드 CTO가 앱 전체를 러스트로 옮긴다고 밝힌 글. 개발 중인 새 앱 290.2MB 작업 관리자 화면 첨부"
     },
     {
       "name": "X: @svishnevskiy 계정 2개 동시 실행 답글",
@@ -360,46 +337,6 @@
       "description": "게임 오버레이 켜고 끄는 법과 렉이 생기면 해당 게임만 끄라는 안내"
     },
     {
-      "name": "GPUI 공식 사이트",
-      "url": "https://www.gpui.rs/",
-      "description": "Zed 개발진이 만든 그래픽 카드 가속 러스트 화면 프레임워크 소개"
-    },
-    {
-      "name": "X: @svishnevskiy 모바일 앱 영상",
-      "url": "https://x.com/svishnevskiy/status/2118753826815742254",
-      "description": "모바일 앱도 같은 러스트 코드로 운영체제 기본 화면을 움직인다는 설명"
-    },
-    {
-      "name": "X: @svishnevskiy 웹 버전 답글",
-      "url": "https://x.com/svishnevskiy/status/2118405025030639788",
-      "description": "실행 환경에 따라 HTML이나 GPUI로 그리는 자체 화면 계층을 만든다는 답글"
-    },
-    {
-      "name": "X: @svishnevskiy 다중 계정 답글",
-      "url": "https://x.com/svishnevskiy/status/2118462500719280429",
-      "description": "새 앱이 PC와 모바일 모두 다중 계정을 완전히 지원한다는 답글"
-    },
-    {
-      "name": "X: @svishnevskiy 화면 동일 답글",
-      "url": "https://x.com/svishnevskiy/status/2118092321346756616",
-      "description": "새 앱이 지금 앱과 똑같이 생기고 똑같이 동작한다는 답글"
-    },
-    {
-      "name": "X: @svishnevskiy 안드로이드 앱 내력 답글",
-      "url": "https://x.com/svishnevskiy/status/2118084605865865410",
-      "description": "iOS 앱은 처음부터 React Native였고 안드로이드는 기능을 맞추려고 몇 년 전 옮겼다는 답글"
-    },
-    {
-      "name": "Discord Support: [Known Issue] Game Overlay",
-      "url": "https://support.discord.com/hc/en-us/articles/25289844838551--Known-Issue-Game-Overlay",
-      "description": "2024년 4월 15일부터 새 오버레이가 모든 게임에서 기본으로 켜진다는 안내"
-    },
-    {
-      "name": "X: @svishnevskiy 웹 버전 WASM 답글",
-      "url": "https://x.com/svishnevskiy/status/2118084283650994414",
-      "description": "웹은 HTML로 그리고 동작 코드는 WASM으로 돌린다는 답글"
-    },
-    {
       "name": "Discord Support: How to Try Discord Phoenix with Nitro Early Access",
       "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access",
       "description": "피닉스 얼리 액세스 대상(윈도우, 맥, 리눅스, iOS, 안드로이드), 니트로 베이직과 클래식 제외, 전환과 되돌리기, FAQ. 2026년 12월 15일 UTC 수정"
@@ -415,20 +352,20 @@
       "description": "12월 10일 피닉스 니트로 얼리 액세스 배포, 설정에서 Phoenix 검색, 확인 전 앱 업데이트 안내"
     },
     {
-      "name": "Discord Town Hall: Discord Phoenix 공지",
-      "url": "https://discord.com/announcements/889960284020699156/1580724934261481522",
-      "description": "니트로 얼리 액세스 배포 이유와 안드로이드 Go Live 알려진 문제"
+      "name": "Discord 다운로드",
+      "url": "https://discord.com/download",
+      "description": "윈도우, 맥, 리눅스용 디스코드 공식 설치 파일 페이지"
     },
     {
-      "name": "X: @discord 피닉스 배포 공지",
-      "url": "https://x.com/discord/status/2131136827193229591",
-      "description": "피닉스 니트로 얼리 액세스 배포와 Settings > Phoenix 안내"
+      "name": "Discord 고객센터: Discord 시스템 요구 사항(한국어)",
+      "url": "https://support.discord.com/hc/ko/articles/213491697",
+      "description": "지연 문제를 고치는 방법의 한국어 메뉴 이름(접근성, 고급, 하드웨어 가속)"
     }
   ],
   "resources": [
     {
-      "name": "디스코드 렉 해결 공식 도움말",
-      "url": "https://support.discord.com/hc/en-us/articles/213491697",
+      "name": "디스코드 지연 문제 해결 공식 도움말",
+      "url": "https://support.discord.com/hc/ko/articles/213491697",
       "type": "공식 문서",
       "description": "시스템 요구 사항과 앱이 느릴 때 바꿀 설정 목록"
     },
@@ -439,16 +376,16 @@
       "description": "오버레이를 켜고 끄는 위치와 게임별 설정"
     },
     {
-      "name": "디스코드 패치 노트 모음",
-      "url": "https://discord.com/blog/discord-patch-notes-september-8-2026",
-      "type": "공식 블로그",
-      "description": "성능 개선 수치가 실리는 디스코드 엔지니어링 패치 노트"
+      "name": "피닉스 얼리 액세스 도움말",
+      "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access",
+      "type": "공식 문서",
+      "description": "피닉스 대상, 전환과 되돌리기, 버그 신고 방법"
     },
     {
-      "name": "GPUI",
-      "url": "https://www.gpui.rs/",
-      "type": "공식 문서",
-      "description": "새 디스코드 앱이 쓰는 러스트 화면 프레임워크"
+      "name": "디스코드 다운로드",
+      "url": "https://discord.com/download",
+      "type": "공식 페이지",
+      "description": "윈도우, 맥, 리눅스용 설치 파일"
     }
   ],
   "discovery": {
@@ -457,7 +394,7 @@
     "xPosts": []
   },
   "mediaReview": {
-    "checkedAt": "2026-12-21T02:05:00+09:00",
+    "checkedAt": "2026-12-22T03:40:00+09:00",
     "status": "included",
     "candidates": [
       {
@@ -470,9 +407,9 @@
       {
         "sourceUrl": "https://discord.com/blog/discord-patch-notes-september-8-2026",
         "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-patchnotes.png",
-        "decision": "included",
+        "decision": "excluded",
         "rightsBasis": "Screenshot of public official page for commentary",
-        "reason": "Electron 42 이후 CPU와 메모리 변화가 적힌 공식 패치 노트 화면이라 포함."
+        "reason": "같은 내용을 직접 찍은 화면과 표로 보여 주게 돼 뺌."
       },
       {
         "sourceUrl": "https://support.discord.com/hc/en-us/articles/213491697",
@@ -485,8 +422,8 @@
         "sourceUrl": "https://x.com/svishnevskiy/status/2118081920194203799",
         "assetUrl": "https://x.com/svishnevskiy/status/2118081920194203799",
         "decision": "excluded",
-        "rightsBasis": "Official X post embed only",
-        "reason": "작업 관리자 사진이 붙은 공식 글이라 파일 대신 임베드로 보여 줌."
+        "rightsBasis": "Link only",
+        "reason": "작업 관리자 사진이 붙은 공식 글이라 본문에 넣지 않고 출처 링크로만 둠."
       },
       {
         "sourceUrl": "https://www.gpui.rs/",
@@ -498,9 +435,9 @@
       {
         "sourceUrl": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-patch-1214.webp",
-        "decision": "included",
+        "decision": "excluded",
         "rightsBasis": "Screenshot of public official page for commentary",
-        "reason": "피닉스 얼리 액세스 배포가 적힌 공식 패치 노트 화면이라 포함."
+        "reason": "같은 내용을 직접 찍은 화면과 표로 보여 주게 돼 뺌."
       },
       {
         "sourceUrl": "https://support.discord.com/hc/ko/articles/45653406599575",
@@ -512,16 +449,44 @@
       {
         "sourceUrl": "https://support.discord.com/hc/ko/articles/45653406599575",
         "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-ko.webp",
-        "decision": "included",
+        "decision": "excluded",
         "rightsBasis": "Screenshot of public official page for commentary",
-        "reason": "얼리 액세스 대상이 적힌 한국어 공식 도움말 화면이라 포함."
+        "reason": "같은 내용을 직접 찍은 화면과 표로 보여 주게 돼 뺌."
       },
       {
         "sourceUrl": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access",
         "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-phoenix-en.webp",
-        "decision": "included",
+        "decision": "excluded",
         "rightsBasis": "Screenshot of public official page for commentary",
-        "reason": "얼리 액세스 대상이 적힌 영어 공식 도움말 화면이라 포함."
+        "reason": "같은 내용을 직접 찍은 화면과 표로 보여 주게 돼 뺌."
+      },
+      {
+        "sourceUrl": "https://discord.com/download",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr-1222.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
+        "reason": "작업 관리자에서 디스코드 묶음의 메모리 값을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://discord.com/download",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-tray-1222.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
+        "reason": "알림 영역에서 디스코드를 완전히 끄는 메뉴 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://discord.com/download",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup-1222.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
+        "reason": "윈도우 시작 프로그램의 디스코드 항목 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://discord.com/download",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-installed-1222.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
+        "reason": "설치된 앱 목록의 디스코드 버전과 제거 메뉴 화면이라 포함."
       }
     ]
   },
