@@ -57,7 +57,7 @@
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr-1222.webp",
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr2-1222.webp",
           "alt": "윈도우 11 작업 관리자 프로세스 탭. 이름 열과 메모리 열만 잘라 붙인 화면. 앱 묶음의 Discord(6) 줄 메모리 칸에 285.8MB",
           "caption": "로그인 화면만 띄운 상태. Discord(6) 묶음이 285.8MB다.",
           "credit": "BlueBWorks",
@@ -150,7 +150,7 @@
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup-1222.webp",
+          "src": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup2-1222.webp",
           "alt": "윈도우 11 설정의 앱, 시작 프로그램 화면. Discord, Discord Inc., 측정되지 않음 항목 오른쪽 스위치가 켬",
           "caption": "설치 직후 켬으로 등록돼 있다. 스위치를 누르면 끔으로 바뀐다.",
           "credit": "BlueBWorks",
@@ -462,7 +462,7 @@
       },
       {
         "sourceUrl": "https://discord.com/download",
-        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr-1222.webp",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-taskmgr2-1222.webp",
         "decision": "included",
         "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
         "reason": "작업 관리자에서 디스코드 묶음의 메모리 값을 보여 주는 화면이라 포함."
@@ -476,7 +476,7 @@
       },
       {
         "sourceUrl": "https://discord.com/download",
-        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup-1222.webp",
+        "assetUrl": "https://bluebworks.com/assets/editorial/discord-memory-usage-rust-client-2026-startup2-1222.webp",
         "decision": "included",
         "rightsBasis": "BlueBWorks original screenshot taken on a Windows 11 PC",
         "reason": "윈도우 시작 프로그램의 디스코드 항목 화면이라 포함."
