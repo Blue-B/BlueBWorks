@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:55:00 GMT</lastBuildDate>
     <item>
       <title>챗GPT 공유 링크 만들기와 삭제, 받는 사람에게 보이는 범위</title>
       <link>https://bluebworks.com/articles/chatgpt-shared-link-delete/</link>
@@ -260,7 +260,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/llama-cpp-install-windows-cpu-web-ui-2026/</guid>
       <pubDate>Sat, 14 Nov 2026 12:42:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>llama.cpp 1.0이 나온 김에 윈도우용 CPU 빌드를 받아 0.8B GGUF 모델을 올리고 웹 채팅 화면과 API까지 띄웠습니다. 압축 파일은 25MB, 그래픽카드 없이 초당 3.6~3.8토큰이 나왔습니다.</description>
+      <description>llama.cpp 윈도우 CPU 빌드(b13581, 1.2.0-dev)를 받아 0.8B GGUF 모델로 속도를 재고, Llama Chat 웹 화면에서 생각 단계 설정을 바꿔 가며 같은 질문을 던졌습니다. 압축 파일 하나로 끝나는 설치 순서와 winget 경로 비교, 생각 단계를 끄는 위치까지 정리했습니다.</description>
     </item>
     <item>
       <title>MuJoCo 설치 방법, 4.0 웹 뷰어로 물리 시뮬레이션 띄우기</title>
@@ -292,7 +292,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/nvm-install-ubuntu-wsl-node-version-2026/</guid>
       <pubDate>Fri, 13 Nov 2026 06:40:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>nvm 0.41.0을 우분투(WSL)에 설치하고 Node LTS 설치, .nvmrc로 폴더마다 버전 바꾸기, 기본 버전 지정까지 실제 명령과 결과로 정리합니다.</description>
+      <description>nvm 0.42.0을 우분투 24.04(WSL)에 설치하고 Node LTS를 받는 순서, 받은 Node 26이 libatomic.so.1 오류로 안 뜰 때 고치는 법, .nvmrc로 폴더마다 버전 바꾸기, 새 prune 명령과 지우는 법까지 실제 터미널 화면으로 정리했습니다.</description>
     </item>
     <item>
       <title>제미나이 4 하이드로젠 무료 사용법, AI 스튜디오에서 고르기</title>
