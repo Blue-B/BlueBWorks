@@ -1,0 +1,358 @@
+{
+  "slug": "chatgpt-shared-link-delete",
+  "title": "챗GPT 공유 링크 만들기와 삭제, 받는 사람에게 보이는 범위",
+  "seoTitle": "챗GPT 공유 링크 삭제와 확인 방법, 공유 대화 보이는 범위",
+  "summary": "공유 버튼을 누르면 링크가 바로 복사되고, 만든 링크는 설정의 데이터 관리에서 모아 보고 지웁니다. 받는 사람 화면과 삭제 뒤 화면까지 실제로 열어 봤습니다.",
+  "category": "AI 사용법",
+  "announcedAt": "2026-12-21",
+  "publishedAt": "2026-12-21T09:25:32+09:00",
+  "verifiedAt": "2026-12-21T09:25:32+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "챗GPT 공유 링크",
+    "챗GPT 공유링크 삭제",
+    "챗GPT 대화 공유",
+    "공유 링크 확인 방법",
+    "챗GPT 데이터 관리",
+    "챗GPT 개인정보",
+    "ChatGPT shared links",
+    "챗GPT 사용법"
+  ],
+  "sections": [
+    {
+      "title": "공유 링크는 대화를 읽기 전용 사본으로 보여 주는 주소입니다",
+      "paragraphs": [
+        "챗GPT 공유 링크는 내 대화를 다른 사람이 볼 수 있게 만든 주소입니다. 주소는 chatgpt.com/share/로 시작하고, 링크를 받은 사람은 누구나 그 대화 내용을 볼 수 있습니다.",
+        "링크로 내 계정에 들어올 수는 없습니다. 다만 링크를 가진 사람이면 누구나 볼 수 있고, 받은 사람이 주소를 다시 다른 곳에 퍼뜨리는 것도 막을 방법이 없습니다.",
+        "쓰임새는 단순합니다. 여행 일정표나 요리법처럼 챗GPT에게 받은 답을 가족 단톡방에 그대로 보여 줄 때, 긴 답을 통째로 복사해 붙이는 대신 링크 하나로 질문과 답을 원래 모양 그대로 보여 줄 수 있습니다.",
+        "그래서 만드는 법보다 중요한 것이 지금 열려 있는 링크를 찾고 지우는 법입니다. 예전에 보낸 링크가 몇 개인지 기억하는 사람은 드뭅니다.",
+        "이번에는 웹 챗GPT 개인 계정에서 시험용 대화를 하나 만들어 공유하고, 받는 사람 화면을 열어 본 뒤 설정에서 링크를 지우고 대화까지 삭제해 보았습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "대화 위 공유 버튼을 누르면 링크가 바로 복사됩니다",
+      "paragraphs": [
+        "시험용으로 겨울철 실내 습도를 묻는 짧은 대화를 만들었습니다. 답이 끝나면 화면 맨 위 제목 오른쪽에 위쪽 화살표 모양의 공유 버튼이 켜집니다.",
+        "이 버튼을 누르자 따로 창이 뜨지 않고 초록색 알림이 바로 나왔습니다. 공개 링크가 복사되었고 링크가 있으면 누구나 이 대화를 볼 수 있다는 문구, 그리고 링크 관리 버튼이 함께 보입니다.",
+        "OpenAI 도움말은 공유를 누른 뒤 링크 만들기나 링크 복사를 고르라고 안내하면서, 화면에 보이는 선택지는 계정마다 다르다고 적어 두었습니다. 이번 화면에서는 누르는 순간 주소가 클립보드에 들어갔으니, 시험 삼아 눌러 보는 것만으로도 링크가 생긴다고 보는 편이 안전합니다.",
+        "제목을 눌러 여는 메뉴에도 공유와 링크 복사가 따로 있습니다. 메뉴의 공유를 눌렀을 때도 같은 초록색 알림이 떴습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-toast.png",
+          "alt": "챗GPT 대화 화면 위쪽에 공개 링크가 복사되었습니다라는 초록색 알림과 링크 관리 버튼이 떠 있다",
+          "caption": "공유 버튼을 누르자마자 뜬 알림",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+          "width": 537,
+          "height": 587
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "받는 사람에게는 읽기 전용 사본으로 보입니다",
+      "paragraphs": [
+        "복사된 주소를 열면 맨 위에 공유된 ChatGPT 채팅의 복사본이며 메모리에 추가되지 않는다는 문구가 나옵니다. 그 아래로 질문과 답이 원래 대화와 같은 모양으로 이어집니다.",
+        "아래 입력창에는 이 대화는 읽기 전용이라는 안내가 들어가 있어 그 상태로는 글을 쓸 수 없습니다. 대화 신고 버튼도 위쪽에 함께 보입니다.",
+        "주소를 처음 열었을 때는 한동안 빈 화면만 나오다가 새로 고침을 하니 내용이 떴습니다. 도움말도 새 링크가 열리기까지 잠시 걸릴 수 있으니 로딩 화면이면 기다렸다가 다시 열라고 적어 두었습니다.",
+        "공유 대화는 기본적으로 이름 없이 보입니다. 다만 예전 방식으로 만든 링크에는 만든 사람 이름이 보일 수 있다고 하니, 오래된 링크라면 미리 보기를 한 번 열어 보는 것이 좋습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-view.png",
+          "alt": "공유 링크를 연 화면 위에 공유된 ChatGPT 채팅의 복사본입니다 메모리에 추가되지 않습니다라는 문구와 질문, 답이 보인다",
+          "caption": "링크를 연 화면 맨 위의 복사본 안내",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+          "width": 537,
+          "height": 775
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "링크를 만든 뒤에 이어 쓴 대화는 원래 주소에 붙지 않습니다",
+      "paragraphs": [
+        "공유한 뒤 같은 대화에 방이 10평이면 젖은 수건을 몇 장 걸면 되는지 한 번 더 물었습니다. 답이 끝난 뒤 처음 복사한 주소를 새로 고쳐 열어 보니 첫 질문과 첫 답까지만 보였습니다.",
+        "도움말 설명과 같습니다. 개인 계정의 대화 링크는 링크를 만들거나 업데이트한 때의 내용을 담고, 나중에 더한 메시지는 저절로 들어가지 않습니다.",
+        "후속 질문 뒤에 대화 위 공유를 다시 누르자 처음과 같은 초록색 알림이 떴습니다. 알림에는 링크 관리와 닫기 버튼만 있었고, 도움말에 나오는 링크 업데이트 버튼은 이 화면에서 보이지 않았습니다. 처음 주소를 다시 열어도 여전히 첫 답까지만 보였습니다.",
+        "뒤에 나눈 내용까지 보여 주고 싶다면 공유를 다시 눌러 새로 받은 주소를 보내야 합니다. 반대로 공유한 뒤에 개인적인 얘기를 이어 써도 이미 보낸 주소로는 보이지 않는다는 뜻이기도 합니다.",
+        "회사나 학교에서 쓰는 Business, Enterprise, Edu 워크스페이스는 다릅니다. 이곳 링크는 같은 워크스페이스 사람만 열 수 있고, 공유 뒤에 쓴 메시지가 링크에 들어갈 수 있다고 도움말에 적혀 있습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "답 하나만 보내려면 답 아래 공유 아이콘을 씁니다",
+      "paragraphs": [
+        "대화 전체가 아니라 답 하나만 보여 주고 싶을 때는 그 답 아래 아이콘 줄에서 공유를 누릅니다. 이때는 바로 복사되지 않고 미리 보기 창이 먼저 뜹니다.",
+        "창에는 고른 답의 미리 보기와 이 메시지의 공개 링크 공유라는 제목, X와 LinkedIn, Reddit 버튼, 링크 복사 버튼이 있습니다. 앞 질문이나 다른 답은 미리 보기에 들어가지 않았습니다.",
+        "도움말도 개별 답을 공유하면 링크에 대화 전체가 아니라 그 답만 담기도록 할 수 있다고 설명합니다. 답이 아직 만들어지는 중이면 끝날 때까지 보이지 않을 수 있습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-response.png",
+          "alt": "답 하나 공유 창에 10평 수건 장수 답의 미리 보기와 이 메시지의 공개 링크 공유 문구, X, LinkedIn, Reddit, 링크 복사 버튼이 있다",
+          "caption": "답 하나만 공유할 때 뜨는 미리 보기 창",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+          "width": 495,
+          "height": 590
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "만든 링크는 설정의 데이터 관리에서 모아 봅니다",
+      "paragraphs": [
+        "그동안 만든 링크는 한곳에 모여 있습니다. 왼쪽 아래 프로필을 눌러 설정을 열고 데이터 관리로 들어가면 맨 위에 공유 링크 줄과 관리 버튼이 있습니다.",
+        "도움말 메뉴 이름은 데이터 제어인데, 이번에 본 웹 화면 제목은 데이터 관리였습니다. 주소창에 chatgpt.com/settings/data-controls를 넣어도 같은 화면이 열립니다.",
+        "같은 화면 바로 아래에는 모델 개선을 위한 데이터 학습 허용 스위치가 있습니다. 이 스위치를 끄거나 켜도 이미 만든 공유 링크는 지워지지 않고 열 수 있는 사람도 그대로라서, 링크는 따로 지워야 합니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-datacontrols.png",
+          "alt": "설정의 데이터 관리 화면 맨 위에 공유 링크 줄과 관리 버튼, 그 아래 모델 개선을 위한 데이터 학습 허용 스위치가 보인다",
+          "caption": "데이터 관리 맨 위의 공유 링크 관리 버튼",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7730893-data-controls-faq",
+          "width": 537,
+          "height": 425
+        }
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "목록의 휴지통은 확인 창 없이 바로 지웁니다",
+      "paragraphs": [
+        "관리를 누르면 공유 링크 창이 열리고 이름, 유형, 공유 날짜가 줄마다 나옵니다. 유형에는 채팅뿐 아니라 이미지도 섞여 있어서, 예전에 공유한 그림 링크도 여기서 함께 정리할 수 있습니다.",
+        "이름을 누르면 그 링크가 열리고, 오른쪽 휴지통을 누르면 지워집니다. 이번에 휴지통을 눌렀을 때는 확인 창이 뜨지 않고 그 줄에 도는 표시가 잠깐 보인 뒤 목록에서 빠졌습니다.",
+        "같은 대화를 여러 번 공유하면 제목이 같은 줄이 여러 개 생길 수 있습니다. 실제로 이번 목록에도 같은 제목이 두 줄 보였으니, 지우기 전에 날짜와 이름을 눌러 열리는 내용을 먼저 확인하세요.",
+        "맨 아래 모든 공유 링크 삭제 버튼은 목록 전체를 한 번에 지웁니다. 이번에는 다른 링크가 남아 있어 누르지 않았습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-list.png",
+          "alt": "공유 링크 창에 링크를 삭제하면 다른 사람이 볼 수 없고 원본은 삭제되지 않는다는 안내와 겨울철 습도와 가습법 채팅 줄, 휴지통 아이콘이 보인다",
+          "caption": "공유 링크 목록의 첫 줄과 휴지통",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+          "width": 495,
+          "height": 335
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "지운 주소를 열면 대화를 불러올 수 없다고 나옵니다",
+      "paragraphs": [
+        "링크를 지운 뒤 처음 복사해 둔 주소를 다시 열자 이 ChatGPT 대화를 불러올 수 없다는 상자 하나만 나왔습니다. 받는 사람도 이 화면을 보게 됩니다.",
+        "원래 대화는 그대로 남아 있었습니다. 사이드바에서 대화를 다시 열어 보니 두 질문과 두 답이 모두 있었고, 공유 링크 창 안내 문구대로 원본 콘텐츠는 삭제되지 않았습니다.",
+        "반대로 대화를 지우면 그 대화의 공유 링크도 함께 사라집니다. 마지막으로 제목 메뉴의 공유로 링크를 하나 더 만든 뒤 대화를 삭제하고 목록을 다시 열어 보니, 그 대화 이름의 줄은 하나도 남아 있지 않았습니다.",
+        "받는 사람이 이미 그 대화를 이어 쓰기로 자기 계정에 저장했다면 사정이 다릅니다. 도움말은 공유 대화를 이어 가면 받는 사람 계정에 따로 비공개 대화가 생기고, 링크를 지워도 그 사본은 지워지지 않는다고 설명합니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-gone.png",
+          "alt": "삭제한 공유 주소를 연 화면에 이 ChatGPT 대화를 불러올 수 없습니다라는 문구만 있다",
+          "caption": "지운 링크를 다시 연 화면",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+          "width": 537,
+          "height": 375
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "상황별로 링크가 남는지 사라지는지 정리했습니다",
+      "paragraphs": [
+        "공유 링크는 원본 대화와 따로 움직이는 경우가 많아 헷갈립니다. 직접 해 본 두 가지와 도움말에 적힌 나머지를 한 표에 모았습니다.",
+        "채팅을 잠그는 경우는 특히 조심해야 합니다. 잠가도 기존 링크는 지워지지 않고, 잠긴 동안 보낸 메시지만 링크에 붙지 않습니다. 새 링크를 만들려면 잠금을 아예 풀어야 합니다.",
+        "링크만 지우는 일과 대화를 지우는 일은 이번에 직접 해 본 결과입니다. 대화는 남겨 두고 사람들만 못 보게 하려면 목록에서 링크만 지우면 되고, 대화 자체가 필요 없으면 대화를 지우는 것으로 두 가지가 한 번에 끝납니다.",
+        "모델 개선 설정을 끄는 것은 공유와 관계가 없습니다. 학습에 쓰이는지를 정하는 스위치라서, 이미 보낸 주소는 여전히 열립니다. 계정을 지울 생각이라면 공유 대화 링크는 함께 사라지지만, 공유한 예약 작업 링크는 미리 따로 지우라고 도움말이 안내합니다."
+      ],
+      "table": {
+        "caption": "작업별 공유 링크와 원본 대화",
+        "headers": [
+          "한 일",
+          "공유 링크",
+          "원본 대화"
+        ],
+        "rows": [
+          [
+            "링크만 삭제",
+            "열리지 않음",
+            "남음"
+          ],
+          [
+            "대화 삭제",
+            "함께 사라짐",
+            "사라짐"
+          ],
+          [
+            "채팅 잠금",
+            "계속 열림",
+            "남음"
+          ],
+          [
+            "학습 설정 변경",
+            "그대로",
+            "그대로"
+          ],
+          [
+            "계정 삭제",
+            "함께 사라짐",
+            "사라짐"
+          ]
+        ]
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "보내기 전에 확인할 네 가지",
+      "paragraphs": [
+        "첫째, 만료일이 없습니다. 공유 링크에는 기간을 정하는 설정이 없어서 지우기 전까지 계속 열립니다. 필요한 일이 끝나면 목록에서 직접 지워야 합니다.",
+        "둘째, 받는 사람을 고를 수 없습니다. 개인 계정 링크는 주소를 아는 사람 누구나 열 수 있고, 특정 사람만 보게 막는 기능은 없습니다.",
+        "셋째, 검색에 안 잡힌다고 비공개는 아닙니다. 도움말은 공유 페이지가 검색엔진 색인용은 아니라면서도, 그렇다고 비공개가 되는 것은 아니라고 적었습니다.",
+        "넷째, 대화에 쓴 이름이나 개인정보, 올린 사진과 파일은 링크에 그대로 보일 수 있습니다. 건강, 금융, 비밀번호, 계좌 번호가 들어간 대화는 공유하지 말라는 것이 OpenAI 안내입니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "링크를 받았을 때 진짜 주소인지 보는 법",
+      "paragraphs": [
+        "공유 대화 주소는 https://chatgpt.com/share/로 시작하고, 예약 작업을 공유한 주소는 https://chatgpt.com/s/로 시작합니다. 비슷하게 생긴 다른 도메인이면 열지 않는 것이 맞습니다.",
+        "열어 본 대화에 문제가 있으면 위쪽 대화 신고 버튼으로 알릴 수 있습니다. 버튼이 없을 때는 OpenAI 콘텐츠 신고 양식을 쓰라고 도움말에 적혀 있습니다.",
+        "자주 공유하는 사람이라면 한 달에 한 번쯤 데이터 관리의 공유 링크 목록을 열어 이름과 날짜를 훑어보는 습관이 가장 간단한 관리입니다. 이번 시험에서 만든 링크와 대화는 모두 지웠습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI 도움말: ChatGPT 공유 링크 FAQ",
+      "url": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+      "description": "공유 방법, 개인 계정과 워크스페이스 차이, 링크 찾기와 삭제, 만료일과 검색 노출"
+    },
+    {
+      "name": "OpenAI 도움말: 데이터 제어 FAQ",
+      "url": "https://help.openai.com/ko-kr/articles/7730893-data-controls-faq",
+      "description": "설정의 데이터 제어 위치, 공유 링크 관리, 모델 개선 설정"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ChatGPT 공유 링크 FAQ",
+      "url": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+      "type": "공식 문서",
+      "description": "공유 링크 만들기, 업데이트, 삭제"
+    },
+    {
+      "name": "데이터 제어 FAQ",
+      "url": "https://help.openai.com/ko-kr/articles/7730893-data-controls-faq",
+      "type": "공식 문서",
+      "description": "설정의 데이터 제어에서 관리하는 항목"
+    },
+    {
+      "name": "ChatGPT 데이터 관리",
+      "url": "https://chatgpt.com/settings/data-controls",
+      "type": "서비스",
+      "description": "로그인 뒤 공유 링크 관리 버튼"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "mediaReview": {
+    "checkedAt": "2026-12-21T09:25:32+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with its own ChatGPT screenshot",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-toast.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-view.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-response.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7730893-data-controls-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-datacontrols.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-list.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+        "assetUrl": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-gone.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own ChatGPT account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      }
+    ]
+  },
+  "image": "https://bluebworks.com/assets/editorial/chatgpt-shared-link-delete-thumb.png",
+  "imageSourceUrl": "https://help.openai.com/ko-kr/articles/7925741-chatgpt-shared-links-faq",
+  "imageAlt": "챗GPT 공유 링크 표지. 오른쪽에 공유 링크 목록 창 화면",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "설정의 공유 링크 목록 창",
+  "imageWidth": 1600,
+  "imageHeight": 900
+}
