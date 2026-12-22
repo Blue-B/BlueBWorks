@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:45:00 GMT</lastBuildDate>
     <item>
       <title>챗GPT 공유 링크 만들기와 삭제, 받는 사람에게 보이는 범위</title>
       <link>https://bluebworks.com/articles/chatgpt-shared-link-delete/</link>
@@ -204,7 +204,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/qwen-code-install-free-local-model-2026/</guid>
       <pubDate>Tue, 17 Nov 2026 07:29:07 GMT</pubDate>
       <category>오픈소스</category>
-      <description>알리바바 Qwen 팀의 오픈소스 코딩 에이전트 Qwen Code를 npm으로 설치하고, 지금 인증 메뉴에서 무료로 쓸 수 있는 길이 어디까지인지, llama.cpp로 Qwen3 1.7B 로컬 모델을 붙여 4코어 CPU 서버에서 돌려 본 결과를 정리했습니다.</description>
+      <description>Qwen Code 0.31.0을 npm으로 설치하고, 인증 메뉴 다섯 가지의 비용 구조를 정리했습니다. 그래픽카드 없는 4코어 윈도우 PC에서 llama.cpp와 Qwen3.5 0.8B 모델을 웹 화면에 붙여 CSV 합계 작업을 끝까지 맡겨 본 결과와, 로컬 주소가 막히는 옵션, 승인 모드 기본값까지 담았습니다.</description>
     </item>
     <item>
       <title>손글씨 폰트 만들기 무료, Ductus 사용법과 한글 지원</title>
@@ -676,7 +676,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/cloudflare-glm-53-sglang-kv-cache-leak-2026/</guid>
       <pubDate>Fri, 30 Oct 2026 00:10:00 GMT</pubDate>
       <category>AI·IT 소식</category>
-      <description>Cloudflare Workers AI의 GLM-5.3에서 다른 사용자의 입력이 답변에 섞인 원인을 공식 사고 보고서와 SGLang 수정 내역으로 분석했다. 영향 범위, 수정 버전, 자체 추론 서버 점검 항목을 정리한다.</description>
+      <description>Cloudflare Workers AI의 GLM-5.3에서 긴 입력 155건에 다른 고객 데이터가 섞인 사고를 정리하고, Workers AI 사용자가 내 요청 기록에서 볼 것과 SGLang 운영자가 버전, KV 풀 크기, 지표로 점검하는 순서를 직접 확인한 결과와 함께 담았습니다.</description>
     </item>
     <item>
       <title>챗지피티(ChatGPT) 프로, 비즈니스 API 무료 크레딧 받는 법: 최대 500달러 조건과 실제 화면</title>
