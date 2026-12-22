@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:36:00 GMT</lastBuildDate>
     <item>
       <title>챗GPT 공유 링크 만들기와 삭제, 받는 사람에게 보이는 범위</title>
       <link>https://bluebworks.com/articles/chatgpt-shared-link-delete/</link>
@@ -268,7 +268,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/mujoco-4-install-web-viewer-2026/</guid>
       <pubDate>Sat, 14 Nov 2026 06:40:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>MuJoCo 4.0.1을 pip로 설치하고 첫 시뮬레이션을 돌린 뒤 웹 뷰어로 브라우저에 띄웠습니다. 설치는 약 2분 30초, GPU 없이도 됩니다.</description>
+      <description>MuJoCo 4.2.0을 가상환경에 설치해 첫 시뮬레이션을 돌리고, 웹 뷰어를 내 PC에서만 열리게 띄웠습니다. 저장하면 상태를 유지한 채 바뀌는 핫 리로드와 설치 없이 여는 MuJoCo Live도 함께 열어 봤습니다.</description>
     </item>
     <item>
       <title>깃허브 코파일럿 무료 사용량, AI 크레딧 200 확인법</title>
@@ -300,7 +300,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-hydrogen-free-ai-studio-2026/</guid>
       <pubDate>Fri, 13 Nov 2026 00:33:00 GMT</pubDate>
       <category>AI·IT 소식</category>
-      <description>무료 제미나이 앱에서 하이드로젠은 자동 모드로만 붙습니다. 구글 AI 스튜디오에서는 직접 골라 생각 수준까지 바꿀 수 있습니다.</description>
+      <description>12월 18일 헬륨이 나오면서 제미나이 앱 메뉴에서 하이드로젠이 빠졌습니다. 무료 계정으로 하이드로젠을 이름 그대로 골라 쓸 수 있는 곳은 구글 AI 스튜디오이고, 같은 질문을 헬륨과 나란히 돌려 결과를 비교했습니다.</description>
     </item>
     <item>
       <title>챗GPT 공부 프롬프트, 제인스트리트 소크라테스 튜터 스킬 써보기</title>
