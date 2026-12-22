@@ -1,11 +1,11 @@
 {
  "slug": "meta-astryx-design-system-themes-2026",
  "title": "메타 Astryx 디자인 시스템: 테마 바꾸는 법, 설치 조건, AI 에이전트용 CLI 정리",
- "summary": "메타가 사내에서 8년 동안 쓰던 디자인 시스템 Astryx를 MIT 라이선스 오픈소스로 공개했고, 11월 들어 깃허브 트렌딩에 다시 올라왔습니다. 컴포넌트 150개 이상과 테마 7종, AI 코딩 도구가 읽도록 만든 CLI가 한 묶음입니다. 테마를 바꾸면 화면이 어떻게 달라지는지, 설치에 필요한 React와 Node 버전, 아직 베타인 부분을 정리했습니다.",
+ "summary": "메타가 사내에서 8년 동안 쓰던 React 디자인 시스템 Astryx를 Vite 프로젝트에 직접 설치하고, 같은 설정 화면에 테마 네 개를 바꿔 입혀 봤습니다. Node 20에서 CLI가 옛 버전으로 깔리는 문제, init과 doctor로 설치를 점검하는 순서, AI 코딩 도구용 build 명령 결과, 아직 베타인 부분을 정리했습니다.",
  "category": "오픈소스",
  "announcedAt": "2026-06-18",
  "publishedAt": "2026-11-08T15:35:00+09:00",
- "verifiedAt": "2026-11-08T15:35:00+09:00",
+ "verifiedAt": "2026-12-23T05:12:00+09:00",
  "status": "published",
  "reviewStatus": "reviewed",
  "editorialVersion": 2,
@@ -14,26 +14,31 @@
   "메타 오픈소스",
   "디자인 시스템",
   "React 컴포넌트",
-  "AI 코딩 도구"
+  "바이브코딩 디자인",
+  "클로드 코드",
+  "Node 버전 변경",
+  "React 19"
  ],
  "keyPoints": [
-  "무엇: 메타 사내 앱 1만 3천 개 이상에 쓰였다는 React 디자인 시스템. 컴포넌트 150개 이상, 다크 모드, 템플릿, CLI를 MIT 라이선스로 공개했고 아직 베타",
-  "테마: 같은 쇼핑 화면이 Stone, Gothic, matcha, Y2K 테마에 따라 글꼴과 색, 모서리, 사진 분위기까지 바뀐다. 테마는 CSS 변수 덮어쓰기라 컴포넌트 코드를 고치지 않는다",
-  "주의: React 19 이상이 필요하고 CLI는 Node.js 22.13.0 이상에서만 돈다. CLI를 설치하기 전에 npx astryx처럼 범위 없는 이름으로 실행하면 상관없는 다른 패키지가 깔린다"
+  "설치: React 19 이상 프로젝트에 core, 테마, StyleX를 넣고 CLI는 core와 같은 버전으로 고정한 뒤 init, theme add, doctor 순서로 끝낸다. 12월 22일 기준 최신은 0.7.33",
+  "주의: CLI는 Node.js 22.13.0 이상 전용이다. Node 20에서 버전을 지정하지 않고 설치하면 8월에 나온 0.4.3이 깔리고, 그마저 실행을 거부한다",
+  "테마: 같은 설정 화면이 neutral, gothic, matcha, y2k 테마에 따라 바탕색, 제목 서체, 입력칸 모서리까지 바뀐다. 컴포넌트 코드는 그대로다"
  ],
  "sections": [
   {
    "title": "메타 Astryx가 어떤 오픈소스인지",
    "paragraphs": [
-    "Astryx는 메타가 6월 18일 베타로 공개한 디자인 시스템입니다. 버튼, 입력창, 표, 대화창 같은 화면 부품을 한 가지 규칙으로 맞춰 둔 묶음이라고 보면 됩니다. 메타 설명으로는 회사 안에서 8년 동안 다듬어졌고, 사내 앱 1만 3천 개 이상이 이걸로 화면을 만들었습니다.",
-    "공개 범위는 꽤 넓습니다. 접근성을 챙긴 컴포넌트가 150개 이상이고, 브랜드 색과 글꼴을 바꾸는 테마, 다크 모드, 바로 가져다 쓰는 페이지 템플릿, 명령줄 도구(CLI)가 한 저장소에 들어 있습니다. React 19와 메타의 스타일 라이브러리 StyleX 위에서 만들어졌고 라이선스는 MIT입니다.",
-    "공개는 여름이었지만 11월 8일 깃허브 일간 트렌딩에 다시 올라왔습니다. 이날 기준 별은 1만 4천 7백 개 정도이고, 11월 6일과 7일(미국 시간) 사이에만 0.7.9부터 0.7.11까지 세 번 새 버전이 나왔을 만큼 빠르게 바뀌는 중입니다. 아직 1.0 전의 베타라는 점은 기억해 둘 만합니다. 메타는 11월 12일 샌프란시스코 사옥에서 Astryx 팀이 직접 나오는 행사도 열 예정입니다."
+    "Astryx는 메타가 6월 18일 베타로 공개한 디자인 시스템입니다. 버튼, 입력창, 표, 대화창 같은 화면 부품을 한 규칙으로 맞춘 묶음입니다.",
+    "메타 설명으로는 회사 안에서 8년 동안 다듬어졌고 사내 앱 1만 3천 개 이상이 이걸로 화면을 만들었습니다. 라이선스는 MIT라 개인 프로젝트나 회사 서비스에 가져다 써도 됩니다.",
+    "저장소에는 접근성을 챙긴 컴포넌트 150개 이상, 브랜드 색과 글꼴을 바꾸는 테마 7종, 다크 모드, 페이지 템플릿, 명령줄 도구(CLI)가 한꺼번에 들어 있습니다. React 19와 메타의 스타일 라이브러리 StyleX 위에서 만들어졌습니다.",
+    "12월 23일 확인한 최신 버전은 12월 22일에 나온 0.7.33입니다. 12월 15일 0.7.26부터 거의 매일 새 버전이 나왔고, 저장소 첫 화면에는 여전히 Currently in Beta가 붙어 있습니다. 깃허브 별은 3만 7천 개를 넘었습니다.",
+    "11월 12일 샌프란시스코 밋업은 이미 열렸고 공식 블로그에 후기가 올라왔습니다. 그 뒤로 웹 화면 생성 서비스 v0에서 Astryx를 디자인 시스템 스킬로 쓸 수 있게 됐다는 글도 나왔습니다."
    ],
    "sourceRefs": [
     1,
-    2,
+    7,
     6,
-    7
+    10
    ],
    "figures": [
     {
@@ -48,85 +53,232 @@
    ]
   },
   {
-   "title": "Astryx 테마를 바꾸면 달라지는 화면",
+   "title": "설치 전에 Node 버전부터 확인하기",
    "paragraphs": [
-    "Astryx를 처음 보면 가장 눈에 들어오는 건 테마입니다. 공식 사이트의 Themes 메뉴에는 가상의 쇼핑몰 Studio 화면이 떠 있고, 왼쪽 목록에서 테마를 고르면 같은 화면이 그 자리에서 바뀝니다. 상품 카드, 결제 폼, 고객 상담 챗봇 창, 재고 표, 매출 카드까지 한 화면에 몰려 있어서 테마 하나가 실제 서비스 전체에 어떻게 먹히는지 한 번에 볼 수 있습니다.",
-    "아래 네 장은 같은 화면에서 테마만 바꾼 결과입니다. Stone은 회색 바탕에 담백한 상품 사진, Gothic은 검은 바탕과 꽃 사진, matcha는 연두색 바탕에 손글씨 느낌 제목과 둥근 카드, Y2K는 보라색 바탕에 반짝이는 소품 사진으로 바뀝니다. 버튼 위치와 구조는 그대로인데 글꼴, 색, 모서리 둥글기, 사진 분위기가 통째로 달라져서 전혀 다른 가게처럼 보입니다.",
-    "저장소에 패키지로 올라온 테마는 neutral, butter, chocolate, matcha, stone, gothic, y2k 일곱 가지입니다. 사이트의 미리보기 목록에는 그중 여섯 개가 떠 있고, 마음에 드는 테마를 내 프로젝트의 테마 파일로 복사해 고쳐 쓰는 방식입니다."
+    "Astryx를 쓰다 가장 먼저 막히는 곳은 CLI입니다. 화면 부품인 core 패키지에는 Node 버전 조건이 없지만, 템플릿과 테마를 다루는 @astryxdesign/cli는 Node.js 22.13.0 이상에서만 돕니다.",
+    "우분투(WSL)의 Node 20.20.2에서 버전을 지정하지 않고 npm i -D @astryxdesign/cli를 실행해 봤습니다. 설치는 오류 없이 끝났는데 npm ls로 보니 최신 0.7.33이 아니라 8월 16일에 나온 0.4.3이 들어와 있었습니다.",
+    "npm 레지스트리를 보면 0.5.0부터는 패키지 정보에 Node 22.13.0 이상 조건이 적혀 있고 0.4.3에는 이 조건이 없습니다. Node 20의 npm이 조건이 붙지 않은 마지막 버전을 고른 셈입니다.",
+    "문제는 이 0.4.3도 실행되지 않는다는 점입니다. npx astryx --version을 치자 Node.js 22.13.0 이상이 필요하다는 한 줄만 나오고 끝났습니다. 설치가 됐다고 넘어가면 나중에 버전이 맞지 않는 이유를 찾느라 시간을 씁니다.",
+    "그래서 순서는 node -v부터입니다. 22.13.0보다 낮으면 nvm 같은 버전 관리 도구로 22 이상을 먼저 올립니다. 이 PC에서는 Node 22.24.0을 따로 받아 쓰자 같은 CLI가 0.7.33으로 설치되고 정상 실행됐습니다."
    ],
    "sourceRefs": [
-    5,
-    1
+    4,
+    11
    ],
    "figures": [
     {
-     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-themes.png",
-     "alt": "Astryx 테마 미리보기의 같은 쇼핑 화면을 네 가지 테마로 띄운 모음. 왼쪽 위 Stone은 회색 바탕과 헤드폰, 가방 사진, 오른쪽 위 Gothic은 검은 바탕과 꽃 사진, 왼쪽 아래 matcha는 연두 바탕과 손글씨 제목, 말차 음료 사진, 오른쪽 아래 Y2K는 보라 바탕과 휴대폰, 별, 나비 소품 사진이다.",
-     "caption": "같은 Studio 화면을 Stone, Gothic, matcha, Y2K 테마로 바꾼 모습. 구조는 그대로이고 글꼴과 색, 카드 모양이 바뀐다.",
-     "credit": "Meta Astryx",
-     "sourceUrl": "https://astryx.atmeta.com/themes",
-     "width": 1600,
-     "height": 1147
+     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-node20-1223.webp",
+     "alt": "터미널 화면. node -v 결과 v20.20.2, npm i -D @astryxdesign/cli 실행 뒤 found 0 vulnerabilities, npm ls @astryxdesign/cli 결과 @astryxdesign/cli@0.4.3, npx astryx --version 결과 astryx requires Node.js >=22.13.0 (you have v20.20.2). Please upgrade Node and try again.",
+     "caption": "Node 20.20.2에서 설치하면 오류 없이 0.4.3이 들어오고, 실행하면 Node 22.13.0 이상을 요구한다.",
+     "credit": "BlueBWorks",
+     "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+     "width": 800,
+     "height": 376
+    }
+   ],
+   "table": {
+    "headers": [
+     "확인한 것",
+     "Node 20.20.2",
+     "Node 22.24.0"
+    ],
+    "rows": [
+     [
+      "들어온 CLI 버전",
+      "0.4.3 (버전 지정 없이 설치)",
+      "0.7.33 (버전 지정해 설치)"
+     ],
+     [
+      "npx astryx --version",
+      "Node 22.13.0 이상 필요 안내 후 종료",
+      "0.7.33 출력"
+     ],
+     [
+      "npx astryx init",
+      "실행 안 됨",
+      "AGENTS.md, GEMINI.md 생성"
+     ],
+     [
+      "npx astryx doctor",
+      "실행 안 됨",
+      "36개 항목 중 ok 25, info 11"
+     ]
+    ],
+    "caption": "우분투(WSL)에서 같은 CLI를 Node 버전만 바꿔 실행한 결과."
+   }
+  },
+  {
+   "title": "Vite React 프로젝트에 넣는 순서",
+   "paragraphs": [
+    "아래 순서는 npm create vite@latest로 만든 React와 TypeScript 프로젝트에 그대로 따라 한 것입니다. 만들어진 프로젝트에는 React 19.3.1이 들어 있어 따로 올릴 필요가 없었습니다.",
+    "1. 프로젝트 폴더에서 node -v로 22.13.0 이상인지 봅니다.",
+    "2. 본체인 @astryxdesign/core, 스타일 라이브러리 @stylexjs/stylex, 쓰고 싶은 테마 패키지를 설치합니다. 테마는 neutral, butter, chocolate, matcha, stone, gothic, y2k 중에서 고릅니다.",
+    "3. CLI는 core와 같은 버전으로 고정해 개발용 의존성으로 넣습니다. core README가 -E 옵션으로 버전을 고정하라고 안내합니다. 이번에는 0.7.33으로 맞췄습니다.",
+    "4. npx astryx init을 한 번 실행합니다. 질문 없이 끝나고, 시작 순서를 출력한 뒤 AI 코딩 도구가 읽을 안내 파일을 만듭니다. 이 프로젝트에서는 AGENTS.md와 GEMINI.md가 생겼습니다.",
+    "5. npx astryx theme add 테마이름으로 테마를 등록합니다. src 폴더에 astryx-themes.ts가 자동으로 만들어지고 테마의 CSS와 글꼴 파일 불러오기가 그 안에 들어갑니다.",
+    "6. main.tsx에서 reset.css와 astryx.css를 불러오고 앱을 Theme 컴포넌트로 감쌉니다. 마지막으로 npx astryx doctor를 돌려 빠진 설정이 없는지 봅니다.",
+    "설치에는 생각보다 시간이 걸렸습니다. Vite 기본 패키지와 Astryx 패키지, 테마 네 개, CLI를 받는 데 모두 5분 44초가 걸렸습니다. CLI가 코드 변환에 쓰는 Babel 패키지들을 함께 받기 때문입니다."
+   ],
+   "sourceRefs": [
+    1,
+    4,
+    12
+   ],
+   "code": {
+    "language": "bash",
+    "text": "node -v\nnpm install @astryxdesign/core\nnpm install @stylexjs/stylex\nnpm install @astryxdesign/theme-matcha\nnpm install -D -E @astryxdesign/cli@0.7.33\nnpx astryx init\nnpx astryx theme add matcha\nnpx astryx doctor",
+    "caption": "CLI 버전은 설치된 core 버전과 같게 맞춘다. 테마 이름은 원하는 것으로 바꾼다."
+   },
+   "figures": [
+    {
+     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-node22-1223.webp",
+     "alt": "터미널 화면. node -v 결과 v22.24.0, npm install -D -E @astryxdesign/cli@0.7.33 실행 뒤 found 0 vulnerabilities, npx astryx --version 결과 0.7.33, npx astryx init 결과 [ok] AI agent docs: AGENTS.md created (Astryx 0.7.33), [ok] AI agent docs: GEMINI.md created",
+     "caption": "Node 22.24.0에서는 같은 CLI가 0.7.33으로 돌고, init이 AI 도구용 안내 파일 두 개를 만든다.",
+     "credit": "BlueBWorks",
+     "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+     "width": 800,
+     "height": 376
     }
    ]
   },
   {
-   "title": "Astryx 테마가 코드 수정 없이 바뀌는 구조",
+   "title": "테마 네 개를 같은 화면에 입혀 본 결과",
    "paragraphs": [
-    "이게 가능한 이유는 테마를 만드는 방식에 있습니다. Astryx에서 테마는 CSS 사용자 지정 속성, 흔히 CSS 변수라고 부르는 값들을 덮어쓰는 묶음입니다. 색, 글꼴, 모서리 반지름, 움직임 같은 값을 토큰 단위로 바꾸기 때문에 컴포넌트 코드를 포크하거나 한 번 더 감싸지 않아도 화면 인상이 바뀝니다.",
-    "메타는 소개 글에서 기존 선택지가 둘 다 불편했다고 설명합니다. 큰 회사의 디자인 시스템을 그대로 쓰면 내 서비스가 남의 제품처럼 보이고, 복사해 붙여 넣는 컴포넌트 모음을 쓰면 자유롭지만 프로젝트마다 코드가 갈라져 수정이나 업그레이드를 받을 길이 없고 접근성도 각자 챙겨야 한다는 겁니다. Astryx는 동작과 접근성은 시스템이 맡고, 겉모습은 테마가 맡도록 나눴다고 합니다.",
-    "스타일 도구를 강제하지 않는 점도 눈에 띕니다. 내부는 StyleX로 만들었지만 쓰는 쪽에서는 미리 빌드된 CSS를 불러오고 타입이 붙은 React 컴포넌트를 쓰면 됩니다. 덮어쓰고 싶은 부분은 className으로 Tailwind, CSS 모듈, 그냥 CSS 중 원래 쓰던 방식을 그대로 쓸 수 있습니다. 더 깊이 고치고 싶으면 swizzle 기능으로 컴포넌트 원본 코드를 내 프로젝트로 꺼내 직접 관리할 수도 있습니다.",
-    "디자이너와 함께 일하는 팀이라면 Figma 라이브러리도 있습니다. 공식 블로그 설명으로는 Astryx Figma 라이브러리를 자동 작업이 점 릴리스마다 코드와 맞춰 갱신해서, 디자인 파일과 실제 컴포넌트가 따로 놀지 않게 했다고 합니다. 한국어 서비스에 반가운 변화도 있습니다. 8월 0.5.0 버전에서 로캘(언어와 지역 설정) 묶음이 30개로 늘었고, 선택 상자나 날짜 입력칸에서 한글처럼 조합해서 치는 글자를 Enter로 확정할 때 입력칸 값까지 같이 확정돼 버리던 문제를 고쳤습니다."
+    "CLI가 만들어 준 settings 템플릿 화면에 테마 네 개를 차례로 입혀 봤습니다. 화면 코드는 한 줄도 바꾸지 않았고, Theme 컴포넌트에 넘기는 테마만 바꿨습니다.",
+    "neutral은 회색 위주에 글자와 간격이 가장 촘촘했습니다. gothic은 다크 전용 테마라 바탕이 검게 고정되고 입력칸 테두리만 밝게 남았습니다. CLI 설명에는 블랙레터 장식 서체가 있다고 나오지만 이 화면의 제목에는 쓰이지 않았습니다.",
+    "차이가 가장 큰 건 matcha였습니다. Settings와 Basic information 같은 제목이 필기체로 바뀌고 입력칸과 버튼 모서리가 둥글어졌습니다. 저장 버튼은 짙은 녹색이 됐습니다.",
+    "y2k는 반대로 입력칸과 버튼이 각진 사각형이 되고 가는 검은 테두리가 붙었습니다. 같은 구조인데 글꼴, 모서리, 색만으로 전혀 다른 서비스처럼 보입니다."
+   ],
+   "sourceRefs": [
+    5,
+    11
+   ],
+   "figures": [
+    {
+     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-themes-1223.webp",
+     "alt": "같은 Settings 화면을 네 테마로 띄운 모음. 왼쪽 위 neutral은 흰 바탕에 작은 회색 글자, 오른쪽 위 gothic은 검은 바탕에 밝은 테두리 입력칸, 왼쪽 아래 matcha는 필기체 제목과 둥근 입력칸, 오른쪽 아래 y2k는 각진 입력칸과 굵은 제목이다.",
+     "caption": "같은 settings 템플릿을 neutral, gothic, matcha, y2k 테마로 바꿔 띄운 화면.",
+     "credit": "BlueBWorks",
+     "sourceUrl": "https://github.com/meta/astryx",
+     "width": 1616,
+     "height": 904
+    }
+   ],
+   "table": {
+    "headers": [
+     "테마",
+     "화면에서 달라진 점",
+     "CLI 설명"
+    ],
+    "rows": [
+     [
+      "neutral",
+      "회색 위주, 글자와 간격이 촘촘함",
+      "절제된 회색, 내용이 먼저 보이게"
+     ],
+     [
+      "gothic",
+      "검은 바탕 고정, 밝은 테두리",
+      "다크 전용 청회색, 블랙레터 서체"
+     ],
+     [
+      "matcha",
+      "필기체 제목, 둥근 입력칸, 녹색 버튼",
+      "녹색 계열, 웰니스나 콘텐츠 앱"
+     ],
+     [
+      "y2k",
+      "각진 입력칸과 버튼, 검은 테두리",
+      "파스텔과 형광 연두, Poppins 서체"
+     ]
+    ],
+    "caption": "화면 차이는 Vite 개발 서버 화면 기준, 설명은 npx astryx theme list 출력 요약."
+   }
+  },
+  {
+   "title": "코드 수정 없이 테마가 바뀌는 구조",
+   "paragraphs": [
+    "이게 가능한 이유는 테마를 만드는 방식에 있습니다. Astryx에서 테마는 CSS 사용자 지정 속성, 흔히 CSS 변수라고 부르는 값들을 덮어쓰는 묶음입니다.",
+    "색, 글꼴, 모서리 반지름, 움직임 같은 값을 토큰 단위로 바꾸기 때문에 컴포넌트 코드를 포크하거나 한 번 더 감싸지 않아도 화면 인상이 바뀝니다. 동작과 접근성은 시스템이 맡고 겉모습은 테마가 맡는 구조입니다.",
+    "스타일 도구도 강제하지 않습니다. 내부는 StyleX로 만들었지만 쓰는 쪽은 미리 빌드된 CSS를 불러오고 타입이 붙은 React 컴포넌트를 쓰면 됩니다. 덮어쓸 부분은 className으로 Tailwind, CSS 모듈, 일반 CSS 중 원래 쓰던 방식을 씁니다.",
+    "더 깊이 고치고 싶으면 swizzle 명령으로 컴포넌트 원본 코드를 내 프로젝트로 꺼내 직접 관리합니다. 테마 자체를 고치려면 theme eject로 테마 원본을 복사해 수정합니다.",
+    "디자이너와 함께 일하는 팀이라면 Figma 라이브러리도 있습니다. 점 릴리스마다 자동 작업이 코드와 맞춰 갱신해서 디자인 파일과 실제 컴포넌트가 따로 놀지 않게 했다고 합니다.",
+    "한국어 서비스에 반가운 변화도 있습니다. 8월 0.5.0에서 로캘 묶음이 30개로 늘었고, 한글처럼 조합해서 치는 글자를 Enter로 확정할 때 입력칸 값까지 같이 확정돼 버리던 문제를 고쳤습니다."
    ],
    "sourceRefs": [
     1,
     2,
     8,
     9
-   ]
+   ],
+   "code": {
+    "language": "tsx",
+    "text": "import '@astryxdesign/core/reset.css';\nimport '@astryxdesign/core/astryx.css';\nimport {Theme}\n  from '@astryxdesign/core/theme';\nimport {themes}\n  from './astryx-themes';\n\n<Theme theme={themes.matcha}>\n  <App />\n</Theme>",
+    "caption": "main.tsx에 넣는 부분. themes.matcha를 themes.y2k로 바꾸면 테마만 바뀐다."
+   }
   },
   {
-   "title": "AI 코딩 도구가 Astryx를 쓰는 방식",
+   "title": "AI 코딩 도구에 화면을 맡길 때 쓰는 build 명령",
    "paragraphs": [
-    "Astryx가 내세우는 또 하나는 사람과 AI 에이전트가 같은 방식으로 쓰도록 만들었다는 점입니다. 클로드 코드나 코덱스 같은 도구에 화면을 맡기면 그럴듯하지만 어디서 본 듯한 화면이 나오기 쉬운데, Astryx 팀은 그 원인을 AI가 따라 할 좋은 예시가 없어서라고 봤습니다.",
-    "7월 공식 블로그 글을 보면 초기에는 에이전트가 Astryx 컴포넌트를 거의 쓰지 않고 div와 span을 늘어놓았다고 합니다. 문서와 예시를 다 쥐여 줬는데도 그랬고, 알고 보니 에이전트가 그대로 베낀 템플릿 자체가 엉성했다는 겁니다. 그래서 템플릿마다 같은 기준으로 점수를 매기는 채점표를 만들고, 디자이너가 다듬은 예시를 페이지, 블록, 컴포넌트 세 크기로 쌓았습니다.",
-    "그 예시를 꺼내 주는 게 CLI의 build 명령입니다. 만들고 싶은 화면을 자연어로 적으면 가장 가까운 페이지 템플릿, 부분을 채울 블록, 빈 곳을 메울 컴포넌트를 골라 주고 어디서 시작할지도 하나 정해 줍니다. 대시보드를 찾으면 분석, KPI, 지표 같은 단어까지 넓혀 찾는 식입니다. 이 검색은 네트워크 호출이나 AI 모델 없이 정해진 점수 규칙으로만 돌아서 같은 요청에는 늘 같은 결과가 나온다고 합니다. 결과 끝에는 레이아웃에 div를 쓰지 말 것, 인라인 스타일 대신 토큰을 쓸 것 같은 규칙이 붙어서 에이전트가 시스템 밖으로 새지 않게 막습니다.",
-    "CLI는 컴포넌트 설명, 디자인 토큰, 템플릿, 테마 도구, 업그레이드 코드 변환(codemod)을 터미널 명령과 JSON 응답으로 내놓습니다. 컴퓨터에 한 번 전역 설치해 두면 그 컴퓨터의 코딩 에이전트가 모두 Astryx 문서를 찾아 쓸 수 있고, 프로젝트 안에서는 그 프로젝트에 설치된 버전이 우선합니다."
+    "Astryx가 내세우는 또 하나는 사람과 AI 에이전트가 같은 방식으로 쓰도록 만들었다는 점입니다. 클로드 코드나 코덱스 같은 도구에 화면을 맡기면 어디서 본 듯한 화면이 나오기 쉬운데, 팀은 그 원인을 따라 할 좋은 예시가 없어서라고 봤습니다.",
+    "그래서 템플릿마다 같은 기준으로 점수를 매기는 채점표를 만들고 디자이너가 다듬은 예시를 페이지, 블록, 컴포넌트 세 크기로 쌓았습니다. 그 예시를 꺼내 주는 게 CLI의 build 명령입니다.",
+    "npx astryx build 뒤에 만들고 싶은 화면을 영어로 적어 봤습니다. settings page with profile form을 넣자 settings 템플릿을 첫 후보로 고르고, 그 템플릿을 src/pages/settings.tsx로 꺼내는 명령과 추가로 설치할 @heroicons/react를 알려 줬습니다.",
+    "그 아래에는 대안 템플릿 contact-form, settings-dialog와 함께 쓸 컴포넌트 Avatar, BottomSheet, FormLayout이 붙었습니다. 안내된 template 명령을 그대로 실행하니 283줄짜리 설정 화면 파일이 생겼고, 위 테마 비교 화면이 바로 이 파일입니다.",
+    "dashboard로 바꿔 넣으면 dashboard 템플릿과 함께 recharts 설치 안내가 나왔습니다. 공식 블로그 설명으로는 이 검색이 네트워크 호출이나 AI 모델 없이 정해진 점수 규칙으로만 돌아서 같은 요청에는 늘 같은 결과가 나옵니다."
    ],
    "sourceRefs": [
     3,
     4
+   ],
+   "figures": [
+    {
+     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-build-1223.webp",
+     "alt": "터미널 화면. npx astryx build \"settings page with profile form\" 결과 일부. TEMPLATE 아래 name: settings, command: npx astryx template settings --type page src/pages/settings.tsx, Install missing dependencies: npm install @heroicons/react@\"^2.2.0\", OTHER TEMPLATES 아래 contact-form, settings-dialog, COMPONENTS 아래 Avatar, BottomSheet, FormLayout, frame: AppShell, TopNav, SideNav, Layout",
+     "caption": "build 결과에서 템플릿, 대안, 컴포넌트 줄만 남긴 화면. 가운데 설명 줄은 줄였다.",
+     "credit": "BlueBWorks",
+     "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+     "width": 800,
+     "height": 641
+    }
    ]
   },
   {
-   "title": "Astryx 설치 방법과 필요한 버전",
+   "title": "설치가 제대로 됐는지 doctor로 점검하기",
    "paragraphs": [
-    "설치는 npm 명령 두 줄입니다. 본체인 core, 테마 하나, StyleX를 넣고 CLI는 개발용 의존성으로 넣습니다. React와 react-dom 19 이상이 있어야 하고, 빌드 플러그인이나 PostCSS, Babel 설정 없이 CSS 몇 줄을 불러오고 테마 공급자로 감싸면 된다고 안내합니다. Next.js, Vite, Tailwind, CDN별 자세한 순서는 core 패키지의 README에 있습니다.",
-    "CLI는 Node.js 버전을 따로 봐야 합니다. CLI 0.7.11은 Node.js 22.13.0 이상을 요구합니다. 리눅스 서버의 Node.js 20.18.1에서 CLI 0.7.11을 설치해 실행하면 설치는 끝나지만 실행하자마자 Node.js 22.13.0 이상이 필요하다는 안내만 나오고 멈췄습니다. 회사 서버나 오래된 노트북에 Node 20을 쓰고 있다면 nvm 같은 도구로 22 이상을 먼저 올려 두는 편이 빠릅니다.",
-    "실수하기 쉬운 곳이 하나 더 있습니다. CLI를 설치하기 전에 npx astryx처럼 범위(@astryxdesign) 없는 이름으로 실행하면 Astryx와 상관없는 다른 npm 패키지를 받아 실행하게 됩니다. 공식 README도 이걸 따로 경고합니다. 처음에는 꼭 npx @astryxdesign/cli 처럼 전체 이름으로 실행하거나, 아래처럼 package.json에 스크립트를 걸어 두는 방법을 씁니다."
+    "Astryx는 설정할 곳이 여러 군데라 하나를 빼먹기 쉽습니다. CSS 불러오는 순서, 테마 등록, core와 CLI 버전 맞추기 같은 것들입니다. npx astryx doctor가 이걸 한 번에 점검합니다.",
+    "위 순서대로 만든 프로젝트에서 돌리자 36개 항목이 나왔고 ok가 25개, info가 11개였습니다. 경고나 실패는 없었습니다. Node 버전, core 설치, 스타일 불러오기, core와 CLI 버전 일치, 테마 글꼴 불러오기까지 ok였습니다.",
+    "info 중 하나는 알아 둘 만했습니다. 새로 만든 Vite 프로젝트에 TypeScript 7.1.2가 들어 있었는데, doctor는 TypeScript 7에 형식 검사용 API가 없어 컴포넌트 속성 검사를 건너뛰었다고 알렸습니다. 이 검사를 쓰려면 안내대로 TypeScript 6 API 패키지를 추가합니다.",
+    "항목마다 무엇이 문제인지와 고치는 방법이 문장으로 같이 나오고, --json을 붙이면 같은 내용을 JSON으로 받습니다. AI 코딩 도구가 작업을 끝낸 뒤 이 명령을 돌려 스스로 설정을 확인하게 하는 용도로도 쓸 수 있습니다."
    ],
    "sourceRefs": [
-    1,
     4,
-    6
+    12
    ],
-   "code": {
-    "language": "bash",
-    "text": "# 본체, 기본 테마, StyleX 설치 (React 19 이상 필요)\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli\n\n# CLI는 Node.js 22.13.0 이상에서 실행\nnode -v\n\n# 범위 이름으로 실행 (npx astryx 단독 실행은 다른 패키지가 깔림)\nnpx @astryxdesign/cli search button\nnpx @astryxdesign/cli template --list\n\n# 컴퓨터 전체에 한 번 설치하면 astryx 명령을 어디서나 쓸 수 있음\nnpm i -g @astryxdesign/cli",
-    "caption": "공식 README의 설치 명령. 테마 패키지는 neutral 대신 다른 테마로 바꿔 넣을 수 있다."
-   }
+   "figures": [
+    {
+     "src": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-doctor-1223.webp",
+     "alt": "터미널 화면. npx astryx doctor 결과 일부. [ok] node-version, core-installed, core-stylesheets, page-color-scheme, version-alignment, themes, theme-default, theme-fonts, [info] core-props, [ok] agent-docs, peer-deps",
+     "caption": "doctor 결과에서 항목 이름만 남긴 일부. 전체 36개 중 ok 25개, info 11개였다.",
+     "credit": "BlueBWorks",
+     "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+     "width": 800,
+     "height": 575
+    }
+   ]
   },
   {
-   "title": "Astryx를 쓰기 전에 알아 둘 한계",
+   "title": "써 볼 만한 프로젝트와 아직 이른 프로젝트",
    "paragraphs": [
-    "가장 먼저 걸리는 건 React 전용이라는 점입니다. Vue나 Svelte, 순수 HTML 사이트에서 쓰는 도구가 아닙니다. React 19 이상을 요구하니 아직 18에 머문 프로젝트는 React부터 올려야 합니다.",
-    "두 번째는 베타라는 점입니다. 0.x 버전에서 며칠 간격으로 릴리스가 나오고, 릴리스 노트마다 이전 버전에서 올라올 때 쓰는 upgrade 명령이 붙어 있습니다. 바뀌는 게 많다는 뜻이라 오래 손대지 않을 사이트보다는 계속 관리하는 프로젝트에 맞습니다. 차트 컴포넌트는 아직 정식 버전 없이 canary 태그로만 배포되고, 실험용 lab 패키지는 npm에 올라와 있지 않습니다.",
-    "그래도 화면을 AI에게 자주 맡기는 사람이라면 한 번 볼 만합니다. 컴포넌트 수나 테마보다 에이전트가 베낄 좋은 예시와 규칙을 CLI로 바로 꺼내 주는 구조가 다른 컴포넌트 모음과 가장 다른 지점이라서, 지금 쓰는 도구에서 매번 비슷한 화면이 나온다면 비교해 볼 이유가 됩니다. 공식 사이트의 Playground와 Storybook에서 설치 없이 컴포넌트를 눌러 볼 수 있습니다."
+    "잘 맞는 쪽은 React 19로 새로 시작하는 관리 화면이나 사내 도구입니다. 설정, 대시보드, 폼처럼 정해진 모양이 많은 화면은 템플릿을 꺼내 내용만 바꾸면 되고, 테마로 브랜드 느낌을 입히기 쉽습니다.",
+    "클로드 코드나 코덱스에 화면 작업을 자주 맡기는 사람에게도 볼 만합니다. init이 만든 안내 파일과 build 명령 덕분에 에이전트가 div를 늘어놓는 대신 정해진 템플릿과 컴포넌트에서 시작하게 됩니다.",
+    "안 맞는 경우도 분명합니다. Vue나 Svelte, 순수 HTML 사이트에서는 쓸 수 없고, React 18에 머문 프로젝트는 React부터 올려야 합니다. Node 20을 못 올리는 회사 서버라면 CLI 없이 core만 써야 해서 장점의 절반이 사라집니다.",
+    "베타라는 점도 걸립니다. 0.x 버전이 거의 매일 나오고 릴리스마다 upgrade 명령이 붙습니다. 오래 손대지 않을 사이트보다 꾸준히 관리하는 프로젝트에 맞습니다.",
+    "차트 컴포넌트는 아직 canary 태그로만 배포되고, 실험용 lab 패키지는 npm에 올라와 있지 않습니다. 설치 전에 공식 사이트의 Storybook과 Sandbox에서 컴포넌트를 눌러 보는 것도 방법입니다."
    ],
    "sourceRefs": [
     1,
     6,
-    2
+    4
    ],
    "links": [
     {
@@ -138,8 +290,8 @@
      "url": "https://github.com/meta/astryx"
     },
     {
-     "label": "Astryx CLI 사용 안내",
-     "url": "https://github.com/meta/astryx/blob/main/packages/cli/README.md"
+     "label": "Astryx core 설치 안내(Vite, Next.js)",
+     "url": "https://github.com/meta/astryx/blob/main/packages/core/README.md"
     }
    ]
   }
@@ -171,9 +323,9 @@
    "description": "같은 Studio 화면에 테마를 바꿔 적용해 보는 공식 미리보기"
   },
   {
-   "name": "GitHub Releases: Astryx 0.7.11",
-   "url": "https://github.com/meta/astryx/releases/tag/v0.7.11",
-   "description": "11월 7일 릴리스와 버전 업그레이드 명령"
+   "name": "GitHub Releases: Astryx",
+   "url": "https://github.com/meta/astryx/releases",
+   "description": "0.7.33(12월 22일)까지의 릴리스 목록과 버전별 upgrade 명령"
   },
   {
    "name": "Astryx 공식 사이트",
@@ -189,6 +341,21 @@
    "name": "Astryx 블로그: Astryx v0.5.0",
    "url": "https://astryx.atmeta.com/blog/astryx-v0-5-0",
    "description": "로캘 30개 추가와 한중일 입력기(IME) 조합 중 Enter 처리 수정이 담긴 릴리스 글"
+  },
+  {
+   "name": "Astryx 블로그 글 목록",
+   "url": "https://astryx.atmeta.com/blog",
+   "description": "11월 12일 밋업 후기와 v0 디자인 시스템 스킬 제공 글이 있는 공식 블로그 목록"
+  },
+  {
+   "name": "npm: @astryxdesign/cli",
+   "url": "https://www.npmjs.com/package/@astryxdesign/cli",
+   "description": "버전별 공개일과 0.5.0부터 붙은 Node.js 22.13.0 이상 조건"
+  },
+  {
+   "name": "GitHub: @astryxdesign/core README",
+   "url": "https://github.com/meta/astryx/blob/main/packages/core/README.md",
+   "description": "core와 같은 버전으로 CLI를 고정하는 설치 순서, init, Vite와 Next.js 설정"
   }
  ],
  "resources": [
@@ -217,7 +384,7 @@
   "xPosts": []
  },
  "mediaReview": {
-  "checkedAt": "2026-11-08T15:35:00+09:00",
+  "checkedAt": "2026-12-23T05:12:00+09:00",
   "status": "included",
   "candidates": [
    {
@@ -235,17 +402,45 @@
     "reason": "베타 표시와 React 19, StyleX 표시가 있는 공식 첫 화면이라 포함."
    },
    {
-    "sourceUrl": "https://astryx.atmeta.com/themes",
-    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-themes.png",
+    "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-node20-1223.webp",
     "decision": "included",
-    "rightsBasis": "Screenshots of public official page for commentary",
-    "reason": "같은 화면이 테마별로 달라지는 공식 미리보기라 포함."
+    "rightsBasis": "BlueBWorks own terminal output",
+    "reason": "Node 20에서 설치된 CLI 버전과 실행 거부 메시지를 보여 주는 화면이라 포함."
    },
    {
-    "sourceUrl": "https://lookaside.facebook.com/assets/astryx/Astryx-Banner.png",
+    "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-node22-1223.webp",
+    "decision": "included",
+    "rightsBasis": "BlueBWorks own terminal output",
+    "reason": "Node 22에서 CLI 버전과 init 결과를 보여 주는 화면이라 포함."
+   },
+   {
+    "sourceUrl": "https://github.com/meta/astryx",
+    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-themes-1223.webp",
+    "decision": "included",
+    "rightsBasis": "BlueBWorks own screen of locally running open-source template",
+    "reason": "같은 화면에 테마 네 개를 적용한 차이를 보여 주는 화면이라 포함."
+   },
+   {
+    "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-build-1223.webp",
+    "decision": "included",
+    "rightsBasis": "BlueBWorks own terminal output",
+    "reason": "build 명령이 고른 템플릿과 컴포넌트를 보여 주는 화면이라 포함."
+   },
+   {
+    "sourceUrl": "https://www.npmjs.com/package/@astryxdesign/cli",
+    "assetUrl": "https://bluebworks.com/assets/editorial/meta-astryx-design-system-themes-2026-doctor-1223.webp",
+    "decision": "included",
+    "rightsBasis": "BlueBWorks own terminal output",
+    "reason": "doctor 점검 항목과 결과를 보여 주는 화면이라 포함."
+   },
+   {
+    "sourceUrl": "https://astryx.atmeta.com/themes",
     "decision": "excluded",
-    "rightsBasis": "Project banner image",
-    "reason": "제품 화면이 아닌 배너라 제외."
+    "rightsBasis": "Official theme preview page",
+    "reason": "직접 띄운 테마 비교 화면으로 대신해 제외."
    }
   ]
  },
@@ -257,4 +452,3 @@
  "imageWidth": 1600,
  "imageHeight": 900
 }
-
