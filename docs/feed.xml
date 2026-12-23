@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:12:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:51:49 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -180,7 +180,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/jquery-4-1-0-3-8-0-upgrade-version-check-2026/</guid>
       <pubDate>Thu, 19 Nov 2026 10:36:43 GMT</pubDate>
       <category>오픈소스</category>
-      <description>jQuery 4.1.0과 3.8.0이 함께 나왔습니다. 3.x는 이제 중요한 수정만 받으니, 버전 확인부터 4.x로 옮기는 순서까지 다룹니다.</description>
+      <description>3.7.1에서 3.8.0으로 먼저 올리고, 4.1.0은 Migrate를 붙여 시험하는 순서입니다. slick, Select2, 부트스트랩 등 플러그인 20가지가 4.1.0에서 도는지도 표로 담았습니다.</description>
     </item>
     <item>
       <title>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</title>
@@ -188,7 +188,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/quad9-dns-france-public-dns-speed-korea-2026/</guid>
       <pubDate>Wed, 18 Nov 2026 12:38:49 GMT</pubDate>
       <category>AI·IT 소식</category>
-      <description>Quad9가 11월 24일부터 프랑스에서 공용 DNS를 끕니다. 한국 회선에서 공용 DNS 7곳의 응답 속도와 응답 서버 위치를 재 봤습니다.</description>
+      <description>프랑스에서 끝난 Quad9, 벨기에를 떠나는 1.1.1.1 소식과 함께 내 PC와 휴대폰의 DNS를 확인하고 바꾸는 순서를 담았습니다. 한국 회선에서 DNS 9곳의 속도 차이와 차단 동작도 다시 재 봤습니다.</description>
     </item>
     <item>
       <title>Open Code Review 사용법, AI 코드리뷰 CLI 위임 모드</title>
