@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="google-adsense-account" content="ca-pub-3336895189172465">
     <title>HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위</title>
-    <meta name="description" content="해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.">
+    <meta name="description" content="해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.">
     <link rel="canonical" href="https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/">
     <meta name="robots" content="noindex,follow">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="BlueBWorks">
     <meta property="og:title" content="HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위">
-    <meta property="og:description" content="해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.">
+    <meta property="og:description" content="해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.">
     <meta property="og:url" content="https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/">
     <meta property="og:locale" content="ko_KR">
     <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="BlueBWorks" href="/feed.xml">
     <link rel="stylesheet" href="/assets/journal.css?v=edition7">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위","description":"해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.","url":"https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/","mainEntityOfPage":"https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/","datePublished":"2026-11-02T13:07:00.000Z","dateModified":"2026-11-02T13:07:00.000Z","author":{"@type":"Person","name":"BSH (BlueBWorks 운영)","url":"https://bluebworks.com/about.html"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"AI·IT 소식","keywords":"HackerBooks, Wikihack, 해커뉴스, 개발자 추천 도서, HackerTube","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-thumb.png"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위","description":"해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.","url":"https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/","mainEntityOfPage":"https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/","datePublished":"2026-11-02T13:07:00.000Z","dateModified":"2026-12-23T17:12:00.000Z","author":{"@type":"Person","name":"BSH (BlueBWorks 운영)","url":"https://bluebworks.com/about.html"},"publisher":{"@type":"Organization","name":"BlueBWorks"},"inLanguage":"ko-KR","articleSection":"AI·IT 소식","keywords":"HackerBooks, Wikihack, 해커뉴스, 개발자 추천 도서, 개발 책 번역본, 챗GPT 공부법, 웹페이지 저장, 웹 아카이브, WARC, 리눅스 grep","isAccessibleForFree":true,"image":"https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-thumb.png"}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://bluebworks.com/"},{"@type":"ListItem","position":2,"name":"글 목록","item":"https://bluebworks.com/articles/"},{"@type":"ListItem","position":3,"name":"HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위","item":"https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/"}]}</script>
   </head>
   <body class="page-article">
@@ -44,8 +44,8 @@
       <header class="cover-copy">
         <p class="cover-eyebrow"><span>AI·IT 소식</span></p>
         <h1 id="article-title">HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위</h1>
-        <p class="cover-dek">해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.</p>
-        <p class="cover-meta"><span>블로그 게시 2026년 11월 2일</span><span>소식 발표 2026년 11월 2일</span><span>10분 읽기</span></p>
+        <p class="cover-dek">해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.</p>
+        <p class="cover-meta"><span>블로그 게시 2026년 11월 2일</span><span>소식 발표 2026년 11월 2일</span><span>수정 <time datetime="2026-12-23T17:12:00.000Z">2026년 12월 24일</time></span><span>8분 읽기</span></p>
       </header>
     </div>
   </section>
@@ -62,12 +62,15 @@
       <summary>목차</summary>
       <nav aria-label="글 목차">
         <ol>
-          <li><a href="#sec-1">해커뉴스 첫 페이지를 채운 HackerTube 파생 사이트</a></li>
-          <li><a href="#sec-2">HackerBooks 사용법: 언급 수와 추천 수를 나눠 보는 책 목록</a></li>
-          <li><a href="#sec-3">HackerBooks CSV를 내려받아 직접 돌려 본 결과</a></li>
-          <li><a href="#sec-4">Wikihack: 해커뉴스가 링크한 위키백과 문서 7만 6천 개</a></li>
-          <li><a href="#sec-5">HackerHack과 HackerTube for Apple TV, 밈이 된 &#39;X, but for Y&#39;</a></li>
-          <li><a href="#sec-6">비슷한 사이트를 만들 때 쓰는 해커뉴스 공개 데이터</a></li>
+          <li><a href="#sec-1">언급 수가 아니라 추천한 사람 수로 고르는 책장</a></li>
+          <li><a href="#sec-2">분야와 출간 연도로 좁히는 순서</a></li>
+          <li><a href="#sec-3">책 상세 화면에서 볼 숫자</a></li>
+          <li><a href="#sec-4">질문별 목록과 달마다 바뀌는 목록</a></li>
+          <li><a href="#sec-5">국내 번역본이 있는지 찾는 법</a></li>
+          <li><a href="#sec-6">CSV로 추천 비율 직접 계산하기</a></li>
+          <li><a href="#sec-7">개발 블로그 피드와 원문 댓글 찾기</a></li>
+          <li><a href="#sec-8">위키백과판 Wikihack 쓰는 법</a></li>
+          <li><a href="#sec-9">참고할 만한 사람과 순위의 한계</a></li>
         </ol>
       </nav>
     </details>
@@ -75,7 +78,7 @@
         <article class="article" aria-labelledby="article-title" itemscope itemtype="https://schema.org/BlogPosting">
           <header class="article-head">
             <meta itemprop="headline" content="HackerBooks와 Wikihack: 해커뉴스 댓글로 만든 개발자 추천 도서와 위키백과 순위">
-            <meta itemprop="description" content="해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.">
+            <meta itemprop="description" content="해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.">
             <p class="article-byline">글 작성: <a href="/about.html" rel="author"><span>BSH (BlueBWorks 운영)</span></a></p>
 
           </header>
@@ -87,100 +90,143 @@
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
-        <h2>해커뉴스 첫 페이지를 채운 HackerTube 파생 사이트</h2>
-        <p>11월 2일 밤 해커뉴스 첫 페이지를 열면 비슷한 제목이 줄지어 있습니다. 1위는 Show HN으로 올라온 HackerBooks, 3위는 Wikihack, 6위는 HackerHack입니다. 셋 다 제목에 &#39;HackerTube, but for&#39;나 &#39;HackerBooks but for&#39;가 붙어 있습니다. 밤 10시 무렵 HackerBooks는 1,537점에 댓글 250개, Wikihack은 270점에 댓글 77개를 받았습니다.</p>
-        <p>출발점은 안드레이 카파시가 만든 HackerTube입니다. 해커뉴스 댓글에서 추천된 유튜브 영상을 모은 사이트로, 같은 첫 페이지 5위에 2,661점으로 아직 남아 있습니다. 이 글은 HackerTube 자체보다 그 뒤에 나온 사이트들이 무엇을 어떻게 세는지, 그 데이터를 어디서 받아 직접 써 볼 수 있는지를 다룹니다.</p>
-        <p>시간 순서로 놓으면 흐름이 더 잘 보입니다. HackerBooks가 한국 시간 11월 2일 0시 58분에 올라왔고, 위키백과판 Wikihack이 오후 2시 6분, 농담에 가까운 HackerHack이 오후 3시 59분, Apple TV 앱인 HackerTube for Apple TV가 저녁 8시 16분에 올라왔습니다. 밤 9시 37분에는 해커뉴스 최신 댓글 페이지 주소를 그대로 걸어 둔 &#39;Hacker News but for comments&#39;까지 나왔습니다. 하루 사이에 같은 형식의 Show HN이 다섯 개 나온 셈입니다.</p>
-        <p>댓글 분위기도 비슷합니다. Wikihack 글에는 &#39;Show HN: HackerFoo&#39; 글이 2주 동안 첫 페이지를 채웠으면 좋겠다는 반쯤 농담 섞인 댓글과 &#39;ArXivHack 곧 나옴&#39;이라는 댓글이 달렸습니다. HackerHack 글에는 모든 Hacker 시리즈를 한곳에 모으는 HackerHype를 누가 만들어 달라는 농담이 트리 그림과 함께 올라왔습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-3" aria-label="출처 3">3</a>,<a href="#source-4" aria-label="출처 4">4</a>,<a href="#source-12" aria-label="출처 12">12</a>,<a href="#source-13" aria-label="출처 13">13</a></sup></p>
-        <figure class="article-figure">
-      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hn-front.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: 해커뉴스 첫 페이지 목록. 1위 Show HN HackerBooks 1537점, 2위 Postgres 19 지연 글, 3위 Show HN Wikihack 270점, 5위 HackerTube 2661점, 6위 Show HN HackerHack 80점이 보인다">
-        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hn-front.png" alt="해커뉴스 첫 페이지 목록. 1위 Show HN HackerBooks 1537점, 2위 Postgres 19 지연 글, 3위 Show HN Wikihack 270점, 5위 HackerTube 2661점, 6위 Show HN HackerHack 80점이 보인다" width="1274" height="460" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
-      </a>
-      <figcaption><span>11월 2일 밤 해커뉴스 첫 페이지. 1위, 3위, 6위가 HackerTube를 따라 만든 Show HN이다.</span><a href="https://news.ycombinator.com/" target="_blank" rel="noopener noreferrer">Hacker News · 원문</a></figcaption>
-    </figure>
+        <h2>언급 수가 아니라 추천한 사람 수로 고르는 책장</h2>
+        <p>HackerBooks는 2007년부터 올해까지 해커뉴스 댓글에 나온 책을 모은 무료 사이트입니다. 가입도 앱도 없고 브라우저로 바로 봅니다. 12월 14일 자료 기준으로 책 1만 5,751권, 언급 28만 7,028건이 들어 있습니다.</p>
+        <p>개발 책 추천 글은 많지만 누가 몇 명이나 권했는지 알기는 어렵습니다. 여기서는 언급 하나하나를 추천, 중립, 비판으로 나눈 다음 추천한 사람 수로 순위를 매깁니다. 이름만 자주 불리는 책이 위로 올라오지 않게 하려는 방식입니다.</p>
+        <p>차이는 바로 보입니다. The Art of Computer Programming은 1,147명이 언급해 언급 순위 1위지만 추천한 사람은 344명입니다. 추천 순위에서는 데일 카네기의 How to Win Friends and Influence People이 612명으로 1위입니다.</p>
+        <p>추천인지 아닌지는 사람이 아니라 언어 모델이 분류했습니다. 소개 페이지에 따르면 Claude Sonnet 5.5의 분류를 상위 모델과 400건 견줬을 때 85%가 같았습니다. 몇 명 차이로 갈린 순위는 같은 수준으로 보면 됩니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-2" aria-label="출처 2">2</a></sup></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="언급 수가 아니라 추천한 사람 수로 고르는 책장"><table><thead><tr><th scope="col">메뉴</th><th scope="col">보여 주는 것</th><th scope="col">맞는 상황</th></tr></thead><tbody><tr><th scope="row">Top recommended</th><td>추천한 사람이 많은 순</td><td>오래 읽힌 책부터 볼 때</td></tr><tr><th scope="row">Most discussed</th><td>언급한 사람이 많은 순</td><td>유명한 책을 훑을 때</td></tr><tr><th scope="row">Ask HN</th><td>책을 물은 토론 50개별 목록</td><td>질문이 분명할 때</td></tr><tr><th scope="row">Books by month</th><td>지난달에 많이 나온 책</td><td>요즘 화제를 볼 때</td></tr><tr><th scope="row">For You</th><td>내가 연 책과 비슷한 책</td><td>한 권이 마음에 들었을 때</td></tr></tbody></table></div><p class="table-caption">왼쪽 메뉴에서 고르는 다섯 가지 목록.</p>
 
       </section>
       <section class="prose-section" id="sec-2">
-        <h2>HackerBooks 사용법: 언급 수와 추천 수를 나눠 보는 책 목록</h2>
-        <p>HackerBooks는 2007년부터 지금까지 해커뉴스 댓글에서 서로 다른 두 명 이상이 언급한 책을 모은 사이트입니다. 소개 페이지 기준으로 책 1만 5,766권, 언급 28만 1,363건, 댓글 22만 5,861개, 댓글 작성자 5만 7,773명이 들어 있습니다. 만든 사람 roansh는 Show HN 글에서 데이터 처리와 사이트 대부분을 클로드가 작성했고 자신은 방향을 정하고 도메인을 샀다고 적었습니다.</p>
-        <p>첫 화면 Today&#39;s shelf는 매일 새로 섞이는 책장입니다. 왼쪽 메뉴에서 Top all-time, Most recommended, Rising, Trends를 고를 수 있고, 출판 연대와 처음 언급된 시기(2015년 이후, 2020년 이후, 2025년 이후)로 거를 수 있습니다. 주제별 목록도 있는데 소설과 문학이 3,273권으로 가장 많고 프로그래밍은 1,279권, 컴퓨터 과학은 717권입니다.</p>
-        <p>이 사이트에서 가장 쓸모 있는 부분은 언급과 추천을 나눠 센다는 점입니다. 책을 깎아내리는 댓글까지 언급으로 세면 순위가 비뚤어지기 때문에, 언급 하나하나를 추천, 중립, 비판, 책과 무관함 네 가지로 나눴습니다. 분류는 Claude Sonnet 5.5가 맡았고, 400개 언급을 Claude Opus 5.5 결과와 견줘 보니 85%가 같았다고 소개 페이지에 적혀 있습니다. 나머지 15%는 틀릴 수 있다는 뜻이라 순위는 참고용으로 보는 편이 맞습니다.</p>
-        <p>책을 누르면 상세 화면이 열립니다. Designing Data-Intensive Applications를 열면 언급 846건, 추천한 사람 457명, 언급한 사람 659명이 맨 위에 나오고 추천 69%, 중립 30%, 비판 1% 막대가 이어집니다. 그 아래에는 추천 댓글을 클로드가 요약한 &#39;Why HN recommends it&#39;과 흔한 비판 한 줄이 붙고, 더 내려가면 실제 해커뉴스 댓글이 원래 스레드 링크와 함께 나열됩니다. 요약만 보고 끝내기보다 원래 댓글까지 내려가 읽는 쪽이 이 사이트를 제대로 쓰는 방법입니다.</p>
-        <p>계정과 추적은 없습니다. For You 추천은 내가 연 책을 바탕으로 브라우저 안에서 계산해 기기의 localStorage에만 저장합니다. 책 페이지의 Bookshop.org와 Amazon 버튼은 호스팅비를 버는 제휴 링크라고 소개 페이지에 밝혀 두었습니다.<sup class="fn-refs"><a href="#source-5" aria-label="출처 5">5</a>,<a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-14" aria-label="출처 14">14</a></sup></p>
+        <h2>분야와 출간 연도로 좁히는 순서</h2>
+        <p>첫 화면의 Today&#39;s shelf는 매일 섞이는 책장이라 찾는 용도로는 맞지 않습니다. 개발 책을 찾는다면 이렇게 좁힙니다.</p>
+        <p>1. 왼쪽 메뉴 Topics에서 Programming을 누릅니다. 1,246권이 추천 순으로 나옵니다. 휴대폰에서는 제목 아래 Topic 칸에서 고릅니다.</p>
+        <p>2. 제목 옆 Any decade를 누르고 2020s를 고릅니다. 고전이 빠지면서 Zero To Production In Rust, Software Engineering at Google, System Design Interview가 앞으로 나옵니다.</p>
+        <p>3. 같은 창 아래 First mentioned on HN에서 2025+를 고르면 최근에 처음 이름이 나온 책만 남습니다. 프로그래밍 분야에서는 다섯 권뿐이고 맨 위 Building a Debugger는 언급한 8명이 모두 추천했습니다.</p>
+        <p>4. Computer Science도 같은 방법으로 한 번 더 봅니다. 추천한 사람이 297명인 Crafting Interpreters는 프로그래밍이 아니라 이 분야에만 들어 있어, 한쪽만 보면 놓칩니다.</p>
+        <p>검색창에는 영어 제목이나 저자를 넣습니다. &#39;클린 코드&#39;로는 0권, clean code로는 세 권이 나왔습니다. 한국어 화면과 한국어 책 정보는 없습니다.<sup class="fn-refs"><a href="#source-3" aria-label="출처 3">3</a>,<a href="#source-1" aria-label="출처 1">1</a></sup></p>
         <figure class="article-figure">
-      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hackerbooks-recommended.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: HackerBooks Most recommended 화면. How to Win Friends and Influence People, Gödel Escher Bach, Designing Data-Intensive Applications, Code Complete, The Mythical Man-Month 표지가 차례로 보인다">
-        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hackerbooks-recommended.png" alt="HackerBooks Most recommended 화면. How to Win Friends and Influence People, Gödel Escher Bach, Designing Data-Intensive Applications, Code Complete, The Mythical Man-Month 표지가 차례로 보인다" width="1180" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-filter-1224.webp" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: HackerBooks Programming 분야에서 2020s를 고른 화면. Zero to Production in Rust 24 of 29 recommend, Software Engineering at Google 21 of 29 recommend가 보인다">
+        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-filter-1224.webp" alt="HackerBooks Programming 분야에서 2020s를 고른 화면. Zero to Production in Rust 24 of 29 recommend, Software Engineering at Google 21 of 29 recommend가 보인다" width="415" height="640" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
       </a>
-      <figcaption><span>Most recommended 화면. 추천한 사람이 많은 책부터 놓인다.</span><a href="https://hackerbooks.org/" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
-    </figure><figure class="article-figure">
-      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hackerbooks-book.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: HackerBooks의 Designing Data-Intensive Applications 상세 화면. 846 mentions, 457 recommended by, 659 HN commenters 숫자와 69% recommend, 30% neutral, 1% critical 막대가 보인다">
-        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-hackerbooks-book.png" alt="HackerBooks의 Designing Data-Intensive Applications 상세 화면. 846 mentions, 457 recommended by, 659 HN commenters 숫자와 69% recommend, 30% neutral, 1% critical 막대가 보인다" width="1040" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
-      </a>
-      <figcaption><span>책 상세 화면. 언급 수, 추천한 사람, 언급한 사람과 추천 비율 막대가 맨 위에 있다.</span><a href="https://hackerbooks.org/" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
+      <figcaption><span>오른쪽 위 버튼이 2020s로 바뀌면 그 연대에 나온 책만 보인다.</span><a href="https://hackerbooks.org/topic/programming" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
     </figure>
 
       </section>
       <section class="prose-section" id="sec-3">
-        <h2>HackerBooks CSV를 내려받아 직접 돌려 본 결과</h2>
-        <p>소개 페이지 맨 아래에서 책 단위 데이터를 CSV 파일 하나로 받을 수 있습니다. 윈도우 서버의 WSL 우분투에서 curl로 받아 보니 약 2.1MB 파일이 3초 안에 내려왔고, 머리글을 빼면 정확히 1만 5,766줄이었습니다. 열은 순위, Open Library 작품 ID, 제목, 저자, 첫 출간 연도, 언급한 사람 수, 언급 수, 처음과 마지막 언급 연도, 주제, 추천한 사람 수입니다.</p>
-        <p>Node.js로 읽어 언급 수를 모두 더하면 28만 1,363건으로 소개 페이지 숫자와 같습니다. 종합 순위 1위는 도널드 커누스의 The Art of Computer Programming으로 1,125명이 언급했지만 추천한 사람은 336명입니다. 추천한 사람 수만 보면 데일 카네기의 How to Win Friends and Influence People이 579명으로 1위이고, 괴델, 에셔, 바흐가 505명, Designing Data-Intensive Applications가 457명으로 뒤를 잇습니다.</p>
-        <p>언급한 사람이 100명 넘는 책만 골라 추천 비율을 계산하면 차이가 더 뚜렷해집니다. 위쪽은 거의 개발 실무서입니다. 오픈소스 프로그램의 구조를 설명하는 The Architecture of Open Source Applications는 언급한 219명 가운데 204명이 추천했습니다. 반대로 고전 문학이나 오래된 학술서는 자주 이름이 나오지만 추천 비율이 낮습니다. 비유나 인용으로 제목만 꺼내는 경우가 많기 때문으로 보입니다.</p>
-        <p>개발자 추천 도서를 찾는 용도라면 프로그래밍 주제의 종합 순위가 무난한 출발점입니다. 위에서부터 The Art of Computer Programming, The Mythical Man-Month, Clean Code, Introduction to Algorithms, 컴파일러 교재 Compilers: Principles, Techniques, and Tools, Code Complete, Designing Data-Intensive Applications, SICP 순입니다. Clean Code는 739명이 언급했고 추천은 298명이라, 해커뉴스 안에서는 평가가 꽤 갈리는 책이라는 점도 함께 읽힙니다.</p>
-        <p>처음 언급된 연도별로 책 수를 세면 2010년이 1,666권으로 가장 많고 2022년 528권, 2023년 315권, 2024년 189권, 2025년 103권으로 줄어듭니다. 두 명 이상이 언급해야 목록에 오르는 구조라 최근 책은 아직 덜 쌓였다는 점을 감안해야 합니다. Show HN 댓글에는 책 언급 자체가 2022년에 정점을 찍고 줄고 있으니 LLM의 영향이 아니냐는 의견도 있었는데, 이 CSV에는 연도별 언급 수가 없어 그 주장까지 따져 보기는 어렵습니다.<sup class="fn-refs"><a href="#source-5" aria-label="출처 5">5</a>,<a href="#source-6" aria-label="출처 6">6</a>,<a href="#source-2" aria-label="출처 2">2</a></sup></p>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="HackerBooks CSV를 내려받아 직접 돌려 본 결과"><table><thead><tr><th scope="col">책</th><th scope="col">추천한 사람 / 언급한 사람</th><th scope="col">추천 비율</th></tr></thead><tbody><tr><th scope="row">The Architecture of Open Source Applications</th><td>204 / 219</td><td>93%</td></tr><tr><th scope="row">Pro Git</th><td>142 / 155</td><td>92%</td></tr><tr><th scope="row">Refactoring UI</th><td>129 / 143</td><td>90%</td></tr><tr><th scope="row">Game Programming Patterns</th><td>120 / 134</td><td>90%</td></tr><tr><th scope="row">Lord of the Flies</th><td>32 / 336</td><td>10%</td></tr><tr><th scope="row">Principia Mathematica</th><td>9 / 161</td><td>6%</td></tr></tbody></table></div><p class="table-caption">HackerBooks CSV에서 언급한 사람이 100명 이상인 책의 추천 비율 상위 4권과 하위 예시. 추천 여부는 사이트의 언어 모델 분류를 따른다.</p><figure class="code-example"><figcaption>bash · HackerBooks 소개 페이지에 걸린 CSV를 받아 첫 줄과 줄 수를 보는 명령.</figcaption><pre tabindex="0"><code># 리눅스, 맥, 윈도우 WSL 터미널
-curl -L -o hackerbooks.csv https://hackerbooks.org/data/hackerbooks.csv
-head -2 hackerbooks.csv
-wc -l hackerbooks.csv   # 15767 (머리글 1줄 포함)</code></pre></figure>
+        <h2>책 상세 화면에서 볼 숫자</h2>
+        <p>책을 누르면 추천한 사람, 언급한 사람, 전체 언급 수가 맨 위에 나옵니다. Designing Data-Intensive Applications는 667명 가운데 460명이 추천했습니다. 그 아래 막대가 추천과 중립, 비판의 비율입니다.</p>
+        <p>막대 아래의 Why HN recommends it은 추천 댓글을 모델이 요약한 문장이고, Common criticism에는 자주 나온 불만이 한 줄로 붙습니다. 이 책의 불만은 내용이 빽빽하고 학술적이라는 것이었습니다. 실무 설계 지침을 기대했다면 먼저 읽어 둘 만한 줄입니다.</p>
+        <p>더 내려가면 실제 댓글이 날짜와 함께 나오고, 링크를 누르면 해커뉴스 원문으로 갑니다. 처음 보이는 15개는 모두 추천 댓글이었습니다. 단점이 궁금하면 Common criticism 줄을 먼저 읽고, 토론 링크를 열어 주변 답글까지 보는 편이 낫습니다.</p>
+        <p>맨 아래 Related books도 쓸 만합니다. 이 책에서는 추천 31명의 Database Internals, 14명의 Distributed Systems가 이어져 다음에 읽을 책을 바로 고를 수 있었습니다.</p>
+        <p>Buy on Amazon 버튼은 제휴 링크입니다. 가격을 볼 목적이 아니라면 누를 필요가 없고, 국내에서 살 책은 아래 방법으로 따로 찾습니다.<sup class="fn-refs"><a href="#source-4" aria-label="출처 4">4</a>,<a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-book-1224.webp" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: Designing Data-Intensive Applications 상세 화면. 460 recommended by, 667 HN commenters, 855 mentions, 2014에서 2026, 69% recommend, 31% neutral, 0% critical 막대">
+        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-book-1224.webp" alt="Designing Data-Intensive Applications 상세 화면. 460 recommended by, 667 HN commenters, 855 mentions, 2014에서 2026, 69% recommend, 31% neutral, 0% critical 막대" width="415" height="450" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>460명 추천, 667명 언급. 막대에서 회색이 중립, 끝의 붉은 부분이 비판이다.</span><a href="https://hackerbooks.org/book/designing-data-intensive-applications" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
+    </figure>
 
       </section>
       <section class="prose-section" id="sec-4">
-        <h2>Wikihack: 해커뉴스가 링크한 위키백과 문서 7만 6천 개</h2>
-        <p>Wikihack은 같은 생각을 위키백과에 옮겨 왔습니다. 2006년 이후 해커뉴스 댓글에 달린 영어 위키백과 링크를 모두 모아, 서로 다른 몇 명이 그 문서를 링크했는지로 순위를 매깁니다. 소개 페이지 기준 문서 7만 6,074개, 링크 54만 37개, 댓글 48만 8,190개, 댓글 작성자 6만 7,628명이고 11월 1일에 갱신됐습니다.</p>
-        <p>기본 화면은 짧은 영상 앱처럼 한 장씩 위로 넘기는 피드입니다. 문서 요약, 그 문서를 링크한 해커뉴스 댓글 한 줄, 링크 수 추이 그래프가 한 화면에 들어가고 j와 k 키로 넘기고 c 키로 댓글을 엽니다. 피드 위의 Random, Top, Rising, Front page로 정렬을 바꾸고, 오른쪽 위 list를 누르면 해커뉴스와 닮은 목록 화면으로 바뀝니다. Show HN 댓글에서 스크롤을 가로채서 불편하다는 지적이 나왔으니 오래 둘러볼 때는 목록 화면이 편합니다.</p>
-        <p>1위는 물음표로 끝나는 기사 제목의 답은 대개 &#39;아니오&#39;라는 베터리지의 법칙으로, 818명이 970번 링크했습니다. 2위 굿하트의 법칙, 3위 제번스의 역설, 4위 관용의 역설, 5위 화이트어바우티즘이 이어집니다. 댓글 토론에서 상대 주장을 받아치거나 상황을 개념 하나로 요약할 때 붙이는 문서들이 위에 몰려 있어서, 해커뉴스 댓글 문화를 그대로 보여 주는 목록이기도 합니다.</p>
-        <p>점수는 링크한 사람 수를 먼저 보고 반복 링크와 첫 페이지 노출에 조금씩 더합니다. 그래서 링크한 사람이 403명인 관용의 역설이 413명인 화이트어바우티즘보다 앞에 있습니다. 두 명 이상이 링크했거나 문서 자체가 첫 페이지에 올라간 경우에만 목록에 들어가고, 그 문서를 주제로 한 스레드 안의 댓글은 세지 않습니다. Rising은 최근 12개월을 장기 평균과 비교한 순위입니다.</p>
-        <p>만든 사람은 위키백과를 무작위로 넘겨 보는 WikiTok을 만들었던 아이작 제말입니다. 해커뉴스 데이터는 ClickHouse의 공개 해커뉴스 데이터셋에서, 문서 본문과 이미지와 주제 분류는 위키백과 API에서 가져온다고 밝혀 두었습니다. Show HN 글에 따르면 별도 서버 없이 프런트엔드만으로 돌아갑니다.<sup class="fn-refs"><a href="#source-7" aria-label="출처 7">7</a>,<a href="#source-3" aria-label="출처 3">3</a></sup></p>
+        <h2>질문별 목록과 달마다 바뀌는 목록</h2>
+        <p>막연히 추천 순위를 보는 것보다 쓸모 있던 건 Ask HN 메뉴입니다. 해커뉴스에서 책을 물어본 큰 토론 50개를 골라, 답변에 나온 책을 언급한 사람 순으로 다시 세어 놓았습니다. 토론은 &#39;생각을 바꾼 책&#39;, &#39;한 주제를 제대로&#39; 같은 일곱 갈래로 나뉩니다.</p>
+        <p>예를 들어 특정 언어에 묶이지 않는 개발 책을 물은 2017년 토론을 열면 댓글 337개에서 148권이 나왔고, The Pragmatic Programmer를 14명이 꼽았습니다. 책마다 왜 권했는지 댓글 한 줄이 붙어 있어 원래 토론을 다 읽지 않아도 됩니다.</p>
+        <p>Books by month는 지난달 목록입니다. 11월에는 760권이 언급됐고 1위는 공상과학 소설 A Fire upon the Deep으로 13명이 꺼냈습니다. 한 달 단위로는 사람 수가 적어 순위보다 어떤 책이 새로 나왔는지를 보는 목록에 가깝습니다. Atom 피드 주소가 있어 RSS 앱에 넣을 수도 있습니다.</p>
+        <p>연말이라 2026 in books 메뉴도 볼 만합니다. 1월 1일부터 12월 6일까지 언급된 4,435권을 정리한 목록입니다. 가장 많이 거론된 책은 90명이 꺼낸 Neuromancer였고, 올해 처음 언급된 책과 관심 분야별 선물용 책이 따로 나뉘어 있습니다.</p>
+        <p>For You는 내가 연 책을 바탕으로 브라우저 안에서 추천을 계산합니다. 데이터 설계 책 한 권만 열어 봤는데 Pro Git, Clean Architecture 같은 개발 책으로 목록이 바뀌었습니다. 기록은 기기에만 남고 Clear my history로 지웁니다.<sup class="fn-refs"><a href="#source-5" aria-label="출처 5">5</a>,<a href="#source-6" aria-label="출처 6">6</a>,<a href="#source-7" aria-label="출처 7">7</a>,<a href="#source-13" aria-label="출처 13">13</a></sup></p>
         <figure class="article-figure">
-      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-wikihack-top.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: Wikihack Top all-time 목록. 1위 Betteridge&#39;s law of headlines 818 HNers 970 links, 2위 Goodhart&#39;s law, 3위 Jevons paradox, 4위 Paradox of tolerance, 5위 Whataboutism 순으로 이어진다">
-        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-wikihack-top.png" alt="Wikihack Top all-time 목록. 1위 Betteridge&#39;s law of headlines 818 HNers 970 links, 2위 Goodhart&#39;s law, 3위 Jevons paradox, 4위 Paradox of tolerance, 5위 Whataboutism 순으로 이어진다" width="1110" height="580" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-ask-1224.webp" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: Ask HN 2017년 What language-agnostic programming books should I read 화면. 337 comments named 148 books, The Pragmatic Programmer by 14 people, The 12 named most 아래 책 표지 네 개">
+        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-ask-1224.webp" alt="Ask HN 2017년 What language-agnostic programming books should I read 화면. 337 comments named 148 books, The Pragmatic Programmer by 14 people, The 12 named most 아래 책 표지 네 개" width="860" height="1255" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
       </a>
-      <figcaption><span>Wikihack 목록 보기의 Top all-time. 1위는 818명이 링크한 베터리지의 법칙이다.</span><a href="https://wikihack.netlify.app/about" target="_blank" rel="noopener noreferrer">Wikihack · 원문</a></figcaption>
+      <figcaption><span>질문 하나에 나온 책만 따로 센 화면. Read the thread로 원래 토론을 연다.</span><a href="https://hackerbooks.org/ask" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
     </figure>
 
       </section>
       <section class="prose-section" id="sec-5">
-        <h2>HackerHack과 HackerTube for Apple TV, 밈이 된 &#39;X, but for Y&#39;</h2>
-        <p>HackerHack은 농담입니다. 제목은 &#39;HackerBooks but for Posts Posted on HN&#39;이고 링크는 해커뉴스 첫 페이지 자체를 가리킵니다. 본문은 AI는 안 썼다는 한 줄이 전부입니다. 이 글이 80점을 받고 첫 페이지 6위까지 오른 것만 봐도 지금 해커뉴스가 이 형식을 놀이처럼 즐기고 있다는 것을 알 수 있습니다.</p>
-        <p>HackerTube for Apple TV는 반대로 실제로 설치해서 쓰는 앱입니다. 해커뉴스가 추천한 영상을 거실 TV로 보고 싶어서 만들었다는 tvOS 앱이고, 코드는 MIT 라이선스로 GitHub에 올라와 있습니다. 홈 화면에 For You, 역대 상위, 새로 올라온 영상, 올해 인기, 주제별 줄이 나오고 주제는 30개로 나뉩니다.</p>
-        <p>설치 조건은 꽤 구체적입니다. Xcode 16 이상이 깔린 맥, tvOS 17 이상인 Apple TV, 그리고 Apple TV에 공식 유튜브 앱이 있어야 합니다. tvOS에는 웹 보기 기능이 없어서 이 앱은 영상을 직접 재생하지 않고 유튜브 앱으로 넘깁니다. 무료 Apple ID로도 설치할 수 있지만 그렇게 서명한 앱은 7일 뒤 멈추기 때문에 다시 빌드해서 올려야 하고, 유료 개발자 계정이면 1년 동안 씁니다.</p>
-        <p>README에 적힌 뒷단 구조도 참고할 만합니다. 해커뉴스 전체 기록 약 4,900만 건에서 유튜브 링크를 찾아 영상 25만 7천 개와 언급 40만 7천 건을 뽑았습니다. 그중 두 명 이상이 공유했거나, 10점 이상 받은 스토리였거나, 최근 30일 안에 언급된 영상만 남겨 약 4만 3천 개를 내보냅니다. 새 항목은 15분마다 읽고 3시간마다 정적 JSON 파일로 Cloudflare에 올리며, 주제 분류는 로컬 GPU에서 돌리는 Qwen 모델이 40개씩 묶어 처리합니다.<sup class="fn-refs"><a href="#source-4" aria-label="출처 4">4</a>,<a href="#source-9" aria-label="출처 9">9</a>,<a href="#source-8" aria-label="출처 8">8</a></sup></p>
-        <div class="section-links"><a href="https://github.com/Jnaina/hackertube-tvos" target="_blank" rel="noopener noreferrer">HackerTube for Apple TV 저장소와 설치 안내 <span aria-hidden="true">↗</span></a></div>
+        <h2>국내 번역본이 있는지 찾는 법</h2>
+        <p>사이트에는 영어판 정보만 있어서 번역본은 국내 서점에서 따로 찾아야 합니다. 이때 영어 제목보다 저자의 영어 이름으로 검색하는 편이 정확했습니다.</p>
+        <p>아래 표는 추천이 많은 개발 책 가운데 번역본을 찾은 여덟 권입니다. 순서는 이렇습니다.</p>
+        <p>1. 상세 화면에서 저자 이름을 복사합니다.</p>
+        <p>2. 알라딘 검색창에 붙여 넣고 국내도서 탭을 봅니다. Martin Kleppmann으로 찾으니 번역본 두 판만 깔끔하게 나왔습니다. 영어 제목으로 찾았을 때는 제목이 비슷한 다른 저자의 외국도서가 앞에 섞여 나왔습니다.</p>
+        <p>3. 출간 연월과 판을 봅니다. 데이터 중심 애플리케이션 설계는 2018년판이 더 나오지 않고 2026년 12월에 새 번역이 나왔습니다. 클린 코드도 9월에 2판 번역이 나왔습니다.</p>
+        <p>추천 댓글은 여러 해에 걸쳐 쌓인 것이라 옛 판을 읽고 쓴 글이 많이 섞여 있습니다. 상세 화면의 See how it trended에서 언제 많이 거론됐는지 보고, 개정판이 나온 책은 목차를 서점에서 다시 살펴보는 게 좋습니다.</p>
+        <p>번역본이 없는 원서라면 한 장을 읽을 때마다 챗GPT에 질문을 받아 이해했는지 보는 방법도 있습니다. 답을 바로 주지 않고 되묻게 하는 공부용 지침을 붙여 쓰면 됩니다.<sup class="fn-refs"><a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-8" aria-label="출처 8">8</a></sup></p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="국내 번역본이 있는지 찾는 법"><table><thead><tr><th scope="col">책</th><th scope="col">추천 / 언급한 사람</th><th scope="col">국내 번역본</th></tr></thead><tbody><tr><th scope="row">Designing Data-Intensive Applications</th><td>460 / 667 (69%)</td><td>데이터 중심 애플리케이션 설계, 2026년 12월 새 번역</td></tr><tr><th scope="row">Code Complete</th><td>393 / 670 (59%)</td><td>코드 컴플리트 2</td></tr><tr><th scope="row">The Mythical Man-Month</th><td>383 / 762 (50%)</td><td>맨먼스 미신</td></tr><tr><th scope="row">The Pragmatic Programmer</th><td>349 / 588 (59%)</td><td>실용주의 프로그래머 20주년 기념판</td></tr><tr><th scope="row">Clean Code</th><td>297 / 740 (40%)</td><td>클린 코드, 2026년 9월 2판 번역</td></tr><tr><th scope="row">Crafting Interpreters</th><td>297 / 398 (75%)</td><td>로버트 나이스트롬의 인터프리터 in Java, C</td></tr><tr><th scope="row">Code</th><td>244 / 287 (85%)</td><td>CODE 코드 2판</td></tr><tr><th scope="row">Working Effectively with Legacy Code</th><td>186 / 234 (79%)</td><td>레거시 코드 활용 전략 재출간판</td></tr></tbody></table></div><p class="table-caption">괄호는 추천한 사람을 언급한 사람으로 나눈 비율. 번역본은 12월 24일 알라딘 판매 기준.</p><div class="section-links"><a href="https://bluebworks.com/articles/socratic-tutor-skill-chatgpt-study-prompt-2026/" target="_blank" rel="noopener noreferrer">챗GPT에 붙이는 소크라테스식 공부 지침 <span aria-hidden="true">↗</span></a></div>
 
       </section>
       <section class="prose-section" id="sec-6">
-        <h2>비슷한 사이트를 만들 때 쓰는 해커뉴스 공개 데이터</h2>
-        <p>이런 사이트가 하루 사이에 쏟아질 수 있었던 건 데이터가 이미 공개돼 있어서입니다. Wikihack이 쓴 ClickHouse 공개 데이터셋은 브라우저의 ClickHouse Playground에서 로그인 없이 SQL을 바로 실행할 수 있습니다. 아래 SQL을 그대로 붙여 넣어 10월 31일 이후 댓글에서 세 사이트 이름이 몇 번 나왔는지 세어 보니, 6만 개 가까운 행을 0.01초 만에 훑고 결과 세 줄을 돌려줬습니다.</p>
-        <p>날짜는 UTC 기준입니다. HackerTube는 10월 31일 21건, 11월 1일 27건, 11월 2일 16건이었고, HackerBooks는 11월 1일 7건에서 2일 9건, Wikihack은 2일에 처음으로 6건이 나왔습니다. 11월 2일 숫자는 UTC 오후 1시 무렵까지만 들어간 값입니다. 대화의 중심이 하루 단위로 영상에서 책으로, 다시 위키백과로 옮겨 간 흐름이 댓글 수에서도 드러납니다.</p>
-        <p>다른 경로도 있습니다. HackerTube for Apple TV는 Hugging Face의 open-index/hacker-news 아카이브(ODC-BY 라이선스)와 공식 Hacker News API를 쓰고, HackerBooks는 공개된 전체 덤프에서 출발해 Open Library로 책 정보를 맞췄습니다. 새 글을 바로바로 따라가야 하면 공식 API가, 20년 가까운 기록을 한 번에 훑으려면 아카이브나 ClickHouse가 편합니다. Wikihack 댓글에는 BigQuery에도 계속 갱신되는 해커뉴스 데이터셋이 있다는 안내가 달렸습니다.</p>
-        <p>직접 만들어 보려는 사람이 부딪힐 문제도 이 사이트들이 먼저 보여 줬습니다. &#39;Dune&#39;이나 &#39;Influence&#39;처럼 흔한 단어가 제목인 책은 단순 검색으로 세면 엉뚱한 댓글까지 잡히기 때문에, HackerBooks는 이런 제목만 작은 언어 모델로 다시 판별했습니다. 언급과 추천을 구분하지 않으면 많이 욕먹은 책이 1위가 될 수 있다는 점도 앞에서 숫자로 봤습니다.</p>
-        <p>남의 댓글을 모아 보여 주는 사이트라면 원문 처리도 신경 써야 합니다. HackerBooks는 댓글 글의 권리가 작성자에게 있다고 밝히고 모든 댓글에 원래 스레드 링크를 걸었고, Wikihack도 인용한 댓글마다 해커뉴스 원문으로 가는 버튼을 붙였습니다. 따라 만든다면 이 부분까지 그대로 가져가는 편이 안전합니다.<sup class="fn-refs"><a href="#source-10" aria-label="출처 10">10</a>,<a href="#source-11" aria-label="출처 11">11</a>,<a href="#source-8" aria-label="출처 8">8</a>,<a href="#source-5" aria-label="출처 5">5</a>,<a href="#source-3" aria-label="출처 3">3</a></sup></p>
+        <h2>CSV로 추천 비율 직접 계산하기</h2>
+        <p>사이트에는 추천 비율 순 정렬이 없습니다. 대신 소개 페이지의 CSV 파일에 책마다 추천한 사람과 언급한 사람이 들어 있어 몇 줄이면 직접 뽑을 수 있습니다. hackerbooks.org/data/hackerbooks.csv를 열면 약 2.2MB 파일이 받아집니다.</p>
+        <p>아래 스크립트를 같은 폴더에 두고 실행하면, 프로그래밍 분야에서 100명 이상이 언급한 책 중 추천 비율이 높은 다섯 권이 찍힙니다. 사람 수 기준을 빼면 두 명이 언급하고 두 명이 추천한 책이 100%로 맨 위에 올라오니 이 줄은 남겨 둡니다.</p>
+        <p>결과 1위는 155명 중 142명이 추천한 Pro Git으로 92%였습니다. 전체 추천 수로는 98위인 책입니다. 반대로 Clean Code는 40%, Introduction to Algorithms는 38%입니다. 유명해서 자주 불리는 책과 읽고 권하는 책이 갈리는 지점입니다.</p>
+        <p>파이썬이 없으면 grep만으로도 됩니다. 리눅스나 WSL에서 grep -i &quot;machine learning&quot; hackerbooks.csv를 치면 그 말이 든 책이 전체 추천 순위대로 나옵니다. Pattern Recognition and Machine Learning이 231위로 가장 앞이었습니다.<sup class="fn-refs"><a href="#source-2" aria-label="출처 2">2</a>,<a href="#source-1" aria-label="출처 1">1</a></sup></p>
+        <figure class="code-example"><figcaption>python · 파이썬 기본 기능만 쓴다. 맨 아래는 12월 14일 자료로 나온 결과.</figcaption><pre tabindex="0"><code>import csv
+f = open(&quot;hackerbooks.csv&quot;, encoding=&quot;utf-8&quot;)
+out = []
+for b in csv.DictReader(f):
+    people = int(b[&quot;hn_commenters&quot;])
+    good = int(b[&quot;hn_recommenders&quot;])
+    if &quot;programming&quot; not in b[&quot;topics&quot;]:
+        continue
+    if people &lt; 100:
+        continue
+    out.append((good / people, b[&quot;title&quot;]))
+for r, title in sorted(out)[::-1][:5]:
+    print(f&quot;{r:.0%} {title}&quot;)
+
+# 92% Pro Git
+# 90% Game Programming Patterns
+# 89% The architecture of open source ...
+# 85% Code
+# 84% Why&#39;s (Poignant) Guide to Ruby</code></pre></figure><div class="section-links"><a href="https://bluebworks.com/articles/linux-grep-command-search-exclude-2026/" target="_blank" rel="noopener noreferrer">grep으로 여러 단어를 찾고 빼는 법 <span aria-hidden="true">↗</span></a></div>
+
+      </section>
+      <section class="prose-section" id="sec-7">
+        <h2>개발 블로그 피드와 원문 댓글 찾기</h2>
+        <p>11월 이후 Blogs와 Feed 메뉴가 생겼습니다. Blogs에는 해커뉴스 첫 화면에 여러 번 오른 개인 블로그 2,997곳이 있고, Follow를 누르면 Feed에 새 글이 모입니다. 두 곳을 넣어 보니 로그인 없이 바로 글 목록이 떴습니다. 구독 목록도 브라우저에 저장됩니다.</p>
+        <p>특정 책을 다룬 최근 댓글만 보고 싶으면 ClickHouse Playground가 편합니다. 해커뉴스 전체 기록을 로그인 없이 SQL로 조회하는 공개 화면입니다. 아래 SQL의 책 제목만 바꿔 넣고 Run을 누릅니다.</p>
+        <p>11월부터 The Pragmatic Programmer가 나온 댓글은 다섯 건이었습니다. 나온 번호를 news.ycombinator.com/item?id= 뒤에 붙이면 원문이 열립니다. 흔한 단어가 제목인 책은 엉뚱한 댓글까지 잡히니 저자 이름을 함께 넣어 좁힙니다.</p>
+        <p>블로그와 토론 글은 사라지기도 합니다. HackerBooks도 접속이 안 되는 블로그에는 Wayback Machine 사본 링크를 답니다. 두고두고 볼 글은 웹 아카이브 파일(WARC)로 저장해 두는 편이 안전합니다.<sup class="fn-refs"><a href="#source-9" aria-label="출처 9">9</a>,<a href="#source-10" aria-label="출처 10">10</a>,<a href="#source-11" aria-label="출처 11">11</a></sup></p>
         <figure class="article-figure">
-      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-clickhouse-query.png" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: ClickHouse Playground에 SQL을 입력하고 실행한 화면. 결과 표에 2026-10-31 hackertube 21, 2026-11-01 hackertube 27 hackerbooks 7, 2026-11-02 hackertube 16 hackerbooks 9 wikihack 6이 나온다">
-        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-clickhouse-query.png" alt="ClickHouse Playground에 SQL을 입력하고 실행한 화면. 결과 표에 2026-10-31 hackertube 21, 2026-11-01 hackertube 27 hackerbooks 7, 2026-11-02 hackertube 16 hackerbooks 9 wikihack 6이 나온다" width="1394" height="362" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-feed-1224.webp" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: HackerBooks Your feed 화면. Following 2 blogs, Group by site, This week 아래 Simon Willison 블로그 새 글 목록">
+        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-feed-1224.webp" alt="HackerBooks Your feed 화면. Following 2 blogs, Group by site, This week 아래 Simon Willison 블로그 새 글 목록" width="860" height="1185" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
       </a>
-      <figcaption><span>세 사이트 이름이 들어간 해커뉴스 댓글 수를 날짜별로 센 결과.</span><a href="https://play.clickhouse.com/play?user=play" target="_blank" rel="noopener noreferrer">ClickHouse Playground · 원문</a></figcaption>
-    </figure><figure class="code-example"><figcaption>sql · ClickHouse Playground(play.clickhouse.com, 사용자 play)에 붙여 넣고 Run을 누르면 날짜별 댓글 수가 나온다.</figcaption><pre tabindex="0"><code>SELECT toDate(time) AS day,
-  countIf(text ILIKE &#39;%hackertube%&#39;) AS hackertube,
-  countIf(text ILIKE &#39;%hackerbooks%&#39; OR text ILIKE &#39;%hacker books%&#39;) AS hackerbooks,
-  countIf(text ILIKE &#39;%wikihack%&#39;) AS wikihack
+      <figcaption><span>블로그 두 곳을 넣은 피드. 사이트별로 묶거나 풀 수 있다.</span><a href="https://hackerbooks.org/blogs" target="_blank" rel="noopener noreferrer">HackerBooks · 원문</a></figcaption>
+    </figure><figure class="article-figure">
+      <a href="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-clickhouse-1224.webp" data-zoom-image target="_blank" rel="noopener noreferrer" aria-label="이미지 크게 보기: ClickHouse Playground에서 pragmatic programmer가 들어간 댓글을 조회한 결과. 2026-12-12, 12-03 두 건, 11-25, 11-18 다섯 줄과 댓글 번호">
+        <img src="https://bluebworks.com/assets/editorial/hackerbooks-wikihack-hacker-news-2026-clickhouse-1224.webp" alt="ClickHouse Playground에서 pragmatic programmer가 들어간 댓글을 조회한 결과. 2026-12-12, 12-03 두 건, 11-25, 11-18 다섯 줄과 댓글 번호" width="498" height="526" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
+      </a>
+      <figcaption><span>오른쪽 id가 해커뉴스 댓글 번호다.</span><a href="https://play.clickhouse.com/play?user=play" target="_blank" rel="noopener noreferrer">ClickHouse Playground · 원문</a></figcaption>
+    </figure><figure class="code-example"><figcaption>sql · 책 제목과 날짜만 바꿔 쓰는 조회문.</figcaption><pre tabindex="0"><code>SELECT toDate(time) AS day, id
 FROM hackernews_history
-WHERE time &gt;= &#39;2026-10-31&#39; AND type = &#39;comment&#39;
-GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a href="https://play.clickhouse.com/play?user=play" target="_blank" rel="noopener noreferrer">ClickHouse Playground <span aria-hidden="true">↗</span></a><a href="https://github.com/HackerNews/API" target="_blank" rel="noopener noreferrer">Hacker News 공식 API <span aria-hidden="true">↗</span></a></div>
+WHERE type = &#39;comment&#39;
+  AND time &gt;= &#39;2026-11-01&#39;
+  AND text ILIKE
+    &#39;%pragmatic programmer%&#39;
+ORDER BY time DESC</code></pre></figure><div class="section-links"><a href="https://bluebworks.com/articles/website-backup-warc-wacz-replayweb-2026/" target="_blank" rel="noopener noreferrer">웹페이지를 파일로 저장하고 다시 여는 법 <span aria-hidden="true">↗</span></a></div>
+
+      </section>
+      <section class="prose-section" id="sec-8">
+        <h2>위키백과판 Wikihack 쓰는 법</h2>
+        <p>Wikihack은 책 대신 해커뉴스 댓글에 걸린 영어 위키백과 문서 7만 6,074개를 모은 곳입니다. 1위는 물음표로 끝나는 기사 제목의 답은 대개 &#39;아니오&#39;라는 베터리지의 법칙으로 818명이 링크했습니다.</p>
+        <p>첫 화면은 한 장씩 넘기는 피드입니다. 키보드 j와 k로 넘기고 c로 댓글을 봅니다. 훑어보기에는 오른쪽 위 list로 바꾼 목록이 낫고, topics에서 컴퓨팅이나 수학처럼 분야를 고를 수 있습니다.</p>
+        <p>다만 자료가 11월 1일에서 멈춰 있어 최근 화제를 보는 용도로는 맞지 않습니다. 12월에도 새로 갱신된 HackerBooks와 다른 점입니다. 개발 용어나 심리학 개념을 하나씩 알아 가는 읽을거리로 보면 됩니다.<sup class="fn-refs"><a href="#source-12" aria-label="출처 12">12</a></sup></p>
+
+
+      </section>
+      <section class="prose-section" id="sec-9">
+        <h2>참고할 만한 사람과 순위의 한계</h2>
+        <p>영어 원서나 번역서로 개발 책을 고르는 사람, 스터디에서 다음 책을 정해야 하는 사람에게 맞습니다. 별점 대신 &#39;몇 명이 왜 권했는지&#39;를 원문으로 확인할 수 있다는 점이 서점 순위와 다릅니다.</p>
+        <p>국내 저자의 책이나 한국어로만 나온 책을 찾는다면 쓸 일이 없습니다. 최근 책도 불리합니다. 사람 수로 세는 구조라 프로그래밍 분야의 2020년대 책은 1위도 추천한 사람이 24명입니다. 새 책은 연대를 좁혀 따로 봐야 합니다.</p>
+        <p>해커뉴스 이용자 취향도 그대로 묻어납니다. 전체 추천 순위 15위 안에 Snow Crash, Cryptonomicon, Neuromancer 같은 공상과학 소설이 세 권이나 들어 있습니다. 개발 책만 필요하면 전체 순위 대신 분야부터 고르는 편이 맞습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-3" aria-label="출처 3">3</a></sup></p>
+
 
       </section>
           </div>
@@ -191,81 +237,81 @@ GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a hre
       <h2 id="sources-title">출처</h2>
       <ol>
         <li id="source-1">
-          <a href="https://news.ycombinator.com/" target="_blank" rel="noopener noreferrer">
-            <strong>Hacker News 첫 페이지</strong>
-            <span>news.ycombinator.com</span>
-          </a>
-        </li>
-        <li id="source-2">
-          <a href="https://news.ycombinator.com/item?id=50326821" target="_blank" rel="noopener noreferrer">
-            <strong>Show HN: HackerBooks</strong>
-            <span>news.ycombinator.com</span>
-          </a>
-        </li>
-        <li id="source-3">
-          <a href="https://news.ycombinator.com/item?id=50333339" target="_blank" rel="noopener noreferrer">
-            <strong>Show HN: Wikihack</strong>
-            <span>news.ycombinator.com</span>
-          </a>
-        </li>
-        <li id="source-4">
-          <a href="https://news.ycombinator.com/item?id=50333877" target="_blank" rel="noopener noreferrer">
-            <strong>Show HN: HackerHack</strong>
-            <span>news.ycombinator.com</span>
-          </a>
-        </li>
-        <li id="source-5">
-          <a href="https://hackerbooks.org/#/about" target="_blank" rel="noopener noreferrer">
+          <a href="https://hackerbooks.org/about" target="_blank" rel="noopener noreferrer">
             <strong>HackerBooks 소개 페이지</strong>
             <span>hackerbooks.org</span>
           </a>
         </li>
-        <li id="source-6">
+        <li id="source-2">
           <a href="https://hackerbooks.org/data/hackerbooks.csv" target="_blank" rel="noopener noreferrer">
-            <strong>HackerBooks CSV 데이터</strong>
+            <strong>HackerBooks CSV</strong>
+            <span>hackerbooks.org</span>
+          </a>
+        </li>
+        <li id="source-3">
+          <a href="https://hackerbooks.org/topic/programming" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks Programming</strong>
+            <span>hackerbooks.org</span>
+          </a>
+        </li>
+        <li id="source-4">
+          <a href="https://hackerbooks.org/book/designing-data-intensive-applications" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks: Designing Data-Intensive Applications</strong>
+            <span>hackerbooks.org</span>
+          </a>
+        </li>
+        <li id="source-5">
+          <a href="https://hackerbooks.org/ask" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks Ask HN</strong>
+            <span>hackerbooks.org</span>
+          </a>
+        </li>
+        <li id="source-6">
+          <a href="https://hackerbooks.org/month/2026-11" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks 2026년 11월</strong>
             <span>hackerbooks.org</span>
           </a>
         </li>
         <li id="source-7">
-          <a href="https://wikihack.netlify.app/about" target="_blank" rel="noopener noreferrer">
-            <strong>Wikihack 소개 페이지</strong>
-            <span>wikihack.netlify.app</span>
+          <a href="https://hackerbooks.org/foryou" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks For You</strong>
+            <span>hackerbooks.org</span>
           </a>
         </li>
         <li id="source-8">
-          <a href="https://github.com/Jnaina/hackertube-tvos" target="_blank" rel="noopener noreferrer">
-            <strong>GitHub: Jnaina/hackertube-tvos</strong>
-            <span>github.com</span>
+          <a href="https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=Book&amp;SearchWord=Martin%20Kleppmann" target="_blank" rel="noopener noreferrer">
+            <strong>알라딘</strong>
+            <span>aladin.co.kr</span>
           </a>
         </li>
         <li id="source-9">
-          <a href="https://news.ycombinator.com/item?id=50335401" target="_blank" rel="noopener noreferrer">
-            <strong>Show HN: HackerTube for Apple TV</strong>
-            <span>news.ycombinator.com</span>
+          <a href="https://hackerbooks.org/blogs" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks Blogs</strong>
+            <span>hackerbooks.org</span>
           </a>
         </li>
         <li id="source-10">
-          <a href="https://clickhouse.com/docs/get-started/sample-datasets/hacker-news" target="_blank" rel="noopener noreferrer">
-            <strong>ClickHouse Hacker News 데이터셋 문서</strong>
-            <span>clickhouse.com</span>
-          </a>
-        </li>
-        <li id="source-11">
           <a href="https://play.clickhouse.com/play?user=play" target="_blank" rel="noopener noreferrer">
             <strong>ClickHouse Playground</strong>
             <span>play.clickhouse.com</span>
           </a>
         </li>
+        <li id="source-11">
+          <a href="https://clickhouse.com/docs/get-started/sample-datasets/hacker-news" target="_blank" rel="noopener noreferrer">
+            <strong>ClickHouse Hacker News 데이터셋 문서</strong>
+            <span>clickhouse.com</span>
+          </a>
+        </li>
         <li id="source-12">
-          <a href="https://karpathy.bearblog.dev/hacker-tube/" target="_blank" rel="noopener noreferrer">
-            <strong>HackerTube 소개 글</strong>
-            <span>karpathy.bearblog.dev</span>
+          <a href="https://wikihack.netlify.app/about" target="_blank" rel="noopener noreferrer">
+            <strong>Wikihack 소개 페이지</strong>
+            <span>wikihack.netlify.app</span>
           </a>
         </li>
         <li id="source-13">
-          <a href="https://news.ycombinator.com/item?id=50336025" target="_blank" rel="noopener noreferrer">
-            <strong>Show HN: Hacker News but for comments</strong>
-            <span>news.ycombinator.com</span>
+          <a href="https://hackerbooks.org/2026" target="_blank" rel="noopener noreferrer">
+            <strong>HackerBooks 2026 in books</strong>
+            <span>hackerbooks.org</span>
           </a>
         </li>
         <li id="source-14">
@@ -284,24 +330,24 @@ GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a hre
       <h2 id="related-title">관련 글</h2>
       <ul class="related-list">
         <li>
-          <a href="/articles/quad9-dns-france-public-dns-speed-korea-2026/">
-            <span class="related-cat">AI·IT 소식</span>
-            <strong>Quad9 DNS 프랑스 철수와 공용 DNS 속도 비교</strong>
-            <span>게시 2026년 11월 18일</span>
+          <a href="/articles/website-backup-warc-wacz-replayweb-2026/">
+            <span class="related-cat">생활 도구</span>
+            <strong>웹페이지 저장하는 방법: 사이트를 WARC로 통째로 백업하고 ReplayWeb.page로 다시 열기</strong>
+            <span>게시 2026년 11월 3일</span>
           </a>
         </li>
         <li>
-          <a href="/articles/notion-ai-fireworks-security-incident-check-2026/">
+          <a href="/articles/postman-agent-plugin-auto-install-remove-2026/">
             <span class="related-cat">AI·IT 소식</span>
-            <strong>노션 보안 이슈 확인 방법: 파이어웍스 AI 해킹으로 노션 AI 대화 일부 노출, 워크스페이스 1% 미만</strong>
-            <span>게시 2026년 11월 10일</span>
+            <strong>Postman 플러그인 자동 설치 논란: 클로드 코드와 코덱스에서 찾고 지우는 방법</strong>
+            <span>게시 2026년 11월 4일</span>
           </a>
         </li>
         <li>
-          <a href="/articles/discord-memory-usage-rust-client-2026/">
-            <span class="related-cat">AI·IT 소식</span>
-            <strong>디스코드 메모리 사용량 줄이기: 지금 앱 설정과 러스트로 다시 만든 새 앱 290MB 정리</strong>
-            <span>게시 2026년 11월 8일</span>
+          <a href="/articles/linux-grep-command-search-exclude-2026/">
+            <span class="related-cat">리눅스 명령어</span>
+            <strong>리눅스 grep 명령어, 여러 단어 찾기와 제외하기</strong>
+            <span>게시 2026년 12월 3일</span>
           </a>
         </li>
       </ul>
@@ -315,7 +361,7 @@ GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a hre
       <a class="rail-card" href="https://hackerbooks.org/" target="_blank" rel="noopener noreferrer">
         <span class="rail-type">사이트</span>
         <strong>HackerBooks</strong>
-        <span class="rail-desc">해커뉴스 댓글에서 언급된 책 목록과 추천 비율</span>
+        <span class="rail-desc">해커뉴스 댓글이 추천한 책 목록</span>
         <span class="rail-host">hackerbooks.org</span>
       </a>
     </li>
@@ -323,7 +369,7 @@ GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a hre
       <a class="rail-card" href="https://hackerbooks.org/data/hackerbooks.csv" target="_blank" rel="noopener noreferrer">
         <span class="rail-type">데이터</span>
         <strong>HackerBooks CSV</strong>
-        <span class="rail-desc">책 1만 5,766권의 언급 수, 추천한 사람 수, 주제</span>
+        <span class="rail-desc">책 1만 5,751권의 추천한 사람과 언급한 사람 수</span>
         <span class="rail-host">hackerbooks.org</span>
       </a>
     </li>
@@ -331,23 +377,15 @@ GROUP BY day ORDER BY day</code></pre></figure><div class="section-links"><a hre
       <a class="rail-card" href="https://wikihack.netlify.app/" target="_blank" rel="noopener noreferrer">
         <span class="rail-type">사이트</span>
         <strong>Wikihack</strong>
-        <span class="rail-desc">해커뉴스가 링크한 위키백과 문서 피드와 목록</span>
+        <span class="rail-desc">해커뉴스가 링크한 위키백과 문서</span>
         <span class="rail-host">wikihack.netlify.app</span>
-      </a>
-    </li>
-        <li class="rail-item">
-      <a class="rail-card" href="https://github.com/Jnaina/hackertube-tvos" target="_blank" rel="noopener noreferrer">
-        <span class="rail-type">저장소</span>
-        <strong>HackerTube for Apple TV</strong>
-        <span class="rail-desc">tvOS 앱 소스와 Xcode 설치 안내</span>
-        <span class="rail-host">github.com</span>
       </a>
     </li>
         <li class="rail-item">
       <a class="rail-card" href="https://play.clickhouse.com/play?user=play" target="_blank" rel="noopener noreferrer">
         <span class="rail-type">데이터</span>
         <strong>ClickHouse Playground</strong>
-        <span class="rail-desc">공개 해커뉴스 데이터셋에 SQL을 바로 실행</span>
+        <span class="rail-desc">해커뉴스 댓글을 SQL로 조회</span>
         <span class="rail-host">play.clickhouse.com</span>
       </a>
     </li>

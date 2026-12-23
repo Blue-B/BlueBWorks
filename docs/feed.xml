@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:12:00 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -580,7 +580,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/hackerbooks-wikihack-hacker-news-2026/</guid>
       <pubDate>Mon, 02 Nov 2026 13:07:00 GMT</pubDate>
       <category>AI·IT 소식</category>
-      <description>해커뉴스 댓글에서 두 명 이상이 언급한 책 1만 5,766권을 모은 HackerBooks가 하루 만에 1,500점을 넘겼고, 위키백과판 Wikihack과 Apple TV 앱까지 이어졌습니다. 사이트 쓰는 법과 공개 데이터를 직접 돌려 본 숫자를 정리했습니다.</description>
+      <description>해커뉴스 댓글이 추천한 책 1만 5,751권을 모은 HackerBooks에서 개발 책을 분야와 연도로 좁히고, 국내 번역본을 찾는 순서입니다. CSV로 추천 비율을 계산하는 법과 Wikihack 사용법도 다룹니다.</description>
     </item>
     <item>
       <title>Lightpanda 설치와 사용법: AI 에이전트용 헤드리스 브라우저, 윈도우 WSL 실행과 MCP 연결</title>
