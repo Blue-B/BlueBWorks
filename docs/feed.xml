@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:40:21 GMT</lastBuildDate>
+    <item>
+      <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
+      <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/gemini-chat-delete-share-link/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:40:21 GMT</pubDate>
+      <category>AI 사용법</category>
+      <description>대화를 지워도 공개 링크는 몇 분 더 열렸고, 링크만 지우면 바로 막혔습니다. 두 가지를 직접 지워 본 순서입니다.</description>
+    </item>
     <item>
       <title>챗GPT 공유 링크 만들기와 삭제, 받는 사람에게 보이는 범위</title>
       <link>https://bluebworks.com/articles/chatgpt-shared-link-delete/</link>
