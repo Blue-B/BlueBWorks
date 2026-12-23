@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:40:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:00:00 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -532,7 +532,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/hallmark-ai-design-skill-sloplint-2026/</guid>
       <pubDate>Wed, 04 Nov 2026 06:35:30 GMT</pubDate>
       <category>오픈소스</category>
-      <description>깃허브 별 4만 7천 개를 넘긴 Hallmark는 클로드 코드, 코덱스, 커서에 넣는 무료 디자인 스킬입니다. 설치 명령과 도구별 위치, 테마 50개 고르는 방식, sloplint로 페이지를 검사했을 때 실제로 걸리는 항목을 정리했습니다.</description>
+      <description>클로드 코드와 코덱스용 무료 디자인 스킬 Hallmark를 설치하고, 한국어 페이지를 sloplint로 검사해 29건에서 0건까지 고쳤습니다. 한국어에서 빠지는 검사와 한글 글꼴 지정법도 다룹니다.</description>
     </item>
     <item>
       <title>Postman 플러그인 자동 설치 논란: 클로드 코드와 코덱스에서 찾고 지우는 방법</title>
