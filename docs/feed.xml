@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:43:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:56:31 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -356,7 +356,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/gemini-4-carbon-ultra-korea-price-api-2026/</guid>
       <pubDate>Wed, 11 Nov 2026 00:57:00 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>구글이 제미나이 4 카본을 일반 사용자와 개발자에게 열었습니다. 앱에서는 구글 AI 울트라(한국 최저 월 11만 9천 원) 구독자에게만 순차 적용되고, 월 2만 9천 원 프로 요금제는 아르곤까지입니다. API는 무료 등급이 없고 11월 30일까지 도입가, 12월 1일부터 입력과 출력 단가가 두 배가 됩니다.</description>
+      <description>제미나이 4 카본은 앱에서는 월 11만 9천 원 울트라부터 쓸 수 있습니다. 월 2만 9천 원 프로는 앱에서 네온까지 고를 수 있고, 카본은 검색 AI 모드와 안티그래비티에서 열립니다. 내 계정에서 보는 순서와 요금제별 차이, 도입가가 끝난 API 단가를 담았습니다.</description>
     </item>
     <item>
       <title>노션 보안 이슈 확인 방법: 파이어웍스 AI 해킹으로 노션 AI 대화 일부 노출, 워크스페이스 1% 미만</title>
@@ -644,7 +644,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/claude-ultra-max-pricing-limits-2026/</guid>
       <pubDate>Sat, 31 Oct 2026 05:04:37 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>클로드 울트라는 기존 Claude Max 20x의 새 이름이고 웹 구독료는 월 200달러 그대로입니다. 인증된 계정의 5시간 제한 해제, 남아 있는 주간 한도와 월 API 크레딧의 차이를 살펴봅니다.</description>
+      <description>클로드 울트라는 예전 Max 20x의 새 이름입니다. 웹에서는 부가세를 포함해 월 220달러, 아이폰 앱에서는 월 44만 9천 원입니다. 5시간 제한이 풀렸는지 보는 메뉴, 남아 있는 주간 한도, 월 200달러 API 크레딧을 받는 순서를 담았습니다.</description>
     </item>
     <item>
       <title>클로드 법률 아티팩트 공개: 계약 비교와 인용 점검, 한국 적용 범위</title>
