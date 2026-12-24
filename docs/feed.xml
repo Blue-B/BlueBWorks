@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:38:59 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -564,7 +564,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/mistral-large-4-open-weights-pricing-license-2026/</guid>
       <pubDate>Tue, 03 Nov 2026 00:41:11 GMT</pubDate>
       <category>AI·IT 소식</category>
-      <description>미스트랄이 10월 프리뷰를 개선한 Large 4 가중치를 공개했습니다. 입력 100만 토큰당 0.70달러인 API 요금과 세 가지 추론 모드, 모델 서비스 사업자에게 적용되는 별도 라이선스 조건을 살펴봅니다.</description>
+      <description>같은 한국어 글을 넣었을 때 Mistral Large 4의 토큰 수와 요금을 GLM 5.3, DeepSeek과 비교하고, 내 문서로 요금을 계산하는 코드와 402 오류 해결, 직접 돌릴 때 필요한 용량, 별도 계약이 필요한 경우를 담았습니다.</description>
     </item>
     <item>
       <title>클로드 텍스트 워터마크, 11월 3일부터 구형 모델까지: 클로드 코드도 해당되는 범위와 제거 도구의 한계</title>
