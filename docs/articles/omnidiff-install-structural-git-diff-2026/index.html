@@ -62,7 +62,7 @@
       <summary>목차</summary>
       <nav aria-label="글 목차">
         <ol>
-          <li><a href="#sec-1">두 줄 고쳤는데 스물세 줄이 바뀐 것처럼 보일 때</a></li>
+          <li><a href="#sec-1">반복문 두 개 고쳤는데 스물세 줄이 바뀔 때</a></li>
           <li><a href="#sec-2">새로 깔기 전에 git 옵션으로 해결하기</a></li>
           <li><a href="#sec-3">브라우저에서 내 언어로 먼저 보기</a></li>
           <li><a href="#sec-4">WSL, 윈도우, 맥에 설치하는 순서</a></li>
@@ -89,7 +89,7 @@
 
           <div class="article-body" itemprop="articleBody">
             <section class="prose-section" id="sec-1">
-        <h2>두 줄 고쳤는데 스물세 줄이 바뀐 것처럼 보일 때</h2>
+        <h2>반복문 두 개 고쳤는데 스물세 줄이 바뀔 때</h2>
         <p>평균과 최댓값을 구하는 파이썬 함수에서 반복문 두 개를 sum, len, max, min으로 바꿨다고 해 봅니다. 사람 눈에는 계산 방법만 바뀐 간단한 정리인데, git diff는 지운 줄 16개와 더한 줄 7개를 색칠합니다. 이름이 그대로인 total과 max_val 줄까지 통째로 지웠다 다시 쓴 것처럼 보입니다.</p>
         <p>git diff가 줄 단위로 맞추기 때문입니다. 한 글자만 달라도 그 줄 전체가 바뀐 줄이 됩니다. OmniDiff는 파일을 문법대로 쪼개 읽고, 남은 부분과 옮겨 간 부분을 뺀 나머지만 칠합니다. 같은 파일에서 이동 2개, 삽입 8개, 삭제 5개로 나뉘고, max_val = numbers 가운데 바뀌지 않은 앞부분은 흐리게 남습니다.</p>
         <p>줄 수가 줄었다고 언제나 더 좋은 결과는 아닙니다. 버전 문자열 하나를 올린 Go 예제는 git diff로 봐도 두 줄이면 끝나고, 이름 다섯 개에 접두사를 붙인 C 예제도 열 줄입니다. 이런 변경만 다룬다면 새 도구를 깔 이유가 적습니다.<sup class="fn-refs"><a href="#source-1" aria-label="출처 1">1</a>,<a href="#source-3" aria-label="출처 3">3</a>,<a href="#source-5" aria-label="출처 5">5</a></sup></p>
@@ -105,7 +105,7 @@
         <span class="figure-zoom-label" aria-hidden="true">확대해서 보기 ↗</span>
       </a>
       <figcaption><span>같은 파일을 OmniDiff로 보면 sum(numbers)처럼 바뀐 부분만 칠해진다.</span><a href="https://ivankovic.github.io/omnidiff/showcase/" target="_blank" rel="noopener noreferrer">OmniDiff · 원문</a></figcaption>
-    </figure><div class="table-scroll" tabindex="0" role="region" aria-label="두 줄 고쳤는데 스물세 줄이 바뀐 것처럼 보일 때"><table><thead><tr><th scope="col">바뀐 내용</th><th scope="col">git diff</th><th scope="col">git diff -w</th><th scope="col">OmniDiff</th></tr></thead><tbody><tr><th scope="row">반복문을 내장 함수로(파이썬)</th><td>23줄</td><td>23줄</td><td>이동 2, 삽입 8, 삭제 5</td></tr><tr><th scope="row">목록에서 키 이름 빼기(YAML)</th><td>64줄</td><td>64줄</td><td>삭제 32</td></tr><tr><th scope="row">줄바꿈 문자만 변경(루비)</th><td>18줄</td><td>0줄</td><td>표시 없음, 공백 변경</td></tr><tr><th scope="row">이름 다섯 개에 접두사(C)</th><td>10줄</td><td>10줄</td><td>수정 5</td></tr><tr><th scope="row">버전 문자열 하나(Go)</th><td>2줄</td><td>2줄</td><td>수정 1</td></tr></tbody></table></div><p class="table-caption">같은 파일 다섯 쌍의 결과. git은 2.43.0에서 바뀐 줄 수를 세고, OmniDiff는 공식 비교 페이지에 표시된 값.</p>
+    </figure><div class="table-scroll" tabindex="0" role="region" aria-label="반복문 두 개 고쳤는데 스물세 줄이 바뀔 때"><table><thead><tr><th scope="col">바뀐 내용</th><th scope="col">git diff</th><th scope="col">git diff -w</th><th scope="col">OmniDiff</th></tr></thead><tbody><tr><th scope="row">반복문을 내장 함수로(파이썬)</th><td>23줄</td><td>23줄</td><td>이동 2, 삽입 8, 삭제 5</td></tr><tr><th scope="row">목록에서 키 이름 빼기(YAML)</th><td>64줄</td><td>64줄</td><td>삭제 32</td></tr><tr><th scope="row">줄바꿈 문자만 변경(루비)</th><td>18줄</td><td>0줄</td><td>표시 없음, 공백 변경</td></tr><tr><th scope="row">이름 다섯 개에 접두사(C)</th><td>10줄</td><td>10줄</td><td>수정 5</td></tr><tr><th scope="row">버전 문자열 하나(Go)</th><td>2줄</td><td>2줄</td><td>수정 1</td></tr></tbody></table></div><p class="table-caption">같은 파일 다섯 쌍의 결과. git은 2.43.0에서 바뀐 줄 수를 세고, OmniDiff는 공식 비교 페이지에 표시된 값.</p>
 
       </section>
       <section class="prose-section" id="sec-2">
