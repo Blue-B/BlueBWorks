@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:38:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:43:55 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -388,7 +388,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/pickle-ai-price-model-privacy-2026/</guid>
       <pubDate>Tue, 10 Nov 2026 00:24:00 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>AI 에이전트 앱 피클은 한국에서 모든 계정이 무료이고, 대신 새벽 4시에 초기화되는 하루 사용량 한도 안에서 씁니다. 기본 사용법, 한도 초기화 티켓 가격과 받는 법, 답을 만드는 AI 제공자, 대화가 학습에 쓰이는 조건과 데이터 저장 위치, 계정 삭제 뒤 남는 기록까지 공식 도움말과 처리방침 기준으로 정리했습니다.</description>
+      <description>피클은 한국에서 무료이고 새벽 4시에 초기화되는 하루 한도 안에서 씁니다. 한도를 아끼는 법, 앱스토어와 도움말이 다르게 적은 초기화 티켓 가격, 답을 만드는 AI 회사, 미뤄도 되는 권한, 학습 끄기와 계정 삭제 순서를 담았습니다.</description>
     </item>
     <item>
       <title>DMARC 설정 방법: 아웃룩, 핫메일로 보낸 메일이 550 5.7.1로 튕길 때 TXT 레코드 한 줄</title>
