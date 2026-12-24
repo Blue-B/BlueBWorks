@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:52:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:19:57 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 삭제와 공유 링크 삭제, 지운 뒤 남는 것</title>
       <link>https://bluebworks.com/articles/gemini-chat-delete-share-link/</link>
@@ -324,7 +324,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/hwp-pdf-convert-h2orestart-libreoffice-2026/</guid>
       <pubDate>Thu, 12 Nov 2026 06:50:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>리브레오피스 확장 H2Orestart로 한글 파일 4개를 PDF로 바꿔 부처 PDF와 비교했습니다. 설치와 일괄 변환 명령까지 정리합니다.</description>
+      <description>한컴오피스 없이 HWP, HWPX를 PDF로 바꾸는 순서입니다. 파일 하나는 브라우저에서, 폴더째는 리브레오피스 확장으로 바꾸고 쪽수를 비교했습니다.</description>
     </item>
     <item>
       <title>챗GPT 비즈니스 허브 사용법: 가게 소유권 신청과 한국 적용 범위</title>
@@ -412,7 +412,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/sherlock-username-search-install-2026/</guid>
       <pubDate>Mon, 09 Nov 2026 06:37:00 GMT</pubDate>
       <category>오픈소스</category>
-      <description>아이디 하나를 넣으면 400곳 넘는 사이트에 같은 이름의 계정이 있는지 찾아 주는 오픈소스 셜록(Sherlock)을 pipx로 설치해 돌려 본 결과와, 결과에 뜬 사이트를 그대로 믿으면 안 되는 이유, 자주 쓰는 옵션과 비슷한 도구 Maigret, WhatsMyName과의 차이를 정리했습니다.</description>
+      <description>아이디 하나로 약 560곳에 계정이 있는지 찾는 셜록 사용법입니다. 없는 아이디를 함께 돌려 가짜 결과 13곳을 빼는 순서까지 담았습니다.</description>
     </item>
     <item>
       <title>챗GPT 사용량 확인 방법과 12월 코덱스 한도 통합: 인스턴트 대화는 빠지고 클래식 앱은 1월 30일 종료</title>

@@ -1,11 +1,11 @@
 {
   "slug": "sherlock-username-search-install-2026",
   "title": "셜록(Sherlock) 사용법: 아이디 하나로 400곳 넘는 사이트 계정 찾는 오픈소스, 설치와 오탐 주의점",
-  "summary": "아이디 하나를 넣으면 400곳 넘는 사이트에 같은 이름의 계정이 있는지 찾아 주는 오픈소스 셜록(Sherlock)을 pipx로 설치해 돌려 본 결과와, 결과에 뜬 사이트를 그대로 믿으면 안 되는 이유, 자주 쓰는 옵션과 비슷한 도구 Maigret, WhatsMyName과의 차이를 정리했습니다.",
+  "summary": "아이디 하나로 약 560곳에 계정이 있는지 찾는 셜록 사용법입니다. 없는 아이디를 함께 돌려 가짜 결과 13곳을 빼는 순서까지 담았습니다.",
   "category": "오픈소스",
   "announcedAt": "2026-09-08",
   "publishedAt": "2026-11-09T15:37:00+09:00",
-  "verifiedAt": "2026-12-08T04:20:00+09:00",
+  "verifiedAt": "2026-12-25T02:19:52+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -13,169 +13,271 @@
     "Sherlock",
     "셜록",
     "아이디 검색",
+    "계정 찾기",
     "디지털 발자국",
-    "오픈소스",
+    "개인정보 유출",
+    "개인정보 노출",
     "OSINT"
   ],
   "keyPoints": [
-    "하는 일: 아이디 하나로 400곳 넘는 사이트에 같은 이름의 계정 주소가 있는지 한 번에 훑고, 찾은 곳을 주소와 함께 보여 줌",
-    "설치: 파이썬이 있으면 pipx install sherlock-project 한 줄이면 되고, 우분투 24.04 기본 패키지는 고장 상태라 pip나 pipx를 써야 함",
-    "주의: 결과에 뜬 사이트가 모두 진짜 계정은 아님, 직접 돌려 보니 10곳 중 3곳은 계정 페이지가 아니었고 33곳은 봇 차단으로 조회 자체가 안 됨"
+    "설치: uv tool install sherlock-project 또는 pipx 한 줄, 우분투 24.04의 apt 패키지는 낡아서 피하는 편이 낫다",
+    "주의: 아무렇게나 만든 아이디로 돌려도 레딧, 틱톡 등 13곳에 계정이 있다고 나왔다",
+    "요령: 없는 아이디의 결과를 내 결과에서 빼고, 남은 주소만 열어 본다"
   ],
-  "image": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-thumb.png",
+  "image": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-thumb-1225.png",
   "imageSourceUrl": "https://github.com/sherlock-project/sherlock",
-  "imageAlt": "셜록, 아이디 하나로 400곳 넘는 사이트 조회. 오른쪽에 bluebworks 아이디로 실행해 10곳이 표시된 터미널 화면",
+  "imageAlt": "셜록 사용법, 없는 아이디에도 13곳이 뜬다. 오른쪽에 무작위 아이디 qz7vkp3mx9w2로 실행해 7Cups, Houzz, Reddit, Scribd, TikTok이 표시된 화면",
   "imageCredit": "BlueBWorks",
-  "imageCaption": "bluebworks 아이디로 셜록을 실행한 화면",
+  "imageCaption": "아무도 쓰지 않는 아이디로 셜록을 돌린 결과",
   "imageWidth": 1600,
   "imageHeight": 900,
   "sections": [
     {
-      "title": "셜록(Sherlock)이 하는 일: 아이디 하나로 400곳 넘는 사이트 훑기",
+      "title": "내 아이디가 쓰이는 곳을 찾는 방식",
       "paragraphs": [
-        "인터넷을 오래 쓰다 보면 같은 아이디를 여기저기 쓰게 됩니다. 십 년 전에 가입한 커뮤니티, 한 번 써 보고 잊은 앱, 이벤트 때문에 만든 계정까지 합치면 내가 어디에 무엇을 남겼는지 기억나지 않는 경우가 많습니다. 셜록은 이 질문에 답해 주는 작은 오픈소스 프로그램입니다. 아이디 하나를 넣으면 지원 목록에 있는 사이트마다 그 아이디로 된 프로필 주소가 있는지 차례로 물어보고, 있다고 판단한 곳만 주소와 함께 보여 줍니다.",
-        "공식 문서는 지원 사이트를 400곳 넘게 소개합니다. 목록에는 깃허브, 레딧, 틱톡, 트위치 같은 큰 서비스부터 스케치팹, 라이브러리띵 같은 취미 사이트까지 섞여 있고, 성인 사이트는 따로 NSFW 표시를 붙여 기본 검색에서 빼 둡니다. 한국 서비스는 네이버, 티스토리, 벨로그 정도가 들어 있어서 국내 계정을 찾는 용도로는 범위가 좁습니다.",
-        "쓸모가 가장 큰 경우는 내 디지털 발자국을 점검할 때입니다. 큰 서비스에서 개인정보 유출 소식이 나오면 같은 아이디와 비밀번호를 쓰던 다른 사이트부터 걱정이 됩니다. 그런데 정작 그 아이디로 어디에 가입했는지 기억나지 않으면 비밀번호를 바꿀 곳도 정할 수 없습니다. 셜록은 그 목록을 만드는 첫 단계로 쓰기 좋고, 새 아이디를 정하기 전에 다른 서비스에서 이미 누가 쓰고 있는지 미리 볼 때도 편합니다.",
-        "2018년 12월에 저장소가 만들어진 오래된 프로젝트지만 11월 9일 GitHub 트렌딩 일간 목록 맨 위에 다시 올라왔고, 그날 하루에만 별이 2,373개 붙어 누적 별은 10만 4천 개를 넘었습니다. 라이선스는 MIT이고 가장 최근 정식 릴리스는 9월에 나온 0.16.2입니다."
+        "오래 쓴 아이디로 어디에 가입했는지 다 기억하는 사람은 드뭅니다. 셜록은 아이디 하나를 넣으면 사이트마다 그 아이디로 된 프로필 주소가 있는지 물어보고, 있다고 판단한 곳만 주소와 함께 보여 줍니다.",
+        "비밀번호나 비공개 글을 꺼내 오는 도구는 아닙니다. 공개된 주소에 요청을 보내 응답 코드, 오류 문구, 다른 주소로 넘어가는지를 보고 짐작할 뿐입니다. 그래서 틀릴 때가 많고, 이 글의 절반은 틀린 결과를 걸러내는 이야기입니다.",
+        "사이트 목록은 실행할 때 온라인에서 새로 받습니다. 지금 목록에는 596곳이 있고, 성인 사이트 24곳과 오탐이 잦아 빼 둔 곳을 제외하면 실제로 조회하는 곳은 약 560곳입니다. 같은 0.16.2로 11월에 돌렸을 때는 418곳이었습니다.",
+        "한국 서비스도 늘었습니다. 네이버 블로그, 티스토리, 벨로그에 더해 인프런, 카카오스토리, 카카오 오픈채팅 프로필, 다음 카페, 디시인사이드 갤로그, SOOP이 들어 있습니다. 네이버 카페나 인스타그램 비공개 활동처럼 주소만으로 알 수 없는 것은 나오지 않습니다."
       ],
       "sourceRefs": [
         1,
-        2
-      ],
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-sites.png",
-          "alt": "셜록 공식 문서의 지원 사이트 목록 페이지. Sherlock currently supports 400+ sites 문구 아래 1337x, 2Dimensions, 7Cups, 9GAG 순서로 사이트 이름이 이어지고 일부에 NSFW 표시가 있다",
-          "caption": "지원 사이트 목록은 400곳이 넘고, 성인 사이트에는 NSFW 표시가 붙어 있다.",
-          "credit": "Sherlock Project",
-          "sourceUrl": "https://sherlockproject.xyz/sites",
-          "width": 1100,
-          "height": 640
-        }
+        2,
+        7
       ]
     },
     {
-      "title": "셜록 설치 방법: pipx 한 줄, 우분투 24.04는 apt 패키지 피하기",
+      "title": "uv나 pipx로 설치하는 순서",
       "paragraphs": [
-        "셜록은 파이썬 프로그램이라 파이썬만 있으면 설치가 금방 끝납니다. 공식 문서가 가장 먼저 권하는 방법은 pipx입니다. pipx는 프로그램마다 따로 격리된 환경을 만들어 주기 때문에 다른 파이썬 패키지와 버전이 꼬일 일이 적습니다. pip를 그대로 쓰고 싶다면 사용자 영역에 설치하는 --user 옵션을 붙이라고 안내합니다. 파이썬을 따로 깔기 싫다면 공식 도커 이미지도 있습니다.",
-        "한 가지 함정은 리눅스 배포판 패키지입니다. 저장소 README는 ParrotOS와 우분투 24.04용 패키지가 제3자가 관리하는 것이고 지금은 고장 난 상태로 보인다고 경고합니다. 우분투 24.04에서 apt install sherlock을 먼저 떠올리기 쉬운데, 이 경우에는 pipx나 pip, 도커를 쓰는 편이 맞습니다.",
-        "이번에는 윈도우 서버의 WSL 우분투 24.04에 pip --user 방식으로 설치했습니다. 우분투 24.04는 시스템 파이썬에 바로 패키지를 넣는 것을 막아 두었기 때문에 pip를 쓸 때는 --break-system-packages를 함께 붙여야 했고, pipx를 쓰면 이 옵션이 필요 없습니다. 설치가 끝나면 sherlock --version으로 버전이 나오는지 보면 됩니다. 이번에 받은 버전은 0.16.2였습니다."
-      ],
-      "sourceRefs": [
-        1,
-        3
+        "1. 파이썬 3.9 이상이 있는지 봅니다. 윈도우라면 WSL 우분투에서 하는 편이 뒤에 나올 비교 명령까지 그대로 쓰기 좋습니다.",
+        "2. 아래 두 줄 가운데 하나로 설치합니다. 공식 문서는 pipx를 권하고, README에는 uv를 써도 된다고 적혀 있습니다. uv로는 1분 남짓 걸렸습니다.",
+        "3. sherlock --version을 쳐서 0.16.2가 나오면 끝입니다. 명령을 찾을 수 없다고 나오면 uv tool update-shell이나 pipx ensurepath를 실행하고 터미널을 새로 엽니다.",
+        "우분투 24.04에서 sudo apt install sherlock은 쓰지 않는 것이 좋습니다. 저장소에 있는 판이 2024년 1월의 0.14.3이고, README도 이 패키지는 고장 난 것으로 보인다고 경고합니다. 이미 깔았다면 지우고 다시 설치하면 됩니다.",
+        "나중에 새 판이 나오면 uv tool upgrade sherlock-project로 올립니다. 9월에 나온 0.16.2 뒤로 새 릴리스는 없지만 사이트 규칙은 저장소에서 계속 고쳐지고 있고, 목록은 실행할 때마다 받으므로 프로그램을 다시 깔 필요는 없습니다."
       ],
       "code": {
         "language": "bash",
-        "text": "# 공식 권장: pipx로 설치\npipx install sherlock-project\n\n# pip를 쓴다면 사용자 영역에 설치\npip install --user sherlock-project\n\n# 파이썬 없이 도커로 실행\ndocker run -it --rm sherlock/sherlock user123\n\n# 설치 후 버전 보기\nsherlock --version",
-        "caption": "공식 설치 문서의 명령. 우분투 24.04에서는 apt 패키지 대신 이 방법을 쓴다."
-      }
-    },
-    {
-      "title": "셜록 첫 실행: bluebworks 아이디로 돌려 본 결과",
-      "paragraphs": [
-        "사용법은 sherlock 뒤에 아이디를 적는 것이 전부입니다. 여러 아이디를 띄어 쓰면 한 번에 차례로 찾고, 아이디 안에 {?}를 넣으면 그 자리를 밑줄, 하이픈, 마침표로 바꾼 변형까지 함께 찾습니다. 예를 들어 blue{?}works라고 쓰면 blue_works, blue-works, blue.works를 모두 훑는 식입니다.",
-        "이 블로그 이름인 bluebworks로 돌려 봤습니다. 응답을 기다리는 시간을 사이트당 15초로 줄인 --timeout 15를 붙였고, 결과를 파일로 남기는 --txt도 함께 썼습니다. 조회한 사이트는 418곳이었고 끝나기까지 1분에서 1분 반 정도 걸렸습니다. 화면에는 초록색 [+] 표시와 함께 7Cups, Giphy, 하우즈, 스케치팹, 틱톡, 트위치 등 10곳이 떴고, 같은 목록이 bluebworks라는 이름의 텍스트 파일에도 저장됐습니다.",
-        "숫자만 보면 이 아이디가 10개 서비스에 가입돼 있다는 뜻처럼 읽힙니다. 그런데 이 블로그는 틱톡이나 7Cups, 하우즈에 계정을 만든 적이 없습니다. 같은 아이디를 다른 사람이 먼저 쓰고 있을 수도 있고, 사이트 쪽 응답을 셜록이 잘못 읽었을 수도 있습니다. 결과 화면만으로는 둘을 구분할 수 없다는 점이 이 도구를 쓸 때 가장 먼저 알아야 할 부분입니다."
-      ],
+        "text": "# 둘 중 하나\nuv tool install sherlock-project\npipx install sherlock-project\n\n# 설치된 판 보기\nsherlock --version",
+        "caption": "파이썬을 깔기 싫다면 공식 도커 이미지 sherlock/sherlock도 있다."
+      },
       "sourceRefs": [
         1,
+        3,
         4
-      ],
-      "figures": [
-        {
-          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-run.png",
-          "alt": "터미널에서 sherlock bluebworks --timeout 15 --txt를 실행한 결과. 7Cups, F3.cool, Giphy, Houzz, LibraryThing, Sketchfab, Smule, TikTok, Trakt, Twitch 10곳이 [+]로 표시되고 Search completed with 10 results가 나온다",
-          "caption": "초록색 [+]가 붙은 10곳이 같은 아이디의 계정이 있다고 나온 사이트다.",
-          "credit": "BlueBWorks",
-          "sourceUrl": "https://github.com/sherlock-project/sherlock",
-          "width": 1200,
-          "height": 494
-        }
       ]
     },
     {
-      "title": "셜록 결과를 그대로 믿으면 안 되는 이유: 오탐과 봇 차단",
+      "title": "첫 실행에서 뜬 13곳을 열어 본 결과",
       "paragraphs": [
-        "결과에 뜬 주소를 하나씩 열어 보면 차이가 바로 보입니다. Giphy 주소는 프로필이 아니라 bluebworks라는 단어로 GIF를 검색한 탐색 페이지로 넘어갔고, 그 페이지에는 결과가 없다는 문구만 있었습니다. 스멀(Smule) 주소는 페이지를 찾을 수 없다는 404 안내를 보여 주면서도 응답 코드는 정상으로 돌려줬고, 스케치팹 주소는 404였습니다. 10곳 중 적어도 3곳은 계정 페이지가 아니었던 셈입니다.",
-        "이런 오탐이 생기는 이유는 셜록이 판단하는 방식에 있습니다. 셜록은 사이트마다 정해 둔 규칙대로 프로필 주소에 요청을 보내고, 응답 코드나 오류 문구, 다른 주소로 넘어가는지를 보고 계정이 있는지 추측합니다. 사이트가 화면 구성을 바꾸거나, 없는 계정도 정상 응답으로 돌려주거나, 자동 요청을 막는 확인 화면을 띄우면 규칙이 어긋납니다. 도움말에 있는 --ignore-exclusions 옵션 설명에도 오탐이 더 많아질 수 있다고 적혀 있을 만큼, 프로젝트도 이 한계를 알고 있습니다.",
-        "반대로 조회 자체가 안 되는 곳도 많습니다. 모든 사이트 결과를 보여 주는 --print-all로 다시 돌려 보니 418곳 중 33곳은 봇 차단에 막혔다는 안내가, 11곳은 연결 오류가 나왔습니다. 차단된 곳 중에는 레터박스드, 코드샌드박스, 뮤즈스코어처럼 사람들이 꽤 쓰는 서비스도 있었습니다. 셜록은 이런 경우 프록시를 쓰면 나아질 수 있다고 안내하지만, 결과에 안 나왔다고 해서 그 사이트에 계정이 없다는 뜻은 아닙니다.",
-        "그래서 셜록 결과는 확정 목록이 아니라 찾아볼 후보 목록으로 읽는 편이 맞습니다. 초록색으로 뜬 주소를 직접 열어 프로필 사진과 글이 정말 내 것인지 보고, 기억나지 않는 계정이 실제로 남아 있으면 그 사이트에서 탈퇴하거나 비밀번호를 바꾸면 됩니다."
+        "이 블로그 이름인 bluebworks로 돌려 봤습니다. 사이트당 기다리는 시간을 15초로 줄이는 --timeout 15와 결과를 파일로 남기는 --txt를 붙였고, 1분 23초 만에 13곳이 떴습니다.",
+        "주소 13개를 브라우저로 하나씩 열었더니 실제 프로필은 하나도 없었습니다. 레딧은 해당 이름의 사용자가 없다고 했고, 7Cups와 Houzz 등 여섯 곳은 없는 페이지였습니다. 나머지 네 곳은 접속이 막히거나 끝내 열리지 않았습니다.",
+        "화면에 초록색으로 뜬다고 가입한 곳이 아니라는 뜻입니다. 11월에 같은 아이디로 돌렸을 때도 10곳이 떴는데, 이번과 겹치는 곳은 7Cups, Houzz, 틱톡 세 곳뿐이었습니다. 사이트가 화면이나 차단 방식을 바꿀 때마다 가짜 결과도 바뀝니다.",
+        "왜 틀리는지는 규칙을 보면 짐작이 갑니다. 레딧은 이름이 없다는 영어 문장이 응답에 있을 때만 계정이 없다고 보고, 틱톡은 정해진 상태 번호를 찾습니다. 그 문장이나 번호가 빠진 화면이 돌아오면 셜록은 계정이 있다고 적습니다."
       ],
-      "sourceRefs": [
-        1,
-        4
-      ],
+      "table": {
+        "headers": [
+          "열어 본 결과",
+          "사이트",
+          "수"
+        ],
+        "rows": [
+          [
+            "없는 페이지",
+            "7Cups, Apple Developer, Houzz, Scribd, SlideShare, fixya",
+            "6"
+          ],
+          [
+            "없는 사용자나 기록 없음",
+            "레딧, 틱톡, Realmeye",
+            "3"
+          ],
+          [
+            "차단되거나 열리지 않음",
+            "Familjeliv, igromania, Airliners, hunting",
+            "4"
+          ],
+          [
+            "실제 프로필",
+            "없음",
+            "0"
+          ]
+        ],
+        "caption": "셜록이 bluebworks 계정이 있다고 알려 준 13곳을 브라우저로 연 결과."
+      },
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-giphy.png",
-          "alt": "giphy.com/bluebworks 주소가 explore/bluebworks 검색 페이지로 넘어간 화면. Explore bluebworks GIFs 제목 아래 No GIFs found for bluebworks 문구가 있다",
-          "caption": "Giphy 주소는 프로필이 아니라 검색 결과 없음 페이지로 넘어간다.",
+          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-run-1225.webp",
+          "alt": "sherlock bluebworks --timeout 15 --txt 실행 결과. 7Cups, Familjeliv, Airliners, Apple Developer, Houzz, Reddit, Realmeye, Scribd, SlideShare, TikTok, fixya, hunting, igromania 13곳이 [+]로 표시된다",
+          "caption": "bluebworks로 돌리자 13곳이 떴다.",
           "credit": "BlueBWorks",
           "sourceUrl": "https://github.com/sherlock-project/sherlock",
-          "width": 1200,
-          "height": 400
+          "width": 800,
+          "height": 658
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-notfound-1225.webp",
+          "alt": "위는 레딧의 해당 이름의 사용자가 없습니다 화면, 아래는 7Cups의 Not Found 화면",
+          "caption": "결과에 뜬 레딧과 7Cups 주소를 열면 계정이 없다고 나온다.",
+          "credit": "Reddit, 7 Cups",
+          "sourceUrl": "https://github.com/sherlock-project/sherlock",
+          "width": 745,
+          "height": 554
         }
+      ],
+      "sourceRefs": [
+        1
       ]
     },
     {
-      "title": "셜록 자주 쓰는 옵션: 사이트 지정, 시간 제한, 결과 저장",
+      "title": "없는 아이디를 함께 돌려 가짜 결과 빼기",
       "paragraphs": [
-        "기본값 그대로 쓰면 사이트 하나당 최대 60초까지 응답을 기다립니다. 대부분은 금방 끝나지만 느린 사이트가 몇 곳 섞이면 전체 시간이 길어지니, 처음에는 --timeout 15 정도로 줄여서 돌리는 편이 편합니다. 특정 서비스만 보고 싶을 때는 --site 뒤에 사이트 이름을 적으면 되고, 여러 번 반복해서 여러 곳을 지정할 수 있습니다.",
-        "결과 저장은 --txt, --csv, --xlsx 세 가지입니다. 이번 WSL 환경에서는 --txt가 문제없이 파일을 남겼지만, --csv를 붙인 실행은 검색이 끝난 직후 프로그램이 비정상 종료되면서 파일이 남지 않았습니다. 표로 받아야 한다면 한 번 시험해 본 뒤에 쓰고, 안 되면 텍스트 파일로 받아 두는 쪽이 안전합니다.",
-        "성인 사이트까지 포함하려면 --nsfw를, 결과로 나온 주소를 기본 브라우저로 한꺼번에 열려면 --browse를 붙입니다. --browse는 결과 수만큼 탭이 열리니 결과가 많을 때는 조심해야 합니다. 회사나 학교 망처럼 접속이 막힌 곳에서는 --proxy로 프록시를 지정할 수 있습니다.",
-        "12월 8일에 --site로 다섯 곳만 지정해서 같은 아이디를 다시 돌려 봤습니다. 이번에는 11월 9일 전체 실행 때 목록에 없던 레딧이 계정 있음으로 떴습니다. 같은 아이디라도 실행할 때마다 사이트 응답에 따라 결과가 달라질 수 있어서, [+]가 뜬 곳은 주소를 직접 열어 확인한 뒤에 판단하는 편이 안전합니다."
-      ],
-      "sourceRefs": [
-        1,
-        3
+        "가짜 결과를 하나씩 열어 보지 않고 걸러내는 방법이 있습니다. 아무도 쓰지 않을 아이디를 하나 만들어 똑같이 돌리는 것입니다. 거기서도 계정이 있다고 나온 사이트는 누구를 넣어도 있다고 답하는 곳입니다.",
+        "무작위로 만든 qz7vkp3mx9w2를 넣자 bluebworks와 똑같은 13곳이 떴습니다. 20분 뒤 다시 돌려도 같은 목록이었습니다. bluebworks의 결과에서 이 13곳을 빼면 남는 곳이 없습니다.",
+        "1. 내 아이디로 한 번, 무작위 아이디로 한 번 돌립니다. 아이디 이름의 txt 파일이 하나씩 생깁니다.",
+        "2. 두 파일에서 주소 줄만 뽑고, 아이디 자리를 ID로 바꿔 모양을 맞춥니다.",
+        "3. comm으로 겹치는 줄을 빼면 real.txt에 볼 만한 주소만 남습니다. 아래 명령에서 myid만 내 아이디로 바꾸면 됩니다. 맥에서는 sed -i 뒤에 빈 따옴표를 하나 더 넣어야 합니다.",
+        "많은 곳에 계정이 있는 아이디로도 해 봤습니다. github을 넣으면 210곳이 뜨고, 13곳을 빼면 197곳이 남습니다. 네이버 블로그, 티스토리, 인프런, SOOP은 걸러지지 않았습니다. bluebworks를 넣었을 때는 네 곳 모두 없다고 답했으니 이쪽 결과는 믿을 만합니다.",
+        "걸러지는 사이트는 접속하는 회선과 날짜에 따라 달라집니다. 위 13곳을 외워 두기보다 돌릴 때마다 무작위 아이디를 같이 돌리는 편이 정확합니다."
       ],
       "code": {
         "language": "bash",
-        "text": "# 응답 대기 15초, 결과를 텍스트 파일로 저장\nsherlock myid --timeout 15 --txt\n\n# 깃허브와 레딧만 조회\nsherlock myid --site GitHub --site Reddit\n\n# 아이디 변형까지 조회 (my_id, my-id, my.id)\nsherlock my{?}id\n\n# 찾지 못한 사이트와 차단된 사이트까지 모두 보기\nsherlock myid --print-all\n\n$ sherlock --version\nSherlock v0.16.2\n$ sherlock bluebworks --site GitHub --site Reddit --site Instagram --timeout 10\n[*] Checking username bluebworks on:\n\n[+] Reddit: https://www.reddit.com/user/bluebworks\n\n[*] Search completed with 1 results",
-        "caption": "도움말에 있는 옵션 중 자주 쓰는 것만 골랐다. myid 자리에 찾을 아이디를 넣는다."
-      }
-    },
-    {
-      "title": "셜록과 비슷한 도구 차이: Maigret, WhatsMyName",
-      "paragraphs": [
-        "같은 일을 하는 도구 중 많이 쓰이는 것은 Maigret과 WhatsMyName입니다. Maigret은 같은 방식으로 아이디를 찾는 오픈소스 도구로, 저장소 설명에 6천 곳이 넘는 사이트에서 정보를 모은다고 적혀 있습니다. 계정 유무만 보는 셜록과 달리 찾은 프로필에서 이름이나 링크 같은 정보를 더 긁어와 보고서로 묶는 쪽에 무게를 둡니다. 조사 범위는 넓지만 그만큼 시간이 오래 걸리고, 내 계정 점검보다는 조사 업무에 가까운 도구입니다.",
-        "WhatsMyName은 프로그램이라기보다 사이트 목록 데이터에 가깝습니다. 700곳 넘는 사이트에 대해 계정이 있을 때와 없을 때 화면이 어떻게 다른지를 사람들이 함께 정리해 두었고, 여러 웹 도구가 이 데이터를 가져다 씁니다. 설치 없이 브라우저에서 바로 돌려 보고 싶다면 이쪽 기반의 웹 도구가 편하고, 내 컴퓨터에서 가볍게 돌리고 결과를 파일로 남기고 싶다면 셜록이 무난합니다.",
-        "세 도구 모두 공개된 프로필 주소만 보기 때문에 비밀번호나 비공개 정보를 꺼내 오지는 못합니다. 다만 아이디 하나로 한 사람의 여러 계정을 이어 붙일 수 있다는 점은 그대로라서, 남을 몰래 뒤쫓는 데 쓰면 문제가 됩니다. 내 아이디가 어디에 흩어져 있는지 점검하고, 잊은 계정을 정리하는 용도로 쓰는 것이 가장 쓸모 있는 사용법입니다."
+        "text": "sherlock myid --timeout 15 --txt\nsherlock qz7vkp3mx9w2 --timeout 15 --txt\n\ngrep http myid.txt > a\ngrep http qz7vkp3mx9w2.txt > b\nsed -i 's/myid/ID/' a\nsed -i 's/qz7vkp3mx9w2/ID/' b\nsort -o a a\nsort -o b b\ncomm -23 a b > real.txt",
+        "caption": "real.txt에서 ID 자리에 내 아이디를 넣으면 원래 주소가 된다."
+      },
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-random-1225.webp",
+          "alt": "sherlock qz7vkp3mx9w2 --timeout 15 --txt 실행 결과. 무작위 아이디인데도 7Cups부터 igromania까지 bluebworks와 같은 13곳이 [+]로 표시된다",
+          "caption": "없는 아이디를 넣어도 똑같은 13곳이 뜬다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://github.com/sherlock-project/sherlock",
+          "width": 800,
+          "height": 685
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-subtract-1225.webp",
+          "alt": "comm -23 a b로 뺀 결과. a 210줄, b 13줄, real.txt 197줄이고 grep으로 tistory, blog.naver, inflearn, sooplive 주소가 남은 것을 보여 준다",
+          "caption": "github 결과 210곳에서 13곳을 빼고 197곳이 남았다.",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://github.com/sherlock-project/sherlock",
+          "width": 800,
+          "height": 379
+        }
       ],
       "sourceRefs": [
-        5,
-        6
+        1
+      ]
+    },
+    {
+      "title": "남은 주소를 열 때와 안 나온 곳을 볼 때",
+      "paragraphs": [
+        "주소가 진짜여도 주인이 나라는 뜻은 아닙니다. github.tistory.com은 깃허브 회사가 아니라 개인이 쓰는 블로그였습니다. 프로필 사진과 글, 가입 때 쓴 메일이 내 것인지 봐야 합니다.",
+        "반대로 안 나왔다고 계정이 없는 것도 아닙니다. bluebworks를 --print-all로 돌리면 562곳 가운데 33곳은 봇 차단, 11곳은 연결 오류, 2곳은 시간 초과였습니다. Letterboxd, MuseScore, CodeSandbox가 막힌 쪽이고 벨로그는 연결 오류였습니다.",
+        "막힌 곳이 많으면 휴대폰 테더링처럼 다른 회선으로 바꿔 한 번 더 돌려 봅니다. 셜록은 프록시를 쓰면 나아질 수 있다고 안내하지만, 누가 운영하는지 모르는 무료 프록시에 내 아이디 조회를 맡길 필요는 없습니다.",
+        "가입한 기억이 있는데 결과에 없는 곳은 --site로 그 사이트만 다시 돌리거나 직접 로그인해 보는 편이 빠릅니다. 메일함에서 사이트 이름과 가입이라는 말을 함께 찾는 방법도 셜록이 놓친 곳을 메워 줍니다."
+      ],
+      "sourceRefs": [
+        1,
+        7
+      ]
+    },
+    {
+      "title": "시간을 줄이고 결과를 저장하는 옵션",
+      "paragraphs": [
+        "기본값은 사이트마다 최대 60초를 기다립니다. --timeout 15로 줄이면 전체가 1분 30초 안팎에 끝납니다. 몇 곳만 보고 싶을 때는 --site를 사이트 수만큼 반복해서 적습니다. 이름은 목록에 적힌 그대로 써야 하고, 틀리면 찾을 수 없다는 안내가 나옵니다.",
+        "아이디 가운데에 {?}를 넣으면 그 자리를 밑줄, 하이픈, 마침표로 바꾼 세 가지를 함께 찾습니다. 사이트마다 허용하는 기호가 달라 아이디를 조금씩 바꿔 가입했던 사람에게 쓸모가 있습니다.",
+        "--csv와 --xlsx는 찾지 못한 사이트까지 한 줄씩 담아 표로 저장합니다. 결과가 많으면 엑셀에서 걸러 보기 편합니다. README에는 아이디 목록을 파일로 넘기는 --input-file도 나오지만 아직 0.16.2에는 없는 옵션입니다."
+      ],
+      "code": {
+        "language": "bash",
+        "text": "# 두 곳만 다시 조회\nsherlock myid --site Naver --site tistory\n\n# my_id, my-id, my.id를 함께 조회\nsherlock 'my{?}id' --timeout 15\n\n# 차단된 곳까지 모두 보고 표로 저장\nsherlock myid --print-all --xlsx",
+        "caption": "myid 자리에 찾을 아이디를 넣는다."
+      },
+      "sourceRefs": [
+        1,
+        8
+      ]
+    },
+    {
+      "title": "국내에서 가입한 사이트는 따로 찾기",
+      "paragraphs": [
+        "국내 쇼핑몰이나 커뮤니티 대부분은 셜록 목록에 없습니다. 대신 가입할 때 휴대폰 본인확인을 했다면 그 기록이 남아 있습니다. 여러 사이트를 한꺼번에 보여 주던 개인정보 포털의 본인확인 내역 조회와 탈퇴 신청은 시스템 개편으로 지금 중단된 상태입니다.",
+        "1. PASS 앱을 열고 홈, 나의 인증내역, 본인확인 순서로 들어갑니다. 통신 3사와 알뜰폰의 인증 내역이 함께 나옵니다.",
+        "2. 아이핀으로 인증했다면 발급받은 신용평가기관 누리집, 카드로 했다면 그 카드사 누리집에서 이용 내역을 봅니다. 기관에 따라 최근 1년에서 5년까지만 나옵니다.",
+        "3. 기억에 없는 이름이 보이면 그 사이트에 들어가 아이디 찾기를 해 봅니다. 본인확인은 성인 인증이나 비밀번호 찾기에도 쓰이므로 내역에 있다고 모두 가입한 곳은 아닙니다.",
+        "4. 안 쓰는 곳은 그 사이트의 마이페이지에서 직접 탈퇴합니다. 포인트와 쿠폰, 써 둔 글은 되살릴 수 없으니 먼저 살펴봅니다.",
+        "비밀번호가 이미 새어 나갔는지 궁금하면 개인정보보호위원회와 한국인터넷진흥원의 털린 내 정보 찾기를 씁니다. 이메일 인증을 거친 뒤 아이디와 비밀번호를 넣어 최대 세 번까지 조회할 수 있습니다."
+      ],
+      "links": [
+        {
+          "label": "개인정보 포털 본인확인 내역 조회 방법",
+          "url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=192"
+        },
+        {
+          "label": "털린 내 정보 찾기",
+          "url": "https://kidc.eprivacy.go.kr/"
+        }
+      ],
+      "sourceRefs": [
+        9,
+        10
+      ]
+    },
+    {
+      "title": "Maigret과 WhatsMyName으로 바꿔 볼 만한 때",
+      "paragraphs": [
+        "가짜 결과가 거슬린다면 Maigret이 낫습니다. 같은 회선에서 bluebworks와 무작위 아이디를 넣었을 때 둘 다 0곳이 나왔고, github을 넣으면 150곳을 찾았습니다. 기본으로 상위 510곳만 조회하며 1분 20초에서 1분 40초가 걸렸습니다.",
+        "설치는 uv tool install maigret, 실행은 maigret myid입니다. 기본 상태에서는 찾은 프로필에 적힌 다른 아이디까지 이어서 뒤지므로, 내 아이디 하나만 볼 때는 --no-recursion을 붙이는 편이 빠르고 결과도 깔끔합니다.",
+        "대신 0.6.7을 돌리는 동안 파이썬 오류 문구가 여러 번 섞여 나왔습니다. 끝까지 돌기는 했지만 처음 쓰는 사람은 놀랄 수 있습니다. 찾은 프로필에서 이름이나 나라 같은 정보까지 긁어 모으므로 내 계정 점검에는 과한 면도 있습니다.",
+        "WhatsMyName은 11월에 관리가 끝났습니다. 사이트 691곳의 규칙을 모은 마지막 데이터만 저장소에 남아 있어서, 이 데이터를 쓰는 웹 도구는 시간이 갈수록 어긋날 수 있습니다."
       ],
       "table": {
         "headers": [
           "도구",
-          "형태",
-          "다루는 사이트 수",
-          "잘 맞는 용도"
+          "없는 아이디를 넣었을 때",
+          "지금 상태"
         ],
         "rows": [
           [
-            "셜록(Sherlock)",
-            "파이썬 명령줄 프로그램",
-            "400곳 이상(실행해 보니 418곳)",
-            "내 아이디가 어디 쓰이는지 가볍게 점검"
+            "셜록 0.16.2",
+            "13곳이 있다고 나옴",
+            "목록이 계속 갱신됨"
           ],
           [
-            "Maigret",
-            "파이썬 명령줄 프로그램, 보고서 출력",
-            "저장소 설명 기준 6천 곳 이상",
-            "찾은 프로필 정보까지 모으는 조사"
+            "Maigret 0.6.7",
+            "0곳",
+            "갱신 중, 기본 510곳 조회"
           ],
           [
             "WhatsMyName",
-            "사이트 목록 데이터와 이를 쓰는 웹 도구",
-            "700곳 이상",
-            "설치 없이 브라우저에서 바로 확인"
+            "프로그램이 아닌 데이터",
+            "11월에 관리 종료, 691곳"
           ]
         ],
-        "caption": "각 저장소 설명과 셜록 실제 실행 결과 기준."
-      }
+        "caption": "셜록과 Maigret은 같은 회선에서 무작위 아이디로 돌린 결과."
+      },
+      "sourceRefs": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "title": "잊은 계정을 정리할 때와 쓰지 말아야 할 때",
+      "paragraphs": [
+        "같은 아이디를 여러 해 써 온 사람, 유출 소식을 듣고 비밀번호를 바꿀 곳부터 찾는 사람에게 잘 맞습니다. 걸러낸 주소를 열어 내 계정이면 비밀번호를 바꾸거나 탈퇴하고, 남길 곳은 2단계 인증을 켜면 됩니다.",
+        "사이트마다 아이디를 다르게 썼거나 메일 주소로만 가입해 온 사람은 얻을 것이 적습니다. 네이버 카페, 쇼핑몰, 은행처럼 아이디로 된 프로필 주소가 없는 곳도 찾지 못합니다.",
+        "남의 아이디를 넣어 여러 계정을 한 사람으로 잇는 일에는 쓰지 말아야 합니다. 공개된 주소만 모아도 원치 않는 신상 공개가 될 수 있고, 앞에서 본 것처럼 엉뚱한 사람의 계정이 섞이기도 쉽습니다."
+      ],
+      "sourceRefs": [
+        1
+      ],
+      "links": [
+        {
+          "label": "노션 AI 대화 노출 사고, 내 워크스페이스 확인 방법",
+          "url": "https://bluebworks.com/articles/notion-ai-fireworks-security-incident-check-2026/"
+        }
+      ]
     }
   ],
   "sources": [
@@ -185,14 +287,14 @@
       "description": "설치 방법, 우분투 24.04 패키지 경고, 사용법과 전체 옵션이 있는 공식 저장소 README"
     },
     {
-      "name": "Sherlock Project 지원 사이트 목록",
-      "url": "https://sherlockproject.xyz/sites",
-      "description": "400곳이 넘는 지원 사이트와 NSFW 표시 목록"
+      "name": "Sherlock 지원 사이트 목록",
+      "url": "https://docs.sherlockproject.org/sites",
+      "description": "지원 사이트 이름과 NSFW 표시 목록"
     },
     {
-      "name": "Sherlock Project 설치 문서",
-      "url": "https://sherlockproject.xyz/installation",
-      "description": "pipx, pip --user, 도커 등 공식 설치 방법"
+      "name": "Sherlock 설치 문서",
+      "url": "https://docs.sherlockproject.org/installation",
+      "description": "pipx, pip --user, 배포판별 설치 방법"
     },
     {
       "name": "Sherlock 0.16.2 릴리스",
@@ -202,12 +304,32 @@
     {
       "name": "GitHub: soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
-      "description": "6천 곳 넘는 사이트를 조회하는 아이디 조사 도구 저장소"
+      "description": "없는 아이디로도 비교해 본 아이디 조사 도구, 0.6.7 릴리스"
     },
     {
       "name": "GitHub: WebBreacher/WhatsMyName",
       "url": "https://github.com/WebBreacher/WhatsMyName",
-      "description": "700곳 넘는 사이트의 아이디 확인 규칙을 모은 데이터 저장소"
+      "description": "2026년 11월에 관리가 끝난 691곳의 아이디 확인 규칙 데이터"
+    },
+    {
+      "name": "Sherlock 사이트 규칙 data.json",
+      "url": "https://github.com/sherlock-project/sherlock/blob/master/sherlock_project/resources/data.json",
+      "description": "사이트별 주소와 계정이 없다고 판단하는 기준"
+    },
+    {
+      "name": "Sherlock 사용법 문서",
+      "url": "https://docs.sherlockproject.org/usage",
+      "description": "기본 사용법과 옵션 설명"
+    },
+    {
+      "name": "개인정보 포털: 본인확인 내역 조회와 회원 탈퇴 안내",
+      "url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=192",
+      "description": "통합 조회 중단 안내와 PASS, 아이핀, 카드별 조회 방법"
+    },
+    {
+      "name": "털린 내 정보 찾기 서비스",
+      "url": "https://kidc.eprivacy.go.kr/",
+      "description": "아이디와 비밀번호 유출 여부를 조회하는 개인정보보호위원회, 한국인터넷진흥원 서비스"
     }
   ],
   "resources": [
@@ -219,7 +341,7 @@
     },
     {
       "name": "Sherlock 사용법 문서",
-      "url": "https://sherlockproject.xyz/usage",
+      "url": "https://docs.sherlockproject.org/usage",
       "type": "문서",
       "description": "기본 사용법과 옵션 설명"
     },
@@ -235,43 +357,43 @@
     "notes": "공식 출처와 원문을 확인함."
   },
   "mediaReview": {
-    "checkedAt": "2026-11-09T15:37:00+09:00",
+    "checkedAt": "2026-12-25T02:19:52+09:00",
     "status": "included",
     "candidates": [
       {
         "sourceUrl": "https://github.com/sherlock-project/sherlock",
-        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-thumb.png",
+        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-thumb-1225.png",
         "decision": "included",
-        "rightsBasis": "BlueBWorks original thumbnail with own terminal output",
-        "reason": "글 내용을 보여 주는 화면이라 포함."
+        "rightsBasis": "BlueBWorks original thumbnail with own result",
+        "reason": "글 내용을 보여 주는 실행 화면이라 포함."
       },
       {
         "sourceUrl": "https://github.com/sherlock-project/sherlock",
-        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-run.png",
+        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-run-1225.webp",
         "decision": "included",
-        "rightsBasis": "BlueBWorks own terminal output",
-        "reason": "실행 결과 화면이라 포함."
-      },
-      {
-        "sourceUrl": "https://sherlockproject.xyz/sites",
-        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-sites.png",
-        "decision": "included",
-        "rightsBasis": "Official documentation page screenshot for commentary",
-        "reason": "지원 사이트 수를 보여 주는 공식 화면이라 포함."
+        "rightsBasis": "BlueBWorks own screen or command output",
+        "reason": "글 내용을 보여 주는 실행 화면이라 포함."
       },
       {
         "sourceUrl": "https://github.com/sherlock-project/sherlock",
-        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-giphy.png",
+        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-notfound-1225.webp",
         "decision": "included",
-        "rightsBasis": "BlueBWorks own screenshot of a result link",
-        "reason": "결과 주소가 프로필이 아닌 화면이라 포함."
+        "rightsBasis": "BlueBWorks own screen or command output",
+        "reason": "글 내용을 보여 주는 실행 화면이라 포함."
       },
       {
-        "sourceUrl": "https://github.com/sherlock-project/sherlock/blob/master/docs/images/demo.png",
-        "assetUrl": null,
-        "decision": "excluded",
-        "rightsBasis": "Not needed",
-        "reason": "실행 화면으로 대체해 제외."
+        "sourceUrl": "https://github.com/sherlock-project/sherlock",
+        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-random-1225.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks own screen or command output",
+        "reason": "글 내용을 보여 주는 실행 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://github.com/sherlock-project/sherlock",
+        "assetUrl": "https://bluebworks.com/assets/editorial/sherlock-username-search-install-2026-subtract-1225.webp",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks own screen or command output",
+        "reason": "글 내용을 보여 주는 실행 화면이라 포함."
       }
     ]
   }
