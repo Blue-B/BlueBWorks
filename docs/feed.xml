@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:56:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:26:29 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 내보내기, PDF와 Docs 결과 차이</title>
       <link>https://bluebworks.com/articles/gemini-chat-export-pdf-docs/</link>
@@ -164,7 +164,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/a4-mini-book-zine-maker-fanzines-app-2026/</guid>
       <pubDate>Fri, 20 Nov 2026 12:44:30 GMT</pubDate>
       <category>생활 도구</category>
-      <description>A4 한 장으로 8쪽 미니북을 만들 때 가장 번거로운 페이지 배치를 Fanzines 편집기로 해 보고, 한글 제목과 인쇄용 PDF, 접는 순서까지 정리했습니다.</description>
+      <description>A4 한 장으로 8쪽 미니북을 만드는 순서입니다. 사진 넣기와 한글 제목, 파일 저장, 100% 인쇄와 접는 법을 차례로 담았습니다.</description>
     </item>
     <item>
       <title>앱스토어 리젝 사유, 제출 전에 잡는 오픈소스 검사기</title>
@@ -700,7 +700,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/chatgpt-pro-business-api-credits-2026/</guid>
       <pubDate>Thu, 29 Oct 2026 16:42:50 GMT</pubDate>
       <category>개발 도구</category>
-      <description>ChatGPT Pro와 Business 구독자가 받을 수 있는 API 크레딧의 플랜별 금액과 7일 조건, 신청 경로를 공식 문서로 다시 확인하고, 챗지피티 결제 설정과 API 플랫폼 Billing 화면에 직접 들어가 본 결과를 정리했다.</description>
+      <description>구독에 딸린 API 크레딧을 연결하고 들어왔는지 보는 순서입니다. 플랜별 금액과 만료일, 100달러로 쓸 수 있는 양을 담았습니다.</description>
     </item>
     <item>
       <title>제미나이 4 카본 출시일·성능·가격 정리: 지금 무료로 쓸 수 있을까</title>
