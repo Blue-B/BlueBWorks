@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:26:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:34:21 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 내보내기, PDF와 Docs 결과 차이</title>
       <link>https://bluebworks.com/articles/gemini-chat-export-pdf-docs/</link>
@@ -292,7 +292,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/github-copilot-free-ai-credits-2026/</guid>
       <pubDate>Sat, 14 Nov 2026 00:35:00 GMT</pubDate>
       <category>개발 도구</category>
-      <description>깃허브 코파일럿 무료 플랜의 채팅 한도는 AI 크레딧으로 셉니다. 남은 양 보는 곳과 질문 두 번에 든 양을 정리했습니다.</description>
+      <description>코파일럿 무료 플랜에 남은 AI 크레딧을 보는 순서입니다. 질문 하나에 드는 양과 200크레딧이 버티는 횟수도 계산했습니다.</description>
     </item>
     <item>
       <title>클로드 오류 확인 방법, 장애 상태 페이지와 알림 받기</title>
@@ -612,7 +612,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/codex-banked-reset-how-to-use-2026/</guid>
       <pubDate>Sun, 01 Nov 2026 12:20:56 GMT</pubDate>
       <category>개발 도구</category>
-      <description>Codex 주간 한도가 막혔을 때 계정에 저장된 한도 초기화권을 쓰는 위치와 조건을 정리했습니다. 웹 설정 사용량 메뉴, 데스크톱과 CLI 경로, 80% 미만 조건, 만료와 내역 보는 법, 유료 즉시 초기화와의 차이를 다룹니다.</description>
+      <description>코덱스 한도가 막혔을 때 저장된 초기화권을 찾아 쓰는 순서입니다. 80% 조건과 만료, 다음 리셋 날짜 계산까지 담았습니다.</description>
     </item>
     <item>
       <title>챗GPT(ChatGPT) 계정 전환 모바일 지원: 계정 2개 로그인과 구독 공유 제한</title>
