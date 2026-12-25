@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:34:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:13:55 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 내보내기, PDF와 Docs 결과 차이</title>
       <link>https://bluebworks.com/articles/gemini-chat-export-pdf-docs/</link>
@@ -340,7 +340,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/chatgpt-business-hub-claim-korea-2026/</guid>
       <pubDate>Thu, 12 Nov 2026 00:50:00 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>챗GPT 답변에 뜨는 가게 정보를 사장이 직접 관리하는 비즈니스 허브가 열렸습니다. 한국 가게도 검색되지만 매장과 식당 소유권 신청은 지금 미국 목록만 됩니다.</description>
+      <description>챗지피티 답변에 뜨는 내 가게를 찾아 소유권을 신청하는 순서입니다. 미국 밖 매장도 이제 일부는 전화번호나 도메인으로 신청할 수 있습니다.</description>
     </item>
     <item>
       <title>스타링크 미니 2 공개: 배터리 최대 4.5시간, 미니 1과 차이와 한국 출시 여부</title>
@@ -500,7 +500,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/gemini-omni-1-2-flash-vids-free-15s-2026/</guid>
       <pubDate>Fri, 06 Nov 2026 00:38:05 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>구글이 영상 생성 모델 제미나이 옴니 1.2 플래시를 내놓으면서 구글 계정만 있으면 Vids에서 15초 영상을 한 달에 최대 3개까지 추가 비용 없이 만들 수 있게 됐습니다. Vids에서 만드는 순서와 무료 한도, 제미나이 앱 제공 범위, API 요금을 정리했습니다.</description>
+      <description>구글 계정만으로 Vids에서 15초 AI 영상을 만드는 순서입니다. 한글 프롬프트로 만든 결과와 남은 한도, API 요금도 담았습니다.</description>
     </item>
     <item>
       <title>AI 구독 조합 2026: 해커뉴스 댓글 275개로 본 클로드, 코덱스, 딥시크 쓰는 법</title>
