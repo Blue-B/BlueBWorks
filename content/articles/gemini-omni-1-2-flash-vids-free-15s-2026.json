@@ -32,7 +32,7 @@
     "candidates": [
       {
         "sourceUrl": "https://docs.google.com/videos/create",
-        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-omni-1-2-flash-vids-free-15s-2026-thumb.png",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-omni-1-2-flash-vids-free-15s-2026-thumb-1226.png",
         "decision": "included",
         "rightsBasis": "BlueBWorks original thumbnail with a limited screenshot of Google Vids for commentary",
         "reason": "15초 길이 설정 창이 보이는 썸네일이라 포함."
@@ -81,7 +81,7 @@
       }
     ]
   },
-  "image": "https://bluebworks.com/assets/editorial/gemini-omni-1-2-flash-vids-free-15s-2026-thumb.png",
+  "image": "https://bluebworks.com/assets/editorial/gemini-omni-1-2-flash-vids-free-15s-2026-thumb-1226.png",
   "imageSourceUrl": "https://docs.google.com/videos/create",
   "imageAlt": "구글 Vids 썸네일. 15초 AI 영상 무료로 만들기 문구와 동영상 길이를 15초로 맞춘 생성 설정 창",
   "imageCredit": "BlueBWorks",
