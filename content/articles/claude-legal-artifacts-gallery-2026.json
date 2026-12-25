@@ -1,11 +1,11 @@
 {
   "slug": "claude-legal-artifacts-gallery-2026",
   "title": "클로드 법률 아티팩트 공개: 계약 비교와 인용 점검, 한국 적용 범위",
-  "summary": "Claude for Legal에 계약 비교, 인용 점검과 규제 추적용 아티팩트가 추가됐습니다. 갤러리의 예시 화면과 여섯 가지 업무, 60개 이상 법률 커넥터의 역할, 한국에서 도입할 때 구분할 범위를 살펴봅니다.",
+  "summary": "클로드 법무 아티팩트는 예시 자료가 채워진 채로 열려서 내 계약서를 올리기 전에 써 볼 수 있습니다. 계약 비교표와 인용 점검을 열어 보는 순서, 조사 비용 표시, 한국 법 자료를 붙이는 커넥터와 공유할 때 볼 설정을 담았습니다.",
   "category": "AI 사용법",
   "announcedAt": "2026-10-28",
   "publishedAt": "2026-10-30T15:02:32.681Z",
-  "verifiedAt": "2026-10-30T15:02:32.681Z",
+  "verifiedAt": "2026-12-25T20:56:59+09:00",
   "status": "published",
   "reviewStatus": "reviewed",
   "editorialVersion": 2,
@@ -17,61 +17,45 @@
     "계약 검토"
   ],
   "keyPoints": [
-    "공개: 10월 28일 법률 업무용 아티팩트 갤러리 발표",
-    "업무: 계약 비교와 인용 점검, 사건 관리 등 여섯 가지 도구 소개",
-    "적용: 60개 이상 법률 커넥터 제공, 한국 법과 데이터 권한은 별도 검토"
+    "시작: 갤러리에서 사용해 보기를 누르면 예시 자료로 먼저 열린다",
+    "주의: Not found라고 나온 칸은 읽지 못한 쪽이 있는지부터 본다",
+    "한국: 예시는 미국 자료 중심이고 국내 법령과 판례는 커넥터를 따로 붙여야 한다"
   ],
-  "image": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-thumb.png",
-  "imageAlt": "클로드 법률 아티팩트와 계약 비교 예시",
-  "imageCredit": "BlueBWorks, Claude",
-  "imageCaption": "계약서의 답변에서 원문 구절로 이어지는 법무 아티팩트",
+  "image": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-thumb-1225.jpg",
+  "imageAlt": "클로드 법무 아티팩트로 계약 비교와 인용 점검. 오른쪽에 도구 목록과 계약 비교표 예시",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "법무 아티팩트 목록과 계약 비교 예시",
   "imageSourceUrl": "https://claude.ai/artifacts?templates=legal",
   "imageWidth": 1600,
   "imageHeight": 900,
   "sections": [
     {
-      "title": "클로드 법률 AI가 채팅 답변에서 업무 화면으로 넓어졌다",
-      "paragraphs": [
-        "계약서 열 개에서 해지 통지 기간을 뽑아 달라고 하면 답변은 금방 받을 수 있습니다. 문제는 그다음입니다. 어느 계약서의 몇 쪽에서 나온 숫자인지 다시 찾고, 회사 기준과 다른 조항을 담당자에게 보내고, 바뀐 계약이 들어올 때 표를 고쳐야 합니다. 답변 하나보다 검토가 이어지는 화면이 필요한 이유입니다.",
-        "앤트로픽은 10월 28일 Claude for Legal에 법률 업무용 아티팩트 갤러리를 발표했습니다. 아티팩트는 채팅 옆에서 열리는 대화형 도구입니다. 문장으로 끝나는 답 대신 계약 비교표, 사건 관리 보드, 규제 일정처럼 업무에 맞춘 형태를 제공하고, 팀의 자료와 커넥터를 붙여 바꿔 쓸 수 있게 했습니다. 5월 출시된 Claude for Legal에 준비된 도구 모음이 추가된 것이지, 별도의 법률 모델 여섯 개가 나온 것은 아닙니다.",
-        "각 도구는 예시 자료가 들어 있는 상태로 시작합니다. 처음부터 긴 지시문을 쓰기보다 어떤 자료를 넣고 어떤 결과를 받는지 살핀 뒤 조직의 문서로 바꿀 수 있습니다. 발표의 역할 분담도 분명합니다. 법률 담당자가 문서와 출처를 제공하고 Claude가 첫 검토를 수행하며, 변호사가 결과에 판단을 더합니다. 최종 자문이나 승인 권한이 AI로 넘어갔다는 뜻은 아닙니다."
-      ],
+      "title": "내 문서를 올리기 전에 예시부터 여는 순서",
       "sourceRefs": [
         1,
         2,
-        6
+        3,
+        5
       ],
-      "embeds": [
-        {
-          "type": "x",
-          "url": "https://x.com/claudeai/status/2115467192276025500",
-          "author": "Claude",
-          "handle": "claudeai",
-          "text": "New in Claude for Legal: a gallery of ready-made artifacts for contract review, regulatory horizon scans, cite checks, and more.\n\nStart from the built-in example, add your own documents and connectors, and share it with anyone across the business. https://t.co/Wn2VK2HeMU",
-          "postedAt": "2026-10-28T15:34:16.000Z"
-        }
-      ]
-    },
-    {
-      "title": "계약 비교표는 답변마다 원문 구절을 붙인다",
       "paragraphs": [
-        "Tabular review는 여러 계약서에 같은 질문을 적용해 표를 만드는 도구입니다. 퇴직금이나 경업 금지 조건처럼 비교할 항목을 정하면 문서별로 답을 채우고, 해당 계약서의 정확한 문구로 연결합니다. 문서마다 요약을 따로 받아 사람이 다시 표로 옮기는 방식과 달리 질문과 계약서를 같은 화면에 놓습니다.",
-        "갤러리의 예시는 계약의 발효일을 표로 보여줍니다. 날짜 셀 옆에 원문 구절과 페이지가 열리고, 일부 문서는 값 대신 Not found로 남습니다. 빈칸을 그럴듯한 답으로 채우는 것보다 누락된 근거를 남기는 편이 후속 검토에 낫습니다. 화면 속 8개 문서와 13개 질문은 예시 자료의 구성이지 제품의 처리 한도가 아닙니다.",
-        "가령 공급 계약을 비교한다면 자동 갱신 여부, 해지 통지 기한, 책임 한도를 같은 질문으로 정할 수 있습니다. 이때 계약 전체의 의미를 단어 하나로 줄이지 않는 것이 중요합니다. 해지 기한이 같더라도 예외 조항이나 부속 합의서에 따라 적용이 달라질 수 있기 때문입니다. 표의 답을 출발점으로 삼고 연결된 문장을 읽는 순서가 어울립니다."
-      ],
-      "sourceRefs": [
-        1,
-        3
+        "클로드(Claude)의 법무 아티팩트는 계약 비교표나 인용 점검표처럼 업무 모양이 잡힌 화면입니다. 10월 28일 공개됐고, 지금 목록에는 Anthropic이 만든 것 22개와 로펌 등 파트너가 만든 것 10개가 있습니다.",
+        "1. claude.ai에 로그인하고 법무 아티팩트 갤러리를 엽니다.",
+        "2. 왼쪽 목록에서 이름을 고르면 오른쪽에 하는 일과 미리보기가 나옵니다. 설명은 한국어, 도구 이름은 영어입니다.",
+        "3. 사용해 보기를 누릅니다. 가상의 회사 자료가 채워진 예시가 열립니다.",
+        "4. 표의 칸이나 표시된 문장을 눌러 근거가 어디로 이어지는지 봅니다.",
+        "5. 쓸 만하면 내 것으로 만들기로 복사본을 만들고 그때 내 문서를 넣습니다.",
+        "4번까지는 회사 자료를 하나도 올리지 않아도 됩니다. 예시는 보기 전용이라 이것저것 눌러도 망가질 것이 없습니다. 처음 연다면 Tabular review와 Cite check 두 개면 충분합니다.",
+        "아티팩트는 무료 요금제에서도 쓸 수 있습니다. 채팅에서 새로 만들거나 고치려면 설정의 기능에서 코드 실행과 파일 생성이 켜져 있어야 합니다. 회사 계정이라면 이 설정을 관리자가 쥐고 있습니다."
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-tabular.webp",
-          "alt": "Tabular review 갤러리의 계약 발효일 표와 원문 연결 예시",
-          "caption": "날짜 셀을 고르면 근거 구절과 페이지가 함께 열린다",
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-list-1225.webp",
+          "alt": "법무 아티팩트 갤러리. 왼쪽에 도구 목록, 오른쪽에 Tabular review 설명과 사용해 보기 버튼",
+          "caption": "도구를 고르고 사용해 보기를 누르면 예시가 열린다",
           "credit": "Claude",
           "sourceUrl": "https://claude.ai/artifacts?templates=legal",
-          "width": 1100,
-          "height": 880
+          "width": 880,
+          "height": 704
         }
       ],
       "links": [
@@ -82,97 +66,220 @@
       ]
     },
     {
-      "title": "인용 점검과 회사 표준 조항 비교는 다른 업무다",
-      "paragraphs": [
-        "Cite check는 법률 문서와 그 문서가 인용한 자료를 대조합니다. 따옴표 속 문장이 원문과 다른지, 페이지 번호가 틀렸는지, 출처가 해당 주장을 뒷받침하지 않는지를 표시합니다. 보기 좋은 각주가 달려 있다는 사실과 실제 근거가 있다는 사실을 구분하는 작업입니다.",
-        "예시 화면에는 인용 31개 중 검토자가 볼 항목 7개가 제시됩니다. 원문의 단어가 달라진 인용을 펼치면 문서 속 표현과 출처 표현을 나란히 보여주고, 수정했는지 문제가 아닌지 변호사에게 넘길지 고르게 합니다. 이 숫자도 예시의 결과입니다. 정확도가 몇 퍼센트라거나 인용 오류를 모두 잡는다는 성능 지표로 읽으면 안 됩니다.",
-        "Playbook deviation board는 기준이 다릅니다. 여기서는 회사의 표준 계약 조건이 기준 자료가 됩니다. 계약서의 각 조항을 표준과 비교해 벗어난 부분을 표시하고 예외를 승인할 사람에게 보냅니다. 상대방이 제안한 책임 한도가 회사 정책보다 넓다면 법적으로 무효인지부터 단정하기보다 내부 승인 대상인지 가르는 데 쓰는 방식입니다. 인용의 진위와 조직의 위험 허용 수준은 같은 점검 항목이 아닙니다."
+      "title": "계약 여덟 건을 한 표에서 비교하기",
+      "sourceRefs": [
+        3
       ],
+      "paragraphs": [
+        "Tabular review 예시에는 계약서 8건과 질문 13개가 들어 있습니다. 칸은 모두 104개이고 그중 13개에 사람이 본 표시가 있습니다. 위쪽의 Needs review를 누르면 다시 볼 칸 4개만 남습니다.",
+        "남은 칸 가운데 하나는 경업 금지 조항을 묻는 질문이었습니다. 답은 Not found인데, 설명 끝에 18쪽은 읽지 못했다고 적혀 있습니다. 문서 이름 아래에도 18쪽 중 1쪽을 읽지 못했다는 빨간 글씨가 있습니다.",
+        "여기서 Not found를 조항이 없다는 뜻으로 받아들이면 사고가 납니다. 스캔 상태가 나쁜 계약서가 섞이면 같은 일이 생길 수 있습니다. 답보다 읽지 못한 쪽 수를 먼저 보고, 그 쪽은 사람이 직접 읽어야 합니다.",
+        "답이 있는 칸을 누르면 판단 이유와 계약서 원문이 위아래로 열립니다. 지배권 변경 조항을 누르니 계약서 4.4조에 노란 줄이 그어졌습니다. 신뢰도가 high여도 상태는 아직 Not checked였습니다. 사람이 읽고 바꿔야 끝나는 구조입니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-review-1225.webp",
+          "alt": "계약 비교표에서 다시 볼 칸만 남긴 화면. 18쪽 중 1쪽을 읽지 못했다는 빨간 글씨",
+          "caption": "빨간 글씨는 읽지 못한 쪽이 있다는 표시다",
+          "credit": "Claude",
+          "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+          "width": 782,
+          "height": 460
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-source-1225.webp",
+          "alt": "지배권 변경 조항의 답과 이유, 아래에 노란 줄이 그어진 계약서 원문",
+          "caption": "답을 누르면 계약서의 해당 문장이 표시된다",
+          "credit": "Claude",
+          "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+          "width": 746,
+          "height": 574
+        }
+      ]
+    },
+    {
+      "title": "한국어 계약서로 첫 표를 만들 때 넣을 질문",
+      "sourceRefs": [
+        1,
+        3
+      ],
+      "paragraphs": [
+        "첫 표는 계약서 세 건에 질문 네 개 정도가 적당합니다. 처음부터 수십 건을 넣으면 틀린 칸을 찾는 데 시간이 더 듭니다. 내용을 이미 아는 계약서를 고르면 채점이 쉽습니다.",
+        "질문에는 답의 모양까지 적어 줍니다. 계약이 끝나는 날은 날짜로, 자동 갱신 여부는 예와 아니요로, 해지 통지 기한은 며칠 전인지 숫자로, 손해배상 한도는 금액과 조항 번호로 받는 식입니다. 그래야 열끼리 비교가 됩니다.",
+        "부속 합의서와 특약도 본계약과 함께 넣습니다. 본계약만 읽히면 나중에 바뀐 조건이 표에는 옛 값으로 남습니다. 도장 찍힌 스캔본은 글자를 선택할 수 있는 PDF로 바꿔 두는 것이 읽지 못하는 쪽을 줄이는 데 도움이 됩니다."
+      ]
+    },
+    {
+      "title": "따옴표 속 문장이 원문과 같은지 보기",
       "sourceRefs": [
         1,
         4
       ],
+      "paragraphs": [
+        "Cite check는 서면에 적힌 인용을 원문과 맞춰 봅니다. 예시 서면에는 인용이 31개 있고 사람이 볼 것으로 7개가 남아 있습니다. 하나씩 넘기며 고칠지, 문제없다고 볼지 정합니다.",
+        "세 번째 항목이 좋은 예입니다. 서면에는 통지가 실제로 닿을 것 같은(likely) 방법이라고 옮겼는데 판결문에는 확실한(certain) 방법이라고 되어 있습니다. 단어 하나지만 요구 수준이 달라집니다.",
+        "두 문장이 위아래로 놓이고 다른 단어에만 색이 들어가서 차이를 찾기 쉽습니다. 다만 비교할 원문 파일이 있어야 합니다. 국내 서면이라면 판결문 원본을 함께 넣고, 사건번호와 선고일은 따로 맞춰 봐야 합니다.",
+        "남은 항목이 0이 됐다고 서면 전체가 맞는 것은 아닙니다. 이 화면은 적어 둔 인용만 봅니다. 인용이 빠진 주장이나 나중에 뒤집힌 판례는 사람이 따로 찾아야 합니다."
+      ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-cite.webp",
-          "alt": "Cite check 예시에서 인용문과 출처의 단어 차이를 보여주는 화면",
-          "caption": "인용문 차이를 표시하고 검토자의 판단을 남긴다",
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-quote-1225.webp",
+          "alt": "인용 점검 화면. 서면의 likely와 판결문의 certain이 색으로 표시된다",
+          "caption": "서면의 likely가 판결문에서는 certain이다",
           "credit": "Claude",
           "sourceUrl": "https://claude.ai/artifacts?templates=legal&select=cite-check",
-          "width": 1100,
-          "height": 880
+          "width": 772,
+          "height": 632
         }
       ]
     },
     {
-      "title": "규제 일정과 사건 보드는 계속 바뀌는 일을 맡는다",
-      "paragraphs": [
-        "Regulatory horizon scan은 예정된 규제를 사업 영역과 활동 지역에 맞춰 시간순으로 배치하고 영향을 매기는 도구입니다. 자료를 한 번 요약하는 대신 앞으로 언제 어떤 일이 닥치는지 살피는 화면입니다. 갤러리 예시에서는 미국 주별 법률과 유럽 규정 등이 함께 나타나고, 항목을 선택하면 날짜와 출처가 붙은 설명을 볼 수 있습니다.",
-        "법률의 공포일, 시행일, 단계별 적용일이 다르면 같은 달력에 놓더라도 대응 순서가 바뀝니다. 한국 기업이 해외 서비스를 운영한다면 자사와 관련된 지역과 사업을 먼저 좁혀야 합니다. 예시에 등장하는 법률이 모든 회사에 적용되는 것도 아니고, 화면의 영향 점수가 곧 회사의 법적 책임을 뜻하는 것도 아닙니다. 담당자는 연결된 법령의 적용 요건을 읽고 내부 일정에 반영해야 합니다.",
-        "Matter board는 수임 계약서나 이메일, 스프레드시트에서 진행 중인 사건과 업무를 보드로 정리합니다. 담당자와 다음 할 일, 다음 기한을 모으는 것이 목적입니다. Jurisdiction survey matrix는 하나의 법률 주제를 주나 국가별로 비교하고 근거 법률을 연결합니다. 개인정보 유출 통지 규칙을 여러 지역에 걸쳐 살피는 작업이 발표에서 든 예입니다. 하나는 일을 배분하고 다른 하나는 법을 비교하므로, 같은 대시보드처럼 보여도 넣을 자료와 검토할 사람이 달라집니다."
-      ],
+      "title": "업무별로 먼저 열어 볼 도구",
       "sourceRefs": [
         1,
+        3
+      ],
+      "paragraphs": [
+        "이름이 비슷해 보여도 넣는 자료가 다릅니다. 이미 가진 문서를 읽히는 도구와 바깥의 법령을 찾아 오는 도구로 나누면 고르기 쉽습니다. 앞쪽은 한국 문서로도 시험해 볼 만하고, 뒤쪽은 한국 자료가 잡히는지부터 봐야 합니다.",
+        "회사 표준 계약서가 있다면 Playbook deviation board가 맞습니다. 예시에서는 표준과 다른 조항 15개 가운데 10개가 승인을 기다리고 있었습니다. 법에 어긋나는지를 가리는 화면은 아니고, 우리 기준에서 벗어난 조항을 담당자에게 넘기는 화면입니다.",
+        "계약이 자동으로 연장돼 곤란했던 적이 있다면 Renewal calendar부터 봅니다. 계약서마다 통지 마감일을 뽑고 근거 문구를 붙이며, 날짜를 캘린더에 바로 넣을 수 있다고 소개합니다.",
+        "파트너가 만든 도구는 바탕이 되는 서비스가 있는지 봐야 합니다. Harvey Intake는 법무팀이 Harvey에 쌓아 둔 지침으로 답하는 도구라 Harvey를 쓰지 않는 회사에는 맞지 않습니다. Foley & Lardner의 Obligations Checker는 계약 양쪽의 의무를 뽑아 줍니다."
+      ],
+      "table": {
+        "headers": [
+          "하려는 일",
+          "도구",
+          "준비할 자료",
+          "한국에서 쓸 때"
+        ],
+        "rows": [
+          [
+            "여러 계약의 조건 비교",
+            "Tabular review",
+            "계약서 묶음과 질문",
+            "읽지 못한 쪽 수를 먼저 본다"
+          ],
+          [
+            "서면의 인용 대조",
+            "Cite check",
+            "서면과 인용한 원문",
+            "판결문 원본을 직접 넣는다"
+          ],
+          [
+            "표준 계약과 차이 찾기",
+            "Playbook deviation board",
+            "회사 표준 조항",
+            "승인할 사람을 먼저 정한다"
+          ],
+          [
+            "갱신과 해지 통지일 관리",
+            "Renewal calendar",
+            "계약서 묶음",
+            "날짜를 계약서와 한 번 더 맞춘다"
+          ],
+          [
+            "지역별 법 비교",
+            "Jurisdiction survey matrix",
+            "질문과 지역",
+            "예시는 미국 주 단위다"
+          ],
+          [
+            "시행 예정 규제 보기",
+            "Regulatory horizon scan",
+            "사업 분야와 지역",
+            "예시에 한국 항목이 없다"
+          ]
+        ],
+        "caption": "준비할 자료와 한국에서 먼저 볼 점"
+      }
+    },
+    {
+      "title": "지역이 늘수록 커지는 조사 비용",
+      "sourceRefs": [
+        3,
         5
+      ],
+      "paragraphs": [
+        "법을 찾아 비교하는 Jurisdiction survey matrix에는 비용 표시가 붙어 있습니다. 지역 하나에 질문 5개를 조사하면 사용량이 약 0.80달러어치 줄어든다는 안내입니다. Opus 5.5를 API 단가로 돌려 본 대략의 값이라고 합니다.",
+        "예시 표는 답이 255개, 한 지역에 질문 5개이니 51개 지역입니다. 같은 단가로 곱하면 약 41달러어치입니다. 별도 청구서가 나온다는 뜻이 아니라 요금제 사용량을 그만큼 쓴다는 뜻에 가깝습니다.",
+        "처음부터 전 지역을 돌릴 이유는 없습니다. 답을 이미 아는 지역 한 곳과 질문 두세 개로 시작하고, 근거 법령이 맞게 달리면 지역을 늘립니다. 무료나 Pro 요금제라면 다른 대화에 쓸 한도까지 같이 줄어드는 점도 계산에 넣어야 합니다."
       ],
       "figures": [
         {
-          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-regulatory.webp",
-          "alt": "Regulatory horizon scan 갤러리의 규제 일정과 영향 예시",
-          "caption": "규제를 시간순으로 놓고 적용 지역과 근거를 따라간다",
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-cost-1225.webp",
+          "alt": "미국 주별 경업 금지 조사 예시. 지역 하나에 약 0.80달러라는 안내 풍선",
+          "caption": "지역 하나에 질문 5개면 약 0.80달러어치다",
           "credit": "Claude",
-          "sourceUrl": "https://claude.ai/artifacts?templates=legal&select=regulatory-horizon-scan",
-          "width": 1100,
-          "height": 880
+          "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+          "width": 772,
+          "height": 614
         }
       ]
     },
     {
-      "title": "60개 이상 커넥터와 파트너 도구의 역할",
-      "paragraphs": [
-        "발표에 따르면 Claude for Legal에는 60개가 넘는 법률 커넥터가 추가됐습니다. Bloomberg Law, Filevine, Ivo, Legora, Patlytics 등이 예로 나옵니다. 커넥터는 다른 서비스의 문서나 업무 자료를 Claude와 연결하는 통로입니다. 계약서를 매번 내려받아 올리는 대신 조직이 쓰던 자료와 기준을 작업에 가져오려는 구성입니다.",
-        "연결 목록이 길다고 모든 자료를 기본 요금으로 자유롭게 볼 수 있다는 뜻은 아닙니다. 어떤 시스템을 쓰는지, 해당 자료를 읽을 권한이 있는지, 조직이 연결을 허용하는지에 따라 실제 활용 범위가 달라집니다. 특히 법률 데이터베이스나 파트너 제품의 이용 조건을 Claude 갤러리의 공개 여부와 혼동하지 않아야 합니다. 도구를 고르는 일과 데이터 이용 권한을 마련하는 일은 별개입니다.",
-        "법률 회사와 기술 업체가 만든 도구도 갤러리에 들어갔습니다. Goodwin의 AI Governance Benchmark는 기업의 AI 거버넌스에서 빈 부분을 찾고, Foley & Lardner의 Obligations Checker는 계약 당사자 양쪽의 의무를 살핍니다. Harvey Intake는 현업 부서의 법률 요청을 받아 통상적인 질문은 Harvey에 있는 법무 지침으로 답하고 나머지는 변호사에게 연결합니다. PwC의 Subpoena Response Tool은 팀의 선례와 표준 이의 제기, 양식을 바탕으로 응답 초안을 만듭니다. 모든 도구가 계약서를 요약하는 같은 기능은 아닙니다."
-      ],
+      "title": "한국 법령과 판례는 커넥터로 붙이기",
       "sourceRefs": [
-        1,
-        2
+        3,
+        6,
+        7
+      ],
+      "paragraphs": [
+        "규제 일정 예시에서 Korea를 검색하면 결과가 없습니다. 한국어로 물으면 한국어로 답하지만, 예시에 담긴 자료까지 한국 것으로 바뀌지는 않습니다.",
+        "국내 자료는 로앤컴퍼니의 슈퍼로이어 커넥터가 있습니다. 11월 2일부터 쓸 수 있고 법령과 판례 질문, 등록한 사건 자료 질문, 사건 찾기를 제공합니다. 마켓플레이스 법률 분류에서 Korean law로 찾으면 나오지 않으니 이름으로 검색합니다.",
+        "1. 슈퍼로이어 계정의 자격 인증과 남은 크레딧을 봅니다.",
+        "2. 클로드 설정의 커넥터에서 슈퍼로이어를 검색합니다.",
+        "3. 연결을 누르고 슈퍼로이어 계정으로 로그인합니다.",
+        "4. 새 대화에서 커넥터가 켜져 있는지 보고 짧은 법령 질문을 하나 넣습니다.",
+        "아무나 연결할 수는 없습니다. 변호사, 공무원, 법률전문직, 법학전문대학원 소속, 법학부 교수와 학생으로 자격 인증을 마친 회원이 대상입니다. 질문 한 번에 일반 대화는 100크레딧, 사건 기반 대화는 130크레딧이 빠지고 사건 찾기는 무료입니다.",
+        "커넥터는 질문을 한 건씩 따로 처리하고 앞 질문을 기억하지 않습니다. 크레딧도 부를 때마다 빠집니다. 짧게 여러 번 묻기보다 사실관계와 궁금한 조문을 한 번에 적는 편이 낫습니다. 사건 자료로 물을 때는 사건 이름을 같이 씁니다.",
+        "대화에 도구가 나타나지 않으면 커넥터를 지웠다가 다시 추가합니다. 사건 목록이 비어 있다면 접근할 수 있는 사건이 없는 상태입니다. 나온 답은 참고 자료라서 서면에 쓰기 전에 조문과 판결문을 직접 읽어야 합니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-korea-1225.webp",
+          "alt": "클로드 디렉터리의 SuperLawyer 페이지. 연결되지 않음 상태와 도구 세 개",
+          "caption": "연결 전에도 제공 도구와 로그인 조건을 볼 수 있다",
+          "credit": "Claude",
+          "sourceUrl": "https://claude.ai/plugins/id/plugin_019R81sqiiBGdqKLxXi1ZbS3",
+          "width": 780,
+          "height": 625
+        }
       ],
       "links": [
         {
-          "label": "법률 커넥터 디렉터리",
-          "url": "https://claude.ai/directory/legal"
+          "label": "슈퍼로이어 연결 안내",
+          "url": "https://help.superlawyer.co.kr/3dbd75a8-2a30-80bf-b968-fc580a7afde5"
         }
       ]
     },
     {
-      "title": "한국 법 적용과 공유 권한은 별도로 봐야 한다",
-      "paragraphs": [
-        "이번 발표에는 사법 접근성을 위한 아티팩트 9개도 포함됐습니다. 그중 5개는 Claude 크레딧 지원을 받은 비영리 또는 공익 단체가 만들었습니다. 이민 서류를 쉬운 말로 읽어 주거나 임대료 원장의 오류를 찾고 전과 기록의 봉인 가능성을 살피는 등 실제 법률 지원 업무를 겨냥합니다.",
-        "지역 범위가 붙은 도구를 특히 구분해야 합니다. Zealous의 Criminal Charge Reality Check는 뉴욕에 한정되고, Rising for Justice의 임대료 원장 검토와 기록 봉인 도구는 워싱턴 D.C. 법을 기준으로 합니다. 한국어로 질문할 수 있다는 사실이 한국 법률용으로 설계됐다는 뜻은 아닙니다. 한국에서 비슷한 업무를 만들려면 적용 법령과 서식, 예외, 검토 책임자를 한국 기준으로 다시 정해야 합니다.",
-        "공유도 단순한 링크 배포가 아닙니다. 앤트로픽은 조직 안의 동료뿐 아니라 고객과 파트너와도 협업할 수 있고, 팀 사이의 정보 차단을 지원하는 공유 설정이 있다고 설명합니다. 법무팀에서는 같은 회사 안에서도 사건에 따라 문서를 볼 수 있는 사람이 다릅니다. 고객의 비밀 자료나 분쟁 문서를 넣기 전에는 아티팩트의 열람자와 연결된 자료의 접근 권한이 업무 경계와 맞는지부터 정해야 합니다."
-      ],
+      "title": "의뢰인 자료를 넣거나 링크를 보내기 전에",
       "sourceRefs": [
-        1,
-        2
+        5,
+        6,
+        8
+      ],
+      "paragraphs": [
+        "새로 만든 아티팩트는 나만 볼 수 있습니다. 공유를 누른 뒤 링크가 있는 모든 사용자로 바꾸면 회사 밖 사람도 열 수 있습니다. 계약서가 들어간 표라면 초대한 사람만 보게 두는 쪽이 안전합니다.",
+        "채팅에서 만든 예전 방식의 아티팩트는 더 조심해야 합니다. 공유하면 받는 사람이 그 대화에 올린 첨부 파일까지 볼 수 있습니다. 의뢰인 이름이 든 파일을 올린 대화라면 링크를 보내지 않습니다.",
+        "공유 범위는 휴대폰 앱에서 바꿀 수 없어 웹이나 데스크톱 앱을 써야 합니다. 특정 사람을 이메일로 초대하는 기능은 Pro부터 있습니다. Team과 Enterprise에서는 외부 공유가 막혀 있을 수 있는데, 이때는 소유자에게 요청합니다.",
+        "링크로 들어온 외부 사람에게는 커넥터나 클로드를 쓰는 부분이 작동하지 않습니다. 표는 보이는데 버튼이 안 눌린다는 연락을 받았다면 이 제한부터 떠올리면 됩니다.",
+        "슈퍼로이어를 연결했다면 자료가 지나는 곳이 하나 더 늘어납니다. 질문과 답은 72시간이 지나면 슈퍼로이어 서버에서 지워지지만 클로드 대화에 남은 내용은 클로드 쪽 설정을 따릅니다.",
+        "답을 만드는 과정에서 입력한 내용이 미국 Anthropic 등으로 넘어간다는 점도 알아 둬야 합니다. 의뢰인과 맺은 비밀유지 약정이나 소속 법인의 보안 규정에 걸리는 사건이라면 연결하지 않는 것이 맞습니다."
       ]
     },
     {
-      "title": "도입 판단은 예시보다 자료와 검토 절차에서 시작한다",
-      "paragraphs": [
-        "법무 아티팩트는 Claude의 갤러리에서 살펴볼 수 있고, 조직 단위 도입은 Claude for Legal 페이지와 영업 상담 경로로 이어집니다. 발표문에는 이번 갤러리 전체를 위한 독립된 정액 가격표나 모든 파트너 기능을 포함하는 무료 약속이 제시돼 있지 않습니다. 공개된 예시를 볼 수 있다는 이유만으로 회사 계정에서 같은 자료와 권한이 모두 제공된다고 계산하면 안 됩니다.",
-        "처음 도입 범위를 정할 때는 실패의 영향을 좁힐 수 있는 업무가 낫습니다. 이미 사람이 답을 알고 있는 계약 묶음에서 질문 몇 개를 고르고, 답변이 연결한 원문과 실제 조항을 대조하는 식입니다. 이때 답이 맞았는지만 세기보다 근거 없는 답이 어떻게 표시되는지, 누락 문서를 알아차릴 수 있는지, 예외 조항을 사람이 찾아갈 수 있는지를 함께 살피면 업무에 넣을 수준을 판단하기 쉽습니다.",
-        "기존 법률 플러그인이나 API 구축 경로가 사라지는 것도 아닙니다. Claude 법률 솔루션은 계약 검토와 NDA 분류 같은 플러그인, Microsoft 365 문서 작업, API와 Agent SDK를 통한 제품 통합을 별도로 안내합니다. 갤러리는 준비된 화면에서 시작하는 선택지입니다. 반복되는 계약 비교와 출처 대조에 먼저 쓰고, 승인과 제출은 법률 담당자의 절차에 남기는 구성이 이번 발표의 역할 분담에 맞습니다."
-      ],
+      "title": "먼저 맡겨 볼 만한 일과 아직 이른 일",
       "sourceRefs": [
         1,
-        2
+        3,
+        6
       ],
-      "links": [
-        {
-          "label": "Claude 법률 솔루션",
-          "url": "https://claude.com/solutions/legal"
-        }
+      "paragraphs": [
+        "비슷한 계약서를 자주 비교하는 사내 법무팀에 가장 잘 맞습니다. 이미 답을 아는 계약 세 건으로 표를 만들어 보면 틀린 칸과 읽지 못한 쪽이 바로 드러납니다. 영문 계약과 해외 규제를 다루는 팀도 써 볼 이유가 있습니다.",
+        "도구는 하나만 정해 한 달쯤 써 보는 편이 낫습니다. 사람이 고친 칸이 몇 개였는지 적어 두면 계속 쓸지 정하기 쉽습니다.",
+        "전세 계약이나 퇴직금처럼 내 문제 하나를 풀고 싶은 개인에게는 맞지 않습니다. 표가 근거 문장을 찾아 줘도 그 조항이 한국에서 유효한지는 판단해 주지 않습니다. 이때는 변호사나 대한법률구조공단 상담이 먼저입니다.",
+        "제출 기한이 걸린 서면을 처음부터 맡기는 것도 이릅니다. 다 쓴 서면의 인용을 대조하는 일부터 시작하면 결과가 틀려도 되돌리기 쉽습니다."
       ]
     }
   ],
@@ -180,57 +287,67 @@
     {
       "name": "법률 아티팩트 발표",
       "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-      "description": "10월 28일 공개 범위, 여섯 업무, 커넥터와 파트너 및 지역 제한"
+      "description": "10월 28일 공개된 도구와 역할"
     },
     {
       "name": "Claude 법률 솔루션",
       "url": "https://claude.com/solutions/legal",
-      "description": "갤러리, 플러그인, Microsoft 365와 API 통합 경로"
+      "description": "갤러리와 플러그인, 커넥터 안내"
     },
     {
       "name": "법무 아티팩트 갤러리",
       "url": "https://claude.ai/artifacts?templates=legal",
-      "description": "Tabular review의 예시와 원문 연결 구조"
+      "description": "도구 목록과 계약 비교, 지역 비교, 규제 일정 예시"
     },
     {
-      "name": "Cite check 갤러리",
+      "name": "Cite check 예시",
       "url": "https://claude.ai/artifacts?templates=legal&select=cite-check",
-      "description": "인용 차이와 검토 판단을 보여주는 예시"
+      "description": "인용문과 원문의 차이 표시"
     },
     {
-      "name": "규제 추적 갤러리",
-      "url": "https://claude.ai/artifacts?templates=legal&select=regulatory-horizon-scan",
-      "description": "규제 시행 일정과 영향 예시"
+      "name": "Claude 도움말: 아티팩트",
+      "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "description": "요금제별 제공 범위와 사용량"
     },
     {
-      "name": "Claude 공식 발표",
-      "url": "https://x.com/claudeai/status/2115467192276025500",
-      "description": "계약 검토와 규제 추적용 아티팩트 발표 영상"
+      "name": "슈퍼로이어 MCP 안내",
+      "url": "https://help.superlawyer.co.kr/3dbd75a8-2a30-80bf-b968-fc580a7afde5",
+      "description": "이용 자격, 크레딧, 연결 순서, 보관 기간"
     },
     {
-      "name": "Advancing Claude for Legal",
-      "url": "https://www.youtube.com/watch?v=o6h3IpqzQGc",
-      "description": "Claude 공식 발표문에 연결된 법률 아티팩트 영상"
+      "name": "SuperLawyer 플러그인 페이지",
+      "url": "https://claude.ai/plugins/id/plugin_019R81sqiiBGdqKLxXi1ZbS3",
+      "description": "제공 도구와 로그인 조건"
+    },
+    {
+      "name": "Claude 도움말: 아티팩트 공유",
+      "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+      "description": "공유 범위와 첨부 파일 공개 조건"
+    },
+    {
+      "name": "슈퍼로이어 MCP 출시 공지",
+      "url": "https://help.superlawyer.co.kr/414d75a8-2a30-80e2-97cf-c5f33f88975c",
+      "description": "11월 2일 이용 시작"
     }
   ],
   "resources": [
     {
       "name": "법무 아티팩트 갤러리",
       "url": "https://claude.ai/artifacts?templates=legal",
-      "description": "계약 비교와 인용 점검 등 도구 예시",
+      "description": "예시 자료로 먼저 열어 보는 도구 목록",
       "type": "제품"
     },
     {
-      "name": "법률 커넥터 목록",
-      "url": "https://claude.ai/directory/legal",
-      "description": "법률 리서치와 문서 및 계약 시스템 연결",
-      "type": "디렉터리"
+      "name": "아티팩트 공유 설정",
+      "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+      "description": "링크를 받은 사람이 볼 수 있는 범위",
+      "type": "문서"
     },
     {
-      "name": "법률 솔루션",
-      "url": "https://claude.com/solutions/legal",
-      "description": "조직 도입과 API 및 플러그인 경로",
-      "type": "제품 안내"
+      "name": "클로드 요금제와 한도 (BlueBWorks)",
+      "url": "https://bluebworks.com/articles/claude-ultra-max-pricing-limits-2026/",
+      "description": "조사에 쓸 사용량을 요금제별로 비교",
+      "type": "문서"
     }
   ],
   "videos": [
@@ -244,54 +361,60 @@
   ],
   "discovery": {
     "xStatus": "public-search",
-    "notes": "공식 출처와 원문을 확인함.",
-    "xPosts": [
-      {
-        "url": "https://x.com/claudeai/status/2115467192276025500",
-        "postedAt": "2026-10-28T15:34:16.000Z",
-        "verifiedAt": "2026-10-30T15:02:32.681Z",
-        "role": "announcement",
-        "verification": "corroborated",
-        "officialSourceUrl": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work"
-      }
-    ]
+    "notes": "공식 출처와 원문을 확인함."
   },
   "mediaReview": {
-    "checkedAt": "2026-10-30T15:02:32.681Z",
+    "checkedAt": "2026-12-25T20:56:59+09:00",
     "status": "included",
     "candidates": [
       {
         "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-thumb-1225.jpg",
         "decision": "included",
-        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-tabular.webp",
-        "rightsBasis": "Limited browser UI excerpt for criticism and explanation of the announced feature, with Claude attribution and source link; no standalone media extraction or claim of blanket license.",
-        "reason": "계약별답변과원문구절 연결"
-      },
-      {
-        "sourceUrl": "https://claude.ai/artifacts?templates=legal&select=cite-check",
-        "decision": "included",
-        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-cite.webp",
-        "rightsBasis": "Limited browser UI excerpt for criticism and explanation of the announced feature, with Claude attribution and source link; no standalone media extraction or claim of blanket license.",
-        "reason": "인용문차이와검토처리"
-      },
-      {
-        "sourceUrl": "https://claude.ai/artifacts?templates=legal&select=regulatory-horizon-scan",
-        "decision": "included",
-        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-regulatory.webp",
-        "rightsBasis": "Limited browser UI excerpt for criticism and explanation of the announced feature, with Claude attribution and source link; no standalone media extraction or claim of blanket license.",
-        "reason": "규제일정과영향 설명"
-      },
-      {
-        "sourceUrl": "https://claude.ai/artifacts?templates=legal",
-        "decision": "included",
-        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-thumb.png",
-        "rightsBasis": "BlueBWorks original editorial title design with attributed limited Claude gallery UI excerpt for feature explanation.",
+        "rightsBasis": "BlueBWorks original thumbnail with a cropped product screen",
         "reason": "글 내용을 보여 주는 화면이라 포함."
       },
       {
-        "sourceUrl": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-        "decision": "excluded",
-        "reason": "공식 영상은 파일 복사 없이 YouTube와 X 임베드로 제공"
+        "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-list-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "도구를 고르고 사용해 보기를 누르면 예시가 열린다 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-review-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "빨간 글씨는 읽지 못한 쪽이 있다는 표시다 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-source-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "답을 누르면 계약서의 해당 문장이 표시된다 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://claude.ai/artifacts?templates=legal&select=cite-check",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-quote-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "서면의 likely가 판결문에서는 certain이다 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://claude.ai/artifacts?templates=legal",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-cost-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "지역 하나에 질문 5개면 약 0.80달러어치다 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://claude.ai/plugins/id/plugin_019R81sqiiBGdqKLxXi1ZbS3",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-legal-artifacts-gallery-2026-korea-1225.webp",
+        "decision": "included",
+        "rightsBasis": "Cropped screenshot of a product or public page for commentary",
+        "reason": "연결 전에도 제공 도구와 로그인 조건을 볼 수 있다 화면이라 포함."
       }
     ]
   }

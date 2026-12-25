@@ -5,7 +5,7 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:43:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:56:59 GMT</lastBuildDate>
     <item>
       <title>제미나이 대화 내보내기, PDF와 Docs 결과 차이</title>
       <link>https://bluebworks.com/articles/gemini-chat-export-pdf-docs/</link>
@@ -620,7 +620,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/chatgpt-mobile-account-switching-subscription-2026/</guid>
       <pubDate>Sun, 01 Nov 2026 06:21:38 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>챗GPT가 iOS와 안드로이드 앱에 계정 전환을 순차 제공하고 있습니다. 최대 2개 로그인 유지, 계정별 대화와 메모리 분리, 유료 구독이 공유되지 않는 이유와 모바일 결제에서 주의할 차이를 설명합니다.</description>
+      <description>챗GPT는 웹과 휴대폰 앱에서 계정 두 개를 로그인해 두고 바꿔 쓸 수 있습니다. 계정 추가 버튼의 위치, 한쪽만 로그아웃하는 순서, 결제했는데 무료로 보일 때 찾아볼 화면과 대화를 옮기는 방법을 담았습니다.</description>
     </item>
     <item>
       <title>코딩 AI 비교 기준: FrontierCode 2.0 점수와 비용, 코드 병합 품질 차이</title>
@@ -660,7 +660,7 @@
       <guid isPermaLink="true">https://bluebworks.com/articles/claude-legal-artifacts-gallery-2026/</guid>
       <pubDate>Fri, 30 Oct 2026 15:02:32 GMT</pubDate>
       <category>AI 사용법</category>
-      <description>Claude for Legal에 계약 비교, 인용 점검과 규제 추적용 아티팩트가 추가됐습니다. 갤러리의 예시 화면과 여섯 가지 업무, 60개 이상 법률 커넥터의 역할, 한국에서 도입할 때 구분할 범위를 살펴봅니다.</description>
+      <description>클로드 법무 아티팩트는 예시 자료가 채워진 채로 열려서 내 계약서를 올리기 전에 써 볼 수 있습니다. 계약 비교표와 인용 점검을 열어 보는 순서, 조사 비용 표시, 한국 법 자료를 붙이는 커넥터와 공유할 때 볼 설정을 담았습니다.</description>
     </item>
     <item>
       <title>Cloudflare Agents SDK 내부 미리보기: 공개 URL 없이 AI가 개발 서버 확인하는 방법</title>
