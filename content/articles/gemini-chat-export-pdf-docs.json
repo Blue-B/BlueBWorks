@@ -1,0 +1,379 @@
+{
+  "slug": "gemini-chat-export-pdf-docs",
+  "title": "제미나이 대화 내보내기, PDF와 Docs 결과 차이",
+  "seoTitle": "제미나이 대화 내보내기 방법, PDF 저장과 전체 대화 백업",
+  "summary": "대화 전체를 PDF로 뽑으면 표가 기호로 풀립니다. 표를 살리는 메뉴와 전체 백업 순서입니다.",
+  "category": "AI 사용법",
+  "announcedAt": "2026-12-25",
+  "publishedAt": "2026-12-25T09:43:14+09:00",
+  "verifiedAt": "2026-12-25T09:43:14+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "제미나이 대화 내보내기",
+    "제미나이 PDF 저장",
+    "제미나이 대화 전체 내보내기",
+    "제미나이 구글 문서",
+    "제미나이 표 시트",
+    "구글 테이크아웃",
+    "Gemini export"
+  ],
+  "sections": [
+    {
+      "title": "제미나이 대화를 밖으로 꺼내는 길은 세 갈래입니다",
+      "paragraphs": [
+        "제미나이에서 나눈 대화를 파일로 남기려면 어디까지 남길지부터 정해야 합니다. 대화 하나를 통째로 남기는 길, 마음에 드는 대답 하나만 문서로 빼는 길, 계정에 쌓인 대화를 한꺼번에 받는 길이 따로 있습니다.",
+        "메뉴 이름이 비슷해서 헷갈리기 쉽습니다. 'Docs로 내보내기'라는 똑같은 이름의 메뉴가 화면 위쪽과 대답 아래쪽에 하나씩 있는데, 누른 자리에 따라 나오는 문서가 다릅니다.",
+        "12월 25일 오전, 웹 제미나이 개인 계정에서 질문 두 개짜리 시험 대화를 만들었습니다. 첫 질문은 겨울철 실내 식물 3가지의 물 주는 간격과 온도를 표로 정리해 달라는 것이고, 둘째 질문은 그중 가장 손이 덜 가는 식물을 묻는 한 줄입니다.",
+        "이 대화 하나를 PDF, Docs, Sheets로 각각 내보내 보니 차이는 표에서 갈렸습니다. 대화 전체를 내보내면 표가 풀려 기호로 남았고, 대답 하나만 내보내면 표 모양이 그대로 살았습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "대화 전체를 PDF로 저장하기",
+      "paragraphs": [
+        "대화를 연 상태에서 오른쪽 위 점 세 개 버튼을 누르면 대화 작업 메뉴가 열립니다. 대화 공유, 고정, 이름 변경 아래에 PDF 다운로드와 Docs로 내보내기가 나란히 있습니다.",
+        "이름은 다운로드지만 파일이 바로 내려오지는 않습니다. 누르면 브라우저의 인쇄 기능이 열리고, 여기서 프린터 대신 PDF로 저장을 골라야 파일이 생깁니다.",
+        "인쇄되는 내용은 맨 위에 대화 제목과 대화 주소, 그 아래로 '사용자 프롬프트'와 '대답'이 순서대로 붙는 단순한 문서입니다. 시험 대화의 질문 두 개와 대답 두 개가 빠짐없이 들어갔습니다.",
+        "문제는 표였습니다. 화면에서는 깔끔한 3열 표였는데 PDF 쪽에는 세로줄과 붙임표가 섞인 글자로 풀려 나왔습니다. 굵은 글씨도 앞뒤에 별표 두 개가 붙은 채였습니다. 줄글 위주의 대화라면 별 탈이 없지만, 표가 많은 대화는 읽기 어렵습니다.",
+        "줄바꿈도 일부 사라집니다. 화면에서 표 아래 두 줄로 나뉘어 있던 설명이 PDF 쪽에서는 표 기호 바로 뒤에 붙어 한 덩어리가 됐습니다. 보관용으로는 충분해도 남에게 보여 줄 자료로 쓰려면 손을 봐야 합니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-menu.png",
+          "alt": "제미나이 대화 화면 오른쪽 위 점 세 개 메뉴. 대화 공유, 고정, 이름 변경, PDF 다운로드, Docs로 내보내기, 노트북에 추가 항목",
+          "caption": "점 세 개 메뉴의 PDF 다운로드와 Docs로 내보내기",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 430,
+          "height": 376
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-print.png",
+          "alt": "PDF 다운로드로 인쇄되는 내용. 대화 제목과 주소, 질문과 대답이 이어지고 표가 세로줄 기호로 풀려 있다",
+          "caption": "PDF에 들어가는 내용. 표가 기호로 풀렸다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 430,
+          "height": 566
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "표를 살리려면 대답 아래 메뉴에서 내보내기",
+      "paragraphs": [
+        "대답마다 아래쪽에 좋아요, 싫어요, 복사 아이콘이 있고 그 끝에 점 세 개 버튼이 하나 더 있습니다. 이 메뉴에도 Docs로 내보내기가 있습니다. 도움말에는 '공유 및 내보내기'에서 고르라고 적혀 있지만, 폭이 좁은 창에서는 점 세 개 안에 들어 있었습니다.",
+        "첫 번째 대답에서 이 메뉴를 누르자 '문서 만드는 중'이 뜨고, 12초쯤 지나 '문서가 작성됨' 알림과 Docs 열기 버튼이 나왔습니다. 알림은 금방 사라집니다. 놓쳤다면 구글 문서 첫 화면이나 드라이브의 최근 항목에서 찾으면 됩니다.",
+        "열어 보니 표는 진짜 표로, 굵은 글씨는 굵은 글씨로 들어가 있었습니다.",
+        "대신 질문은 본문에 없고, 첫 질문 문장이 그대로 문서 제목이 됩니다. 제목이 길고 어색해지니 바로 고쳐 두는 편이 나중에 찾기 쉽습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-reply.png",
+          "alt": "대답 아래 점 세 개 메뉴. 새 채팅에서 브랜치 생성, 듣기, Docs로 내보내기, Gmail 초안 작성, 법적 문제 신고, 응답 세부정보 보기 항목",
+          "caption": "대답 아래 메뉴의 Docs로 내보내기",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 430,
+          "height": 500
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-doc.png",
+          "alt": "대답 하나를 내보낸 구글 문서. 식물 이름, 물 주는 간격, 알맞은 온도 표가 그대로 있다",
+          "caption": "대답 하나만 내보낸 문서. 표가 그대로다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 430,
+          "height": 452
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "표가 깨지지 않은 PDF를 얻는 순서",
+      "paragraphs": [
+        "위쪽 메뉴의 Docs로 내보내기도 눌러 보았습니다. 질문과 대답이 전부 한 문서에 담기고 문서 제목도 대화 제목으로 깔끔하게 붙었지만, 표는 PDF 때와 똑같이 기호로 풀려 있었습니다. 대화 전체를 다루는 두 메뉴의 결과가 같은 셈입니다.",
+        "그래서 표가 든 대답을 PDF로 보내야 한다면 한 단계를 더 거칩니다. 대답 아래 메뉴로 Docs 문서를 만들고, 구글 문서의 파일 메뉴에서 다운로드, PDF 문서를 차례로 고릅니다. 이렇게 만든 문서를 PDF로 받으니 표 내용이 칸 순서대로 들어 있었습니다.",
+        "대답이 여러 개면 문서도 여러 개 생깁니다. 한 파일로 묶고 싶을 때는 제미나이에게 지금까지 내용을 표까지 포함해 하나의 대답으로 정리해 달라고 한 뒤, 그 대답만 내보내는 방법이 있습니다. 다만 다시 쓴 글이라 원래 대답과 문장이 달라질 수 있습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "표만 구글 시트로 옮기기",
+      "paragraphs": [
+        "표가 들어 있는 대답에는 표 바로 아래에 점 세 개 버튼이 따로 붙습니다. 누르면 Sheets로 내보내기와 복사 두 가지가 나옵니다.",
+        "시험 대화의 표는 첫 줄 제목까지 네 줄, 세 칸이 그대로 새 스프레드시트에 들어갔습니다. 물 주는 간격과 온도 값도 빠지지 않았습니다.",
+        "파일 이름은 'Untitled'였습니다. 이름만 봐서는 무슨 표인지 알 수 없으니 만든 직후에 바꿔 두는 게 좋습니다. 도움말 기준으로 이미지가 들어간 표는 Sheets로 보낼 수 없고, 모바일 앱에서는 이 기능 자체를 아직 쓸 수 없습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-tablemenu.png",
+          "alt": "표 아래 점 세 개 메뉴를 연 화면. Sheets로 내보내기와 복사 항목",
+          "caption": "표 바로 아래 메뉴의 Sheets로 내보내기",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 430,
+          "height": 402
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-sheet.png",
+          "alt": "구글 시트에 들어간 표. 식물 이름, 물 주는 간격, 알맞은 온도 세 열과 네 줄",
+          "caption": "새 시트에 들어간 네 줄짜리 표",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+          "width": 349,
+          "height": 108
+        }
+      ],
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "title": "전체 대화 기록은 구글 테이크아웃으로",
+      "paragraphs": [
+        "대화가 수십 개라면 하나씩 내보내기 어렵습니다. 계정에 쌓인 제미나이 대화를 한 번에 받는 공식 통로는 구글 테이크아웃입니다. takeout.google.com에 제미나이와 같은 계정으로 들어갑니다.",
+        "처음에는 거의 모든 구글 서비스가 선택돼 있으니 '모두 선택 해제'부터 누릅니다. 여기서 많이 틀리는 곳이 목록의 'Gemini' 항목입니다. 설명을 읽어 보면 Gems, 스킬, 예약된 작업이 들어 있을 뿐, 대화 내용은 여기에 없습니다.",
+        "대화는 '내 활동'에 들어 있습니다. 내 활동을 체크하고 '모든 활동 데이터 포함됨'을 누르면 작은 창이 열리는데, 다시 모두 선택 해제를 누른 다음 'Gemini 앱'만 체크하고 확인을 누릅니다. 창에 보이는 항목은 계정마다 다를 수 있습니다.",
+        "활동 기록의 파일 형식은 HTML로 잡혀 있습니다. 옆의 '여러 형식' 버튼에서 바꿀 수 있습니다.",
+        "그다음은 받는 방법과 빈도, 압축 형식을 고르고 내보내기 생성을 누르는 순서입니다. 도움말에 따르면 몇 시간에서 며칠이 걸릴 수 있고 대부분은 당일에 링크가 이메일로 옵니다. 이메일로 받는 다운로드 링크는 7일 동안만 열립니다.",
+        "받는 곳은 이메일 링크 말고도 구글 드라이브, Dropbox, OneDrive, Box 가운데 고를 수 있습니다. 드라이브로 받으면 그만큼 저장용량을 씁니다. 압축은 .zip과 .tgz가 있는데, 윈도우에서 바로 열려면 .zip이 편합니다.",
+        "요청을 넣은 뒤에 새로 나눈 대화는 보관 파일에서 빠질 수 있습니다. 주기적으로 백업하고 싶다면 한 번만 내보내기 대신 반복 빈도를 고르면 되고, 고급 보호 프로그램에 등록한 계정은 반복 내보내기를 쓸 수 없습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-takeout.png",
+          "alt": "구글 테이크아웃의 내 활동 항목이 체크된 화면. 여러 형식과 모든 활동 데이터 포함됨 버튼",
+          "caption": "대화는 Gemini가 아니라 내 활동 항목에 있다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/16920332?hl=ko",
+          "width": 399,
+          "height": 144
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-data.png",
+          "alt": "내 활동 콘텐츠 옵션 창에서 Gemini 앱만 체크된 화면",
+          "caption": "활동 데이터 창에서 Gemini 앱만 남긴다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.google.com/gemini/answer/16920332?hl=ko",
+          "width": 272,
+          "height": 334
+        }
+      ],
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "title": "목적에 맞는 내보내기 고르기",
+      "paragraphs": [
+        "네 가지 메뉴에서 나온 결과와 테이크아웃을 한 표에 모으면 아래와 같습니다. 고를 때는 질문까지 남겨야 하는지, 표가 들어 있는지 두 가지만 보면 됩니다.",
+        "상담 기록이나 공부 과정처럼 주고받은 흐름이 중요하면 위쪽 메뉴의 PDF 다운로드가 맞습니다. 질문과 대답이 차례로 남고 원래 대화 주소까지 찍혀 나중에 되짚기 쉽습니다.",
+        "보고서에 붙일 자료처럼 결과물만 필요하면 대답 아래 메뉴를 씁니다. 표를 더 계산하거나 정렬할 생각이라면 처음부터 Sheets로 보내는 쪽이 빠르고, 계정을 옮기거나 서비스를 그만 쓰기 전이라면 테이크아웃이 알맞습니다."
+      ],
+      "table": {
+        "caption": "내보내기 방법별 결과",
+        "headers": [
+          "누르는 곳",
+          "담기는 범위",
+          "표"
+        ],
+        "rows": [
+          [
+            "위쪽 메뉴, PDF 다운로드",
+            "대화 전체",
+            "기호로 풀림"
+          ],
+          [
+            "위쪽 메뉴, Docs로 내보내기",
+            "대화 전체",
+            "기호로 풀림"
+          ],
+          [
+            "대답 아래, Docs로 내보내기",
+            "그 대답만",
+            "그대로 유지"
+          ],
+          [
+            "표 아래, Sheets로 내보내기",
+            "표만",
+            "시트로 들어감"
+          ],
+          [
+            "테이크아웃, 내 활동",
+            "활동에 쌓인 대화",
+            "HTML 활동 기록"
+          ]
+        ]
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "메일과 코드로 보내는 메뉴",
+      "paragraphs": [
+        "대답 아래 메뉴에는 Gmail 초안 작성도 있습니다. 누르면 대답 내용으로 새 이메일이 만들어지고, Gmail 계정이 있을 때만 쓸 수 있습니다. 회의 요약이나 안내문처럼 바로 보낼 글이라면 문서를 거치는 것보다 빠릅니다.",
+        "파이썬 코드가 든 대답은 Colab으로 내보내기를 고르면 드라이브에 새 노트북으로 저장됩니다. HTML, 자바스크립트, 자바 같은 다른 언어는 Replit으로 보낼 수 있습니다.",
+        "Replit은 조심할 점이 하나 있습니다. 도움말에 따르면 무료 Replit 계정으로 내보낸 항목은 Replit에 공개로 표시되고, 코드뿐 아니라 프롬프트와 대답이 함께 전송됩니다. 업무용 코드나 비밀키가 섞인 대화는 이 메뉴로 보내지 않는 게 안전합니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "휴대폰 앱과 회사 계정에서 다른 점",
+      "paragraphs": [
+        "안드로이드 앱에서는 대답 아래 더보기에서 Docs로 내보내기와 Gmail 초안 작성을 쓸 수 있습니다. 대답을 길게 눌러 내보낼 곳을 고르는 방법도 도움말에 나옵니다.",
+        "회사나 학교에서 받은 구글 워크스페이스 계정은 관리자 설정에 따라 내보내기 항목이 다르게 보일 수 있습니다. 파이썬 코드를 구글 코랩으로 보내는 기능은 현재 워크스페이스 계정에서 쓸 수 없다고 도움말은 적고 있습니다.",
+        "정리하면 휴대폰에서는 대답을 Docs로 보내는 데까지만 하고, 표를 시트로 옮기거나 코드를 내보내는 일은 컴퓨터 브라우저에서 하는 쪽이 맞습니다. 휴대폰 브라우저로 웹 제미나이에 들어가도 표 아래 Sheets로 내보내기를 쓸 수 있다고 도움말은 안내합니다."
+      ],
+      "sourceRefs": [
+        1,
+        3
+      ]
+    },
+    {
+      "title": "내보낸 뒤 원래 대화를 지워도 문서는 남습니다",
+      "paragraphs": [
+        "시험을 마치고 제미나이에서 대화를 삭제한 다음 만들어 둔 문서를 다시 열어 보았습니다. Docs 문서 두 개와 시트 하나 모두 그대로 열렸습니다. 내보낸 파일은 드라이브에 따로 저장되는 사본이기 때문입니다.",
+        "거꾸로 말하면 대화를 지웠다고 내보낸 문서까지 정리되지는 않습니다. 남기고 싶지 않은 내용이라면 드라이브에서도 따로 지워야 합니다. 테이크아웃도 마찬가지로 사본을 받는 기능이라, 내려받았다고 구글 서버의 기록이 없어지지 않습니다.",
+        "대화 전체를 내보낸 문서에는 맨 위에 원래 대화 주소가 함께 찍힙니다. 다른 사람에게 파일을 건넬 생각이라면 이 줄과 질문 속 개인정보를 먼저 지우고 보내는 편이 낫습니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gemini 앱 고객센터: Gemini 앱 대답 내보내기(컴퓨터)",
+      "url": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+      "description": "Docs, Gmail, Sheets, Colab으로 대답을 내보내는 방법과 제한"
+    },
+    {
+      "name": "Gemini 앱 고객센터: Gemini 앱 데이터 다운로드하기",
+      "url": "https://support.google.com/gemini/answer/16920332?hl=ko",
+      "description": "테이크아웃에서 제미나이 대화만 고르는 순서와 보관 파일 받기"
+    },
+    {
+      "name": "Gemini 앱 고객센터: Gemini 앱 대답 내보내기(Android)",
+      "url": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DAndroid",
+      "description": "모바일 앱에서 되는 내보내기와 안 되는 내보내기"
+    }
+  ],
+  "resources": [
+    {
+      "name": "Google 테이크아웃",
+      "url": "https://takeout.google.com/",
+      "type": "서비스",
+      "description": "계정 데이터 사본 만들기"
+    },
+    {
+      "name": "Google 문서",
+      "url": "https://docs.google.com/document/",
+      "type": "서비스",
+      "description": "내보낸 문서 목록과 PDF 다운로드"
+    },
+    {
+      "name": "Gemini 앱 대답 내보내기",
+      "url": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+      "type": "공식 문서",
+      "description": "내보내기 항목별 안내"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "image": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-thumb.png",
+  "imageSourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+  "imageAlt": "제미나이 대화 내보내기 표지. 오른쪽에 구글 문서로 내보낸 표 화면",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "대답 하나를 구글 문서로 내보낸 화면",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "mediaReview": {
+    "checkedAt": "2026-12-25T09:43:14+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with its own Google Docs screenshot",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-menu.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-print.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-reply.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-doc.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-tablemenu.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/14184041?hl=ko&co=GENIE.Platform%3DDesktop",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-sheet.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/16920332?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-takeout.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.google.com/gemini/answer/16920332?hl=ko",
+        "assetUrl": "https://bluebworks.com/assets/editorial/gemini-chat-export-pdf-docs-data.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Google account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      }
+    ]
+  }
+}
