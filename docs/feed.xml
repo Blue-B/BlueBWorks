@@ -5,7 +5,15 @@
     <link>https://bluebworks.com/</link>
     <description>챗GPT, 클로드, 제미나이 같은 AI 도구와 개발 도구를 직접 설치하고 써 본 화면으로, 한국에서 쓰는 법과 요금, 안 되는 것을 정리합니다. 리눅스 명령어는 실제 실행 결과와 함께 설명합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:13:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:34:31 GMT</lastBuildDate>
+    <item>
+      <title>클로드 프로젝트 사용법, 코디네이터 켜기와 끄기 차이</title>
+      <link>https://bluebworks.com/articles/claude-project-how-to/</link>
+      <guid isPermaLink="true">https://bluebworks.com/articles/claude-project-how-to/</guid>
+      <pubDate>Mon, 28 Dec 2026 10:34:31 GMT</pubDate>
+      <category>AI 사용법</category>
+      <description>지침과 자료를 한 번 넣어 두면 새 대화마다 다시 설명하지 않아도 됩니다. 만들 때 볼 스위치는 하나입니다.</description>
+    </item>
     <item>
       <title>제미나이 대화 내보내기, PDF와 Docs 결과 차이</title>
       <link>https://bluebworks.com/articles/gemini-chat-export-pdf-docs/</link>
