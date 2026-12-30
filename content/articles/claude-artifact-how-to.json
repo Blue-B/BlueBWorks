@@ -1,0 +1,373 @@
+{
+  "slug": "claude-artifact-how-to",
+  "title": "클로드 아티팩트 사용법, 공유 링크 열고 닫기와 삭제",
+  "seoTitle": "클로드 아티팩트 사용법, 공유 안 될 때와 삭제 방법",
+  "summary": "말로 부탁하면 계산기나 문서를 창으로 만들어 줍니다. 무료 계정은 링크로 공유할 수 있는 종류가 정해져 있습니다.",
+  "category": "AI 사용법",
+  "announcedAt": "2026-12-30",
+  "publishedAt": "2026-12-30T09:21:28+09:00",
+  "verifiedAt": "2026-12-30T09:21:28+09:00",
+  "status": "published",
+  "reviewStatus": "reviewed",
+  "editorialVersion": 2,
+  "summaryBox": false,
+  "tags": [
+    "클로드 아티팩트",
+    "클로드 아티팩트 사용법",
+    "클로드 아티팩트 공유",
+    "클로드 아티팩트 삭제",
+    "클로드 아티팩트 무료",
+    "클로드 사용법",
+    "Claude Artifacts"
+  ],
+  "sections": [
+    {
+      "title": "클로드 아티팩트로 만들 수 있는 것",
+      "paragraphs": [
+        "클로드 아티팩트는 대화 옆에 따로 열리는 결과물입니다. 문서, 발표 자료, 한 페이지짜리 웹사이트, 그림, 간단한 계산기 같은 것을 말로 부탁하면 클로드가 만들어 창으로 띄워 줍니다.",
+        "대화 속 답변은 위로 밀려 올라가지만 아티팩트는 따로 저장됩니다. 나중에 다시 열어 고칠 수 있고, 링크를 만들어 다른 사람에게 보낼 수도 있습니다. 무료 계정도 만들 수 있습니다.",
+        "짧은 답은 아티팩트로 나오지 않습니다. 도움말은 대체로 15줄이 넘고, 대화 밖에서 다시 쓸 만한 내용일 때 만들어진다고 설명합니다. 원하는 게 분명하면 \"아티팩트로 만들어 줘\"라고 적는 쪽이 빠릅니다.",
+        "12월 30일 웹 클로드에서 송년회 정산 계산기를 하나 만들어 고치고, 링크로 공개했다가 닫고, 마지막에 지우는 데까지 해 봤습니다. 공유와 삭제에서 헷갈리는 곳이 많아 그 부분을 자세히 적습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "정산 계산기를 만든 요청 문장",
+      "paragraphs": [
+        "새 대화에 이렇게 적었습니다. \"송년회 정산 계산기를 아티팩트로 만들어 줘. 총금액, 인원, 술 안 마신 사람 수, 술값을 넣으면 1인당 낼 돈이 나오게. 술값은 마신 사람끼리만 나눠. 휴대폰 화면에 맞게 한국어로, 디자인은 단순하게.\"",
+        "1분쯤 지나 대화에 카드가 하나 생겼고, 누르니 계산기가 열렸습니다. 숫자를 바꾸면 위쪽 금액이 바로 따라 바뀝니다.",
+        "맞게 계산하는지 다른 숫자를 넣어 봤습니다. 총 287,000원 중 술값이 96,000원이고 7명 중 2명이 술을 안 마셨다면, 100원 단위로 올렸을 때 마신 사람은 46,500원, 안 마신 사람은 27,300원입니다. 손으로 계산한 값과 같았고, 걷고 남는 100원까지 알려 줬습니다.",
+        "모임 회비 장부, 시험 날짜까지 남은 날 세기, 여행 짐 목록처럼 넣을 값이 뻔한 일부터 시켜 보면 감이 옵니다.",
+        "요청에는 넣을 값, 나누는 규칙, 볼 화면을 한 번에 적었습니다. 계산이 들어가는 도구라면 답을 아는 숫자로 한 번은 맞춰 보고 쓰세요."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-result.png",
+          "alt": "클로드 아티팩트로 만든 송년회 정산 계산기. 총금액 287,000원, 술값 96,000원, 7명 중 2명이 안 마셨을 때 46,500원과 27,300원이 나온다",
+          "caption": "술값은 마신 사람끼리만 나눈 결과",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+          "width": 430,
+          "height": 690
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "아티팩트가 안 만들어질 때 켤 설정",
+      "paragraphs": [
+        "부탁했는데도 대화에 글만 나온다면 설정을 봅니다. 채팅에서 아티팩트를 만들거나 고치려면 설정의 기능에 있는 파일 생성 및 편집이 켜져 있어야 합니다. 예전 설정 화면에는 Cloud code execution and file creation이라는 이름으로 있습니다.",
+        "새 화면을 쓰는 계정에는 이 스위치를 꺼도 대화에서 계속 만들 수 있다는 안내가 붙어 있습니다. 이때는 설정보다 요청 문장에 아티팩트라는 말을 넣었는지를 먼저 봅니다.",
+        "회사에서 쓰는 Team과 Enterprise 계정은 조직 소유자가 이 기능을 켜고 끕니다. 내 화면에 항목이 없으면 관리자에게 물어야 합니다.",
+        "문서나 발표 자료는 템플릿에서 시작해도 됩니다. Docs, Slides, Design은 무료를 포함한 모든 요금제에 있고, Sheets와 Whiteboards는 차례로 열리는 중이라 아직 안 보이는 계정이 있습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "만든 뒤에 고치는 방법",
+      "paragraphs": [
+        "고칠 때는 같은 대화에서 이어서 말하면 됩니다. \"받을 계좌를 적는 칸을 하나 추가하고, 결과 복사를 누르면 계좌도 같이 들어가게 고쳐 줘\"라고 적었더니 새 계산기를 또 만들지 않고 원래 것에 칸만 더했습니다.",
+        "앞서 넣어 둔 금액과 인원도 그대로 남아 있었습니다. 링크로 공개해 둔 상태에서 고쳤는데 공개 상태도 풀리지 않았습니다.",
+        "전혀 다른 모양으로 하나 더 만들고 싶다면 새 메시지로 새 아티팩트를 만들어 달라고 합니다. 예전 메시지를 수정해서 다시 보내면 그 뒤에 나눈 대화가 사라질 수 있고, 되찾지 못하기도 합니다.",
+        "지금 것을 남겨 두고 손보고 싶을 때는 이름 옆 점 세 개를 눌러 복제를 고르면 됩니다. 이 메뉴에 고정, 링크 복사, 내보내기, 삭제가 함께 들어 있습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-edit.png",
+          "alt": "받을 계좌 칸이 추가된 정산 계산기. 결과 복사 버튼이 복사했어요로 바뀌어 있다",
+          "caption": "계좌 칸이 더해지고 앞서 넣은 숫자는 그대로다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+          "width": 430,
+          "height": 785
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "링크로 공유하는 순서",
+      "paragraphs": [
+        "아티팩트는 처음에 나만 볼 수 있습니다. 다른 사람에게 보내려면 아티팩트를 연 상태에서 그 창 위의 공유를 누릅니다.",
+        "공유 버튼이 두 개라는 점을 조심해야 합니다. 대화 제목 줄에 있는 공유는 나눈 대화를 보내는 버튼입니다. 계산기만 보내려다 대화를 통째로 넘기지 않으려면 결과물 창을 먼저 열고 그 안의 공유를 누르세요.",
+        "창이 뜨면 나만이라고 적힌 곳을 누르고 링크가 있는 모든 사용자를 고릅니다. 바로 공개되지는 않고 한 번 더 묻습니다. 공개 공유를 누르면 버튼 이름이 공유됨으로 바뀌고, 오른쪽 위에 링크 복사가 나타납니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-access.png",
+          "alt": "아티팩트 공유 창에서 나만을 눌러 연 메뉴. 초대받은 사람만과 링크가 있는 모든 사용자 두 가지가 보인다",
+          "caption": "나만을 누르면 나오는 두 가지",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+          "width": 406,
+          "height": 332
+        },
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-confirm.png",
+          "alt": "링크가 있는 모든 사용자와 공유하시겠습니까라는 확인 창. 공개 공유와 취소 버튼이 있다",
+          "caption": "공개 공유를 눌러야 링크가 열린다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+          "width": 398,
+          "height": 198
+        }
+      ],
+      "sourceRefs": [
+        2,
+        3
+      ]
+    },
+    {
+      "title": "받는 사람에게 보이는 범위",
+      "paragraphs": [
+        "링크를 받은 사람은 대부분 클로드에 가입하지 않아도 열 수 있습니다. 시트와 12월 15일 오전 9시(한국 시간) 전에 만든 문서는 로그인해야 열립니다.",
+        "클로드에게 물어보는 기능이나 내 앱을 연결한 부분은 링크로 들어온 사람에게 작동하지 않습니다. 댓글도 보이지 않습니다. 계산기처럼 혼자 돌아가는 도구라면 상관없지만, 클로드가 답해 주는 퀴즈 같은 것은 받는 쪽에서 반쪽만 보일 수 있습니다.",
+        "한 사람에게만 보내고 싶으면 이메일 칸에 주소를 넣어 초대합니다. 유료 요금제에서 쓸 수 있는 베타 기능이고, 받는 사람도 클로드 계정이 있어야 합니다. 초대 메일은 영어로 갑니다.",
+        "기록을 저장하는 아티팩트는 남들과 함께 쓰는 저장 공간인지 먼저 봐야 합니다. 공유 저장으로 만든 것에 적은 내용은 다른 사람도 읽을 수 있습니다."
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "공유가 안 될 때 확인할 것",
+      "paragraphs": [
+        "가장 흔한 이유는 요금제입니다. 무료 계정은 만들기는 되지만, 링크 공유는 문서와 슬라이드, 시트만 됩니다. 계정을 만든 지 30일이 지나야 한다는 조건도 있습니다. 무료 계정에서 만든 계산기나 게임이 공유되지 않는다면 고장이 아닙니다.",
+        "휴대폰 앱에서는 공유 설정을 바꿀 수 없습니다. 아이폰과 안드로이드 모두 마찬가지라 웹이나 데스크톱 앱에서 바꿔야 합니다.",
+        "다른 웹사이트에 연결되는 아티팩트, 올린 파일의 검사가 끝나지 않은 아티팩트도 링크로 열 수 없습니다. 회사 계정은 소유자가 외부 공유를 꺼 두면 선택지가 회색으로 보입니다.",
+        "공유 대신 게시 버튼이 보인다면 옛 아티팩트입니다. 2026년 9월 16일 이전에 채팅에서 만든 것은 예전 방식으로 남아 있고, 규칙도 다릅니다."
+      ],
+      "table": {
+        "caption": "옛 아티팩트와 지금 아티팩트",
+        "headers": [
+          "항목",
+          "9월 16일 전",
+          "그 뒤"
+        ],
+        "rows": [
+          [
+            "공개 버튼",
+            "게시(Publish)",
+            "공유(Share)"
+          ],
+          [
+            "무료 계정 공개",
+            "됨",
+            "문서, 슬라이드, 시트만"
+          ],
+          [
+            "닫았다 다시 공개",
+            "안 됨, 새로 만들어야",
+            "같은 메뉴에서 다시 선택"
+          ],
+          [
+            "저장 공간",
+            "20MB, 글자만",
+            "유료에서 기본 100MB"
+          ]
+        ]
+      },
+      "sourceRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "title": "공유 끄기",
+      "paragraphs": [
+        "공유됨을 누르고 링크가 있는 모든 사용자를 초대받은 사람만으로 바꾸면 닫힙니다. 초대한 사람이 없으면 표시가 다시 나만으로 돌아옵니다. 확인 창 없이 바로 바뀌었습니다.",
+        "따로 초대한 사람이 있다면 목록에서 그 사람도 빼야 합니다. 링크를 닫아도 초대로 들어온 사람은 계속 볼 수 있습니다.",
+        "지금 공개 중인지 헷갈리면 대화 속 아티팩트 카드를 보면 됩니다. 이름 아래 작은 글씨로 나만 또는 링크가 있는 모든 사람이라고 적혀 있습니다.",
+        "옛 아티팩트의 게시 취소는 조심해서 누르세요. 한 번 취소하면 같은 것을 다시 게시할 수 없고, 그 안에 저장된 기록도 영구히 지워집니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-unshare.png",
+          "alt": "공유 창에서 링크가 있는 모든 사용자에 체크된 메뉴. 위에 초대받은 사람만이 있다",
+          "caption": "초대받은 사람만을 고르면 링크가 닫힌다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+          "width": 404,
+          "height": 372
+        }
+      ],
+      "sourceRefs": [
+        2
+      ]
+    },
+    {
+      "title": "파일로 내려받기",
+      "paragraphs": [
+        "공유 창 맨 아래 내보내기를 누르면 받을 수 있는 형식이 나옵니다. 정산 계산기는 HTML, Markdown, 인쇄 또는 PDF로 저장 세 가지였습니다.",
+        "형식은 무엇을 만들었느냐에 따라 달라집니다. 문서는 Word와 PDF, Google Docs로, 슬라이드는 PowerPoint와 PDF, Google Slides로 내보낼 수 있습니다. 움직이는 도구를 PDF로 받으면 그 순간의 화면만 남으니, 계속 쓸 것이라면 HTML을 고르는 게 맞습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-export.png",
+          "alt": "아티팩트 내보내기 창. HTML, Markdown, 인쇄 또는 PDF로 저장 세 항목",
+          "caption": "계산기에서 고를 수 있던 형식",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+          "width": 406,
+          "height": 220
+        }
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "남이 만든 아티팩트 열어 볼 때",
+      "paragraphs": [
+        "다른 사람이 만든 것을 구경하려면 Explore로 갑니다. 아직 베타라 지역에 따라 일부만 보이거나 아예 안 보이기도 합니다. 마음에 드는 것은 내 것으로 가져와 고쳐 쓸 수 있습니다.",
+        "링크로 받은 아티팩트는 모르는 사람이 보낸 파일처럼 다루는 게 맞습니다. 앱이나 게임은 만든 사람의 코드로 돌아가고, 내가 적은 내용을 그 사람이나 다른 이용자가 볼 수도 있습니다. 비밀번호나 주민등록번호를 적으라는 화면이 나오면 바로 닫으세요.",
+        "오류가 나서 멈춘 내 아티팩트는 오류 문구 근처의 Try fixing with Claude 버튼으로 고쳐 달라고 할 수 있습니다. 누르면 오류 내용이 새 메시지에 담기고, 그대로 보내면 클로드가 원인을 찾아봅니다. 한 번에 안 고쳐질 때도 있으니 언제 어떤 버튼을 눌렀는지 함께 적어 주는 편이 낫습니다."
+      ],
+      "sourceRefs": [
+        1
+      ]
+    },
+    {
+      "title": "대화만 지우면 남는 것",
+      "paragraphs": [
+        "만든 아티팩트는 claude.ai/artifacts 라이브러리에 따로 쌓입니다. 대화를 지웠다고 해서 공유가 끊긴다고 믿으면 안 됩니다. 도움말도 대화를 지우는 것만으로는 공유가 멈추지 않을 수 있으니 아티팩트를 직접 지우라고 안내합니다.",
+        "지울 때는 아티팩트 이름 옆 점 세 개에서 삭제를 누릅니다. 되돌릴 수 없고, 공유받은 사람도 더는 열 수 없다는 확인 창이 뜹니다.",
+        "반대 순서도 해 봤습니다. 아티팩트를 먼저 지우니 대화는 그대로 남고, 카드에서 공개 상태 표시만 사라졌습니다. 둘 다 없애려면 아티팩트를 지운 다음 대화를 지우면 됩니다.",
+        "이름이나 계좌, 회사 자료가 들어간 결과물이라면 이 순서를 지키세요. 확인 창에는 데이터 사용 정책에 따라 회사 서버에 사본이 보관된다는 문장도 있으니, 처음부터 민감한 값은 넣지 않는 편이 낫습니다."
+      ],
+      "figures": [
+        {
+          "src": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-delete.png",
+          "alt": "아티팩트를 삭제하시겠습니까라는 확인 창. 되돌릴 수 없고 공유받은 사용자가 접근할 수 없게 된다는 안내",
+          "caption": "삭제하면 받은 사람의 링크도 끊긴다",
+          "credit": "BlueBWorks",
+          "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+          "width": 398,
+          "height": 238
+        }
+      ],
+      "sourceRefs": [
+        1,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude 도움말: 아티팩트란",
+      "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "description": "요금제별 기능, 만들어지는 조건, 필요한 설정, 수정과 내보내기, 저장 공간"
+    },
+    {
+      "name": "Claude 도움말: 아티팩트 공유",
+      "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+      "description": "링크 공유와 이메일 초대, 여는 사람의 범위, 공유 끄기, 옛 아티팩트 규칙"
+    },
+    {
+      "name": "Claude 도움말: 새 화면 안내",
+      "url": "https://support.claude.com/en/articles/18694317-get-started-with-the-new-look-in-claude",
+      "description": "라이브러리와 대화 공유 버튼의 위치"
+    }
+  ],
+  "resources": [
+    {
+      "name": "내 아티팩트 라이브러리",
+      "url": "https://claude.ai/artifacts",
+      "type": "서비스",
+      "description": "만든 아티팩트 목록과 템플릿"
+    },
+    {
+      "name": "Claude 기능 설정",
+      "url": "https://claude.ai/settings/capabilities",
+      "type": "서비스",
+      "description": "채팅에서 아티팩트를 만들 때 필요한 설정"
+    },
+    {
+      "name": "Claude 아티팩트 소개",
+      "url": "https://claude.com/features/artifacts",
+      "type": "공식 페이지",
+      "description": "만들 수 있는 것의 예시"
+    }
+  ],
+  "discovery": {
+    "xStatus": "unavailable",
+    "notes": "공식 출처와 원문을 확인함."
+  },
+  "image": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-thumb.png",
+  "imageSourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+  "imageAlt": "클로드 아티팩트 표지. 오른쪽에 정산 계산기 화면",
+  "imageCredit": "BlueBWorks",
+  "imageCaption": "클로드 아티팩트로 만든 정산 계산기",
+  "imageWidth": 1600,
+  "imageHeight": 900,
+  "mediaReview": {
+    "checkedAt": "2026-12-30T09:21:28+09:00",
+    "status": "included",
+    "candidates": [
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-thumb.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks original thumbnail with its own Claude screenshot",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-result.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-edit.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-access.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-confirm.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-unshare.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-export.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      },
+      {
+        "sourceUrl": "https://support.claude.com/en/articles/9547008-share-artifacts",
+        "assetUrl": "https://bluebworks.com/assets/editorial/claude-artifact-how-to-delete.png",
+        "decision": "included",
+        "rightsBasis": "BlueBWorks screenshot of its own Claude account with personal data hidden",
+        "reason": "글 내용을 보여 주는 화면이라 포함."
+      }
+    ]
+  }
+}
